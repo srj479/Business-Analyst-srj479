@@ -1,0 +1,1501 @@
+Lead_ID,Lead_Date,Lead_Source,State,Sales_Rep,System_Size_kW,Lead_Stage,Lead_Status,Follow_Up_Count,Days_Since_Last_Contact,Quoted_Value_INR,Booked_Value_INR,Lead_Month,Lead_Age_Bucket
+SL11488,2025-01-01,Website,Maharashtra,Rep A,4,Converted,Won,5,5,229996,212783.0,2025-01,0-7 days
+SL11409,2025-01-01,Website,West Bengal,Rep B,3,Contacted,Open,2,38,144015,0.0,2025-01,31+ days
+SL11482,2025-01-01,Field Campaign,West Bengal,Rep C,5,Contacted,Open,3,32,281085,0.0,2025-01,31+ days
+SL10845,2025-01-02,Inbound Call,Andhra Pradesh,Rep B,3,Contacted,Open,4,26,127005,0.0,2025-01,15-30 days
+SL10901,2025-01-02,Referral,Telangana,Rep D,5,Contacted,Open,0,44,273475,0.0,2025-01,31+ days
+SL11237,2025-01-02,Referral,Karnataka,Rep C,5,Lost,Closed - Lost,3,12,241815,0.0,2025-01,8-14 days
+SL10381,2025-01-02,Partner,Telangana,Rep B,3,Contacted,Open,2,44,128766,0.0,2025-01,31+ days
+SL10846,2025-01-02,Inbound Call,Telangana,Rep E,2,Converted,Won,3,21,113430,112572.0,2025-01,15-30 days
+SL11294,2025-01-02,Partner,Telangana,Rep A,3,Converted,Won,3,7,167091,166373.0,2025-01,0-7 days
+SL10773,2025-01-02,Partner,Andhra Pradesh,Rep A,6,Lost,Closed - Lost,0,9,273324,0.0,2025-01,8-14 days
+SL10104,2025-01-03,Partner,Karnataka,Rep B,5,Lost,Closed - Lost,2,41,258660,0.0,2025-01,31+ days
+SL10575,2025-01-03,Website,West Bengal,Rep E,10,New,Open,3,26,570970,0.0,2025-01,15-30 days
+SL11190,2025-01-03,Referral,Karnataka,Rep D,8,Qualified,Open,0,16,342272,0.0,2025-01,15-30 days
+SL10465,2025-01-03,Referral,West Bengal,Rep A,3,Qualified,Open,2,3,172437,0.0,2025-01,0-7 days
+SL10707,2025-01-03,Referral,Telangana,Rep C,2,Converted,Won,3,6,114182,113006.0,2025-01,0-7 days
+SL11279,2025-01-03,Field Campaign,Maharashtra,Rep A,5,Lost,Closed - Lost,4,31,234210,0.0,2025-01,31+ days
+SL11070,2025-01-04,Field Campaign,Telangana,Rep E,6,Contacted,Open,4,6,299160,0.0,2025-01,0-7 days
+SL10303,2025-01-04,Referral,Karnataka,Rep D,2,New,Open,3,31,96832,0.0,2025-01,31+ days
+SL11175,2025-01-04,Referral,Telangana,Rep E,5,Qualified,Open,1,27,287185,0.0,2025-01,15-30 days
+SL10801,2025-01-05,Referral,West Bengal,Rep E,5,Lost,Closed - Lost,1,33,238815,0.0,2025-01,31+ days
+SL10790,2025-01-05,Website,Karnataka,Rep C,5,Contacted,Open,3,2,267830,0.0,2025-01,0-7 days
+SL10410,2025-01-06,Inbound Call,Telangana,Rep A,3,Contacted,Open,3,13,144726,0.0,2025-01,8-14 days
+SL10839,2025-01-06,Website,Karnataka,Rep D,6,Qualified,Open,2,29,315510,0.0,2025-01,15-30 days
+SL11038,2025-01-06,Inbound Call,Andhra Pradesh,Rep D,5,Lost,Closed - Lost,3,25,239420,0.0,2025-01,15-30 days
+SL11121,2025-01-06,Website,West Bengal,Rep A,5,Lost,Closed - Lost,1,16,259060,0.0,2025-01,15-30 days
+SL10889,2025-01-06,Referral,Maharashtra,Rep E,5,Contacted,Open,3,4,225555,0.0,2025-01,0-7 days
+SL10478,2025-01-07,Field Campaign,Telangana,Rep E,3,Contacted,Open,1,8,145368,0.0,2025-01,8-14 days
+SL10415,2025-01-07,Referral,Andhra Pradesh,Rep A,3,Contacted,Open,0,1,139473,0.0,2025-01,0-7 days
+SL11366,2025-01-07,Partner,Karnataka,Rep E,3,Converted,Won,4,23,138192,134274.0,2025-01,15-30 days
+SL10233,2025-01-08,Inbound Call,Telangana,Rep B,3,Lost,Closed - Lost,2,42,159441,0.0,2025-01,31+ days
+SL10300,2025-01-08,Referral,Telangana,Rep A,6,Contacted,Open,2,11,274782,0.0,2025-01,8-14 days
+SL10540,2025-01-08,Field Campaign,Andhra Pradesh,Rep D,6,Contacted,Open,1,20,268800,0.0,2025-01,15-30 days
+SL10821,2025-01-09,Website,Telangana,Rep D,3,New,Open,0,34,169584,0.0,2025-01,31+ days
+SL11167,2025-01-09,Field Campaign,Karnataka,Rep E,3,New,Open,1,33,146706,0.0,2025-01,31+ days
+SL10170,2025-01-09,Field Campaign,West Bengal,Rep B,3,Contacted,Open,3,28,126189,0.0,2025-01,15-30 days
+SL10272,2025-01-09,Inbound Call,Karnataka,Rep A,4,Contacted,Open,1,8,194972,0.0,2025-01,8-14 days
+SL10369,2025-01-09,Referral,Maharashtra,Rep D,5,New,Open,3,22,257350,0.0,2025-01,15-30 days
+SL11180,2025-01-10,Website,Maharashtra,Rep E,4,Contacted,Open,0,23,178380,0.0,2025-01,15-30 days
+SL11399,2025-01-10,Inbound Call,Telangana,Rep D,5,Lost,Closed - Lost,2,18,280005,0.0,2025-01,15-30 days
+SL10429,2025-01-10,Referral,Maharashtra,Rep E,5,Contacted,Open,2,14,236335,0.0,2025-01,8-14 days
+SL10454,2025-01-10,Inbound Call,Maharashtra,Rep A,10,Contacted,Open,4,24,561140,0.0,2025-01,15-30 days
+SL11493,2025-01-11,Website,Maharashtra,Rep E,10,New,Open,3,2,508930,0.0,2025-01,0-7 days
+SL11300,2025-01-11,Website,Maharashtra,Rep D,4,Lost,Closed - Lost,2,13,227256,0.0,2025-01,8-14 days
+SL10830,2025-01-11,Inbound Call,Telangana,Rep D,3,Qualified,Open,2,18,140763,0.0,2025-01,15-30 days
+SL10138,2025-01-12,Referral,Telangana,Rep D,5,Converted,Won,2,10,223225,213416.0,2025-01,8-14 days
+SL10385,2025-01-12,Partner,Andhra Pradesh,Rep E,6,Converted,Won,4,38,324858,313574.0,2025-01,31+ days
+SL10787,2025-01-12,Inbound Call,Karnataka,Rep A,6,Contacted,Open,1,28,293640,0.0,2025-01,15-30 days
+SL10147,2025-01-13,Referral,Telangana,Rep C,8,Lost,Closed - Lost,3,9,425480,0.0,2025-01,8-14 days
+SL10663,2025-01-13,Inbound Call,Andhra Pradesh,Rep B,3,Converted,Won,3,37,172998,169949.0,2025-01,31+ days
+SL10117,2025-01-14,Inbound Call,Telangana,Rep D,3,Contacted,Open,0,34,133995,0.0,2025-01,31+ days
+SL11446,2025-01-14,Inbound Call,Andhra Pradesh,Rep D,3,Qualified,Open,1,12,142656,0.0,2025-01,8-14 days
+SL10970,2025-01-14,Inbound Call,Telangana,Rep A,3,Qualified,Open,2,12,146817,0.0,2025-01,8-14 days
+SL10844,2025-01-14,Website,West Bengal,Rep D,5,Lost,Closed - Lost,5,23,256490,0.0,2025-01,15-30 days
+SL10328,2025-01-14,Field Campaign,Maharashtra,Rep B,4,Lost,Closed - Lost,4,41,215640,0.0,2025-01,31+ days
+SL11266,2025-01-14,Field Campaign,Maharashtra,Rep B,4,Converted,Won,3,24,213160,202954.0,2025-01,15-30 days
+SL10870,2025-01-15,Referral,Telangana,Rep E,3,New,Open,0,15,135363,0.0,2025-01,15-30 days
+SL11240,2025-01-15,Referral,Andhra Pradesh,Rep C,4,Lost,Closed - Lost,2,20,221032,0.0,2025-01,15-30 days
+SL11452,2025-01-15,Partner,Telangana,Rep D,5,Lost,Closed - Lost,1,16,234845,0.0,2025-01,15-30 days
+SL10902,2025-01-16,Referral,Karnataka,Rep B,3,Lost,Closed - Lost,3,15,148401,0.0,2025-01,15-30 days
+SL11019,2025-01-16,Referral,West Bengal,Rep E,3,Converted,Won,2,1,171219,172936.0,2025-01,0-7 days
+SL11099,2025-01-16,Website,Maharashtra,Rep B,5,Contacted,Open,3,19,236915,0.0,2025-01,15-30 days
+SL10562,2025-01-16,Partner,West Bengal,Rep C,3,Lost,Closed - Lost,3,3,143688,0.0,2025-01,0-7 days
+SL10817,2025-01-16,Referral,Andhra Pradesh,Rep D,2,Lost,Closed - Lost,2,45,112022,0.0,2025-01,31+ days
+SL10250,2025-01-16,Website,Andhra Pradesh,Rep E,3,Qualified,Open,5,32,132588,0.0,2025-01,31+ days
+SL10056,2025-01-16,Referral,Telangana,Rep A,6,Converted,Won,2,12,299136,291824.0,2025-01,8-14 days
+SL11110,2025-01-17,Referral,Karnataka,Rep A,5,Converted,Won,1,17,270290,265867.0,2025-01,15-30 days
+SL10352,2025-01-17,Website,Karnataka,Rep C,6,New,Open,1,23,304782,0.0,2025-01,15-30 days
+SL10811,2025-01-17,Partner,Karnataka,Rep A,4,Converted,Won,2,23,173904,176488.0,2025-01,15-30 days
+SL10397,2025-01-17,Inbound Call,Maharashtra,Rep E,3,Contacted,Open,3,1,150180,0.0,2025-01,0-7 days
+SL11286,2025-01-18,Inbound Call,Maharashtra,Rep C,6,Contacted,Open,3,4,340470,0.0,2025-01,0-7 days
+SL11270,2025-01-18,Website,Maharashtra,Rep E,6,Qualified,Open,3,30,266472,0.0,2025-01,15-30 days
+SL11463,2025-01-18,Inbound Call,West Bengal,Rep E,5,Converted,Won,0,16,222340,209983.0,2025-01,15-30 days
+SL10574,2025-01-18,Inbound Call,West Bengal,Rep B,5,Contacted,Open,2,3,252830,0.0,2025-01,0-7 days
+SL10848,2025-01-19,Referral,Andhra Pradesh,Rep B,6,Contacted,Open,2,44,327522,0.0,2025-01,31+ days
+SL11453,2025-01-19,Partner,Karnataka,Rep B,5,Qualified,Open,4,0,272415,0.0,2025-01,0-7 days
+SL10584,2025-01-19,Partner,Maharashtra,Rep D,2,Converted,Won,4,31,107912,109817.0,2025-01,31+ days
+SL10699,2025-01-19,Field Campaign,West Bengal,Rep C,6,Contacted,Open,1,5,280080,0.0,2025-01,0-7 days
+SL11464,2025-01-19,Field Campaign,Maharashtra,Rep D,3,Contacted,Open,2,29,147456,0.0,2025-01,15-30 days
+SL10887,2025-01-20,Website,Maharashtra,Rep D,3,Contacted,Open,1,9,132228,0.0,2025-01,8-14 days
+SL10898,2025-01-20,Inbound Call,Maharashtra,Rep A,3,Converted,Won,1,35,127464,123247.0,2025-01,31+ days
+SL10546,2025-01-20,Website,Karnataka,Rep B,10,Contacted,Open,3,40,545430,0.0,2025-01,31+ days
+SL11267,2025-01-21,Referral,Karnataka,Rep B,4,Converted,Won,2,3,182012,176514.0,2025-01,0-7 days
+SL10858,2025-01-21,Referral,Karnataka,Rep D,4,Converted,Won,6,44,170128,159531.0,2025-01,31+ days
+SL11026,2025-01-21,Field Campaign,Maharashtra,Rep B,8,New,Open,3,26,365152,0.0,2025-01,15-30 days
+SL11021,2025-01-21,Field Campaign,West Bengal,Rep C,5,Contacted,Open,2,11,258425,0.0,2025-01,8-14 days
+SL10542,2025-01-21,Field Campaign,Telangana,Rep B,3,Qualified,Open,1,38,135057,0.0,2025-01,31+ days
+SL10150,2025-01-22,Field Campaign,Karnataka,Rep D,5,Qualified,Open,0,5,248235,0.0,2025-01,0-7 days
+SL11136,2025-01-22,Website,Karnataka,Rep D,5,Qualified,Open,4,9,229620,0.0,2025-01,8-14 days
+SL11351,2025-01-23,Inbound Call,Telangana,Rep B,10,Converted,Won,2,8,545230,529926.0,2025-01,8-14 days
+SL11470,2025-01-23,Website,Andhra Pradesh,Rep E,6,Contacted,Open,3,35,325254,0.0,2025-01,31+ days
+SL11411,2025-01-23,Website,Telangana,Rep B,10,Qualified,Open,2,36,445970,0.0,2025-01,31+ days
+SL10619,2025-01-23,Referral,West Bengal,Rep C,2,Converted,Won,2,27,93642,89647.0,2025-01,15-30 days
+SL10036,2025-01-24,Website,Telangana,Rep B,3,Contacted,Open,5,38,137892,0.0,2025-01,31+ days
+SL10279,2025-01-24,Inbound Call,Maharashtra,Rep C,3,Qualified,Open,3,30,155925,0.0,2025-01,15-30 days
+SL11456,2025-01-24,Field Campaign,Telangana,Rep B,5,Contacted,Open,5,5,261895,0.0,2025-01,0-7 days
+SL10387,2025-01-25,Field Campaign,Andhra Pradesh,Rep B,3,Qualified,Open,1,13,162144,0.0,2025-01,8-14 days
+SL11035,2025-01-25,Referral,Telangana,Rep C,6,Converted,Won,2,42,278022,264390.0,2025-01,31+ days
+SL10518,2025-01-25,Partner,Karnataka,Rep A,5,Contacted,Open,1,45,272155,0.0,2025-01,31+ days
+SL11362,2025-01-25,Field Campaign,Telangana,Rep B,2,Lost,Closed - Lost,3,31,91258,0.0,2025-01,31+ days
+SL10045,2025-01-25,Referral,Telangana,Rep C,4,New,Open,1,1,223360,0.0,2025-01,0-7 days
+SL10899,2025-01-26,Partner,Maharashtra,Rep E,5,Lost,Closed - Lost,3,41,284520,0.0,2025-01,31+ days
+SL11022,2025-01-27,Inbound Call,Karnataka,Rep E,3,Lost,Closed - Lost,3,12,146901,0.0,2025-01,8-14 days
+SL10659,2025-01-27,Inbound Call,West Bengal,Rep E,5,Lost,Closed - Lost,1,23,261030,0.0,2025-01,15-30 days
+SL10069,2025-01-28,Field Campaign,Andhra Pradesh,Rep B,5,New,Open,6,7,278290,0.0,2025-01,0-7 days
+SL11215,2025-01-28,Inbound Call,Maharashtra,Rep C,3,Lost,Closed - Lost,4,23,136554,0.0,2025-01,15-30 days
+SL11253,2025-01-28,Partner,Telangana,Rep C,6,New,Open,6,27,286374,0.0,2025-01,15-30 days
+SL11055,2025-01-28,Field Campaign,Maharashtra,Rep E,5,Converted,Won,1,42,222940,211742.0,2025-01,31+ days
+SL10217,2025-01-29,Partner,Maharashtra,Rep D,3,Contacted,Open,6,18,127830,0.0,2025-01,15-30 days
+SL10127,2025-01-29,Website,West Bengal,Rep B,6,Contacted,Open,1,22,316500,0.0,2025-01,15-30 days
+SL11027,2025-01-29,Inbound Call,Andhra Pradesh,Rep C,3,Lost,Closed - Lost,3,39,128511,0.0,2025-01,31+ days
+SL11096,2025-01-30,Field Campaign,Karnataka,Rep C,5,Qualified,Open,0,38,249630,0.0,2025-01,31+ days
+SL10439,2025-01-30,Referral,Telangana,Rep A,5,Qualified,Open,3,21,224050,0.0,2025-01,15-30 days
+SL10431,2025-01-31,Inbound Call,Maharashtra,Rep B,6,Qualified,Open,5,41,253764,0.0,2025-01,31+ days
+SL11122,2025-01-31,Website,Telangana,Rep C,3,Converted,Won,2,29,148275,137188.0,2025-01,15-30 days
+SL10246,2025-01-31,Website,Andhra Pradesh,Rep A,2,Converted,Won,3,11,109250,108165.0,2025-01,8-14 days
+SL10678,2025-01-31,Referral,Karnataka,Rep A,2,Lost,Closed - Lost,2,37,113214,0.0,2025-01,31+ days
+SL10280,2025-01-31,Website,Karnataka,Rep B,5,Converted,Won,4,44,216325,207583.0,2025-01,31+ days
+SL11256,2025-01-31,Partner,Karnataka,Rep A,5,Converted,Won,1,14,282005,261480.0,2025-01,8-14 days
+SL11361,2025-01-31,Field Campaign,Karnataka,Rep E,5,Lost,Closed - Lost,2,25,270835,0.0,2025-01,15-30 days
+SL11328,2025-01-31,Referral,Telangana,Rep A,3,Lost,Closed - Lost,2,10,129957,0.0,2025-01,8-14 days
+SL10007,2025-02-01,Website,West Bengal,Rep A,4,Contacted,Open,1,33,227172,0.0,2025-02,31+ days
+SL10196,2025-02-01,Referral,Karnataka,Rep D,5,Lost,Closed - Lost,1,32,238735,0.0,2025-02,31+ days
+SL10753,2025-02-01,Website,Telangana,Rep A,3,Qualified,Open,2,29,165126,0.0,2025-02,15-30 days
+SL10881,2025-02-01,Field Campaign,Andhra Pradesh,Rep B,3,Converted,Won,4,2,157128,157705.0,2025-02,0-7 days
+SL10172,2025-02-02,Inbound Call,Telangana,Rep C,3,Lost,Closed - Lost,0,13,127281,0.0,2025-02,8-14 days
+SL10728,2025-02-02,Partner,Maharashtra,Rep C,2,Converted,Won,1,17,95694,97103.0,2025-02,15-30 days
+SL10695,2025-02-02,Referral,Telangana,Rep A,8,Contacted,Open,0,29,360560,0.0,2025-02,15-30 days
+SL10001,2025-02-02,Referral,Andhra Pradesh,Rep E,2,Qualified,Open,1,14,91526,0.0,2025-02,8-14 days
+SL10359,2025-02-03,Partner,Karnataka,Rep A,2,Contacted,Open,1,32,113678,0.0,2025-02,31+ days
+SL10826,2025-02-03,Referral,West Bengal,Rep E,3,Contacted,Open,3,44,143511,0.0,2025-02,31+ days
+SL10133,2025-02-03,Partner,Telangana,Rep E,3,Contacted,Open,3,2,136482,0.0,2025-02,0-7 days
+SL10910,2025-02-03,Referral,Telangana,Rep D,6,Qualified,Open,2,4,254358,0.0,2025-02,0-7 days
+SL10033,2025-02-03,Website,Telangana,Rep E,5,Converted,Won,4,28,260780,246352.0,2025-02,15-30 days
+SL10243,2025-02-04,Inbound Call,Telangana,Rep E,6,Converted,Won,1,37,295710,300138.0,2025-02,31+ days
+SL10674,2025-02-04,Website,Karnataka,Rep C,2,Contacted,Open,2,23,100176,0.0,2025-02,15-30 days
+SL10977,2025-02-04,Website,Karnataka,Rep C,3,New,Open,2,44,173787,0.0,2025-02,31+ days
+SL10700,2025-02-04,Referral,West Bengal,Rep E,5,Qualified,Open,0,45,260010,0.0,2025-02,31+ days
+SL10951,2025-02-04,Partner,Maharashtra,Rep C,2,New,Open,2,25,114086,0.0,2025-02,15-30 days
+SL10010,2025-02-04,Field Campaign,Andhra Pradesh,Rep C,3,Lost,Closed - Lost,1,4,131175,0.0,2025-02,0-7 days
+SL10376,2025-02-04,Field Campaign,Andhra Pradesh,Rep D,5,Converted,Won,2,20,273400,263514.0,2025-02,15-30 days
+SL10581,2025-02-04,Inbound Call,Telangana,Rep E,3,Qualified,Open,1,41,148794,0.0,2025-02,31+ days
+SL10791,2025-02-04,Inbound Call,Andhra Pradesh,Rep C,3,New,Open,2,17,135636,0.0,2025-02,15-30 days
+SL10087,2025-02-05,Inbound Call,West Bengal,Rep E,5,Contacted,Open,2,19,246370,0.0,2025-02,15-30 days
+SL10218,2025-02-05,Referral,Karnataka,Rep D,5,Qualified,Open,1,27,272800,0.0,2025-02,15-30 days
+SL10588,2025-02-06,Field Campaign,Telangana,Rep E,4,Qualified,Open,3,13,190048,0.0,2025-02,8-14 days
+SL10891,2025-02-06,Inbound Call,Telangana,Rep E,5,Qualified,Open,5,3,255320,0.0,2025-02,0-7 days
+SL11450,2025-02-07,Field Campaign,Andhra Pradesh,Rep C,5,New,Open,3,39,264885,0.0,2025-02,31+ days
+SL10258,2025-02-07,Website,West Bengal,Rep A,10,Converted,Won,0,10,482800,483219.0,2025-02,8-14 days
+SL10580,2025-02-07,Referral,Maharashtra,Rep E,5,Contacted,Open,3,42,269790,0.0,2025-02,31+ days
+SL11289,2025-02-07,Field Campaign,Telangana,Rep A,6,Contacted,Open,2,2,319626,0.0,2025-02,0-7 days
+SL11359,2025-02-07,Website,Telangana,Rep B,5,New,Open,3,15,283815,0.0,2025-02,15-30 days
+SL11436,2025-02-07,Referral,Telangana,Rep D,5,Lost,Closed - Lost,3,5,276680,0.0,2025-02,0-7 days
+SL10171,2025-02-08,Referral,Telangana,Rep A,3,Qualified,Open,1,23,159342,0.0,2025-02,15-30 days
+SL10818,2025-02-08,Referral,Telangana,Rep C,8,Converted,Won,3,29,382144,377653.0,2025-02,15-30 days
+SL11166,2025-02-08,Referral,Telangana,Rep A,5,Qualified,Open,1,45,220790,0.0,2025-02,31+ days
+SL10583,2025-02-08,Field Campaign,Andhra Pradesh,Rep C,4,Contacted,Open,2,4,210660,0.0,2025-02,0-7 days
+SL10460,2025-02-08,Website,Karnataka,Rep D,5,Contacted,Open,1,1,226550,0.0,2025-02,0-7 days
+SL10516,2025-02-08,Inbound Call,West Bengal,Rep A,3,New,Open,4,9,154728,0.0,2025-02,8-14 days
+SL11272,2025-02-09,Referral,West Bengal,Rep E,6,Contacted,Open,4,39,320586,0.0,2025-02,31+ days
+SL10480,2025-02-09,Referral,West Bengal,Rep E,8,Lost,Closed - Lost,0,28,418992,0.0,2025-02,15-30 days
+SL10322,2025-02-09,Field Campaign,Karnataka,Rep C,3,Qualified,Open,1,29,168498,0.0,2025-02,15-30 days
+SL11227,2025-02-09,Field Campaign,Maharashtra,Rep E,5,Converted,Won,1,6,270970,259409.0,2025-02,0-7 days
+SL10310,2025-02-09,Inbound Call,Telangana,Rep B,5,Contacted,Open,1,3,268130,0.0,2025-02,0-7 days
+SL11489,2025-02-10,Website,Maharashtra,Rep A,10,Converted,Won,0,14,506450,501133.0,2025-02,8-14 days
+SL11484,2025-02-10,Partner,Karnataka,Rep E,3,Lost,Closed - Lost,3,12,130038,0.0,2025-02,8-14 days
+SL10808,2025-02-10,Field Campaign,Telangana,Rep C,3,Contacted,Open,1,1,168603,0.0,2025-02,0-7 days
+SL11466,2025-02-10,Referral,Maharashtra,Rep D,3,Converted,Won,1,40,156270,157924.0,2025-02,31+ days
+SL11216,2025-02-11,Referral,Maharashtra,Rep B,3,Converted,Won,1,25,158799,153320.0,2025-02,15-30 days
+SL10873,2025-02-11,Inbound Call,Telangana,Rep D,2,Qualified,Open,1,10,92640,0.0,2025-02,8-14 days
+SL10120,2025-02-11,Referral,Andhra Pradesh,Rep D,5,Converted,Won,1,10,276020,259795.0,2025-02,8-14 days
+SL11321,2025-02-11,Inbound Call,Maharashtra,Rep C,5,Converted,Won,4,7,284910,283892.0,2025-02,0-7 days
+SL10501,2025-02-11,Referral,Telangana,Rep D,3,New,Open,4,42,133011,0.0,2025-02,31+ days
+SL10538,2025-02-12,Website,Andhra Pradesh,Rep A,3,New,Open,1,22,141333,0.0,2025-02,15-30 days
+SL10365,2025-02-12,Partner,Telangana,Rep B,5,Contacted,Open,2,10,237670,0.0,2025-02,8-14 days
+SL11020,2025-02-12,Inbound Call,Telangana,Rep B,5,Lost,Closed - Lost,1,3,221665,0.0,2025-02,0-7 days
+SL10726,2025-02-12,Field Campaign,Maharashtra,Rep D,5,Lost,Closed - Lost,2,3,221305,0.0,2025-02,0-7 days
+SL10497,2025-02-13,Field Campaign,Telangana,Rep D,3,New,Open,3,31,154956,0.0,2025-02,31+ days
+SL10313,2025-02-13,Referral,Maharashtra,Rep A,5,New,Open,1,23,228815,0.0,2025-02,15-30 days
+SL10198,2025-02-13,Inbound Call,Andhra Pradesh,Rep B,5,Converted,Won,2,3,220065,217477.0,2025-02,0-7 days
+SL11157,2025-02-13,Website,Andhra Pradesh,Rep B,8,Contacted,Open,2,6,368520,0.0,2025-02,0-7 days
+SL10863,2025-02-13,Inbound Call,Maharashtra,Rep D,3,Converted,Won,2,30,152547,143936.0,2025-02,15-30 days
+SL11050,2025-02-13,Field Campaign,Telangana,Rep B,5,Contacted,Open,4,21,247600,0.0,2025-02,15-30 days
+SL10946,2025-02-13,Field Campaign,Andhra Pradesh,Rep B,3,Contacted,Open,6,15,149058,0.0,2025-02,15-30 days
+SL10724,2025-02-13,Field Campaign,West Bengal,Rep E,3,Converted,Won,2,24,134664,134753.0,2025-02,15-30 days
+SL11343,2025-02-13,Field Campaign,Maharashtra,Rep D,3,Lost,Closed - Lost,3,32,167712,0.0,2025-02,31+ days
+SL10778,2025-02-13,Field Campaign,Maharashtra,Rep D,5,Lost,Closed - Lost,1,30,266890,0.0,2025-02,15-30 days
+SL10386,2025-02-14,Website,Andhra Pradesh,Rep A,6,Lost,Closed - Lost,6,16,313446,0.0,2025-02,15-30 days
+SL10418,2025-02-14,Field Campaign,Telangana,Rep A,5,Converted,Won,4,1,223935,212441.0,2025-02,0-7 days
+SL10784,2025-02-14,Inbound Call,Telangana,Rep C,4,Converted,Won,3,6,231544,225506.0,2025-02,0-7 days
+SL10783,2025-02-14,Field Campaign,Telangana,Rep A,10,New,Open,3,8,461800,0.0,2025-02,8-14 days
+SL11238,2025-02-15,Inbound Call,Maharashtra,Rep A,5,Lost,Closed - Lost,2,33,259925,0.0,2025-02,31+ days
+SL10874,2025-02-15,Referral,Andhra Pradesh,Rep A,5,Lost,Closed - Lost,2,30,238690,0.0,2025-02,15-30 days
+SL10436,2025-02-15,Inbound Call,Maharashtra,Rep A,3,Lost,Closed - Lost,3,14,154392,0.0,2025-02,8-14 days
+SL11005,2025-02-16,Website,Telangana,Rep A,6,Lost,Closed - Lost,2,28,254814,0.0,2025-02,15-30 days
+SL10221,2025-02-16,Referral,Andhra Pradesh,Rep A,5,Contacted,Open,1,42,242350,0.0,2025-02,31+ days
+SL10018,2025-02-16,Referral,Andhra Pradesh,Rep E,3,Qualified,Open,6,31,151779,0.0,2025-02,31+ days
+SL10157,2025-02-16,Field Campaign,Karnataka,Rep E,8,Lost,Closed - Lost,4,28,413248,0.0,2025-02,15-30 days
+SL10759,2025-02-16,Referral,Telangana,Rep C,4,Contacted,Open,3,26,210008,0.0,2025-02,15-30 days
+SL10705,2025-02-17,Website,Andhra Pradesh,Rep C,3,Contacted,Open,1,20,141579,0.0,2025-02,15-30 days
+SL10434,2025-02-17,Referral,Karnataka,Rep C,3,Qualified,Open,4,21,164850,0.0,2025-02,15-30 days
+SL10945,2025-02-17,Field Campaign,Karnataka,Rep D,10,Lost,Closed - Lost,1,10,447270,0.0,2025-02,8-14 days
+SL10074,2025-02-17,Field Campaign,Telangana,Rep E,4,Converted,Won,1,34,197240,194624.0,2025-02,31+ days
+SL10948,2025-02-18,Inbound Call,Telangana,Rep A,4,Qualified,Open,4,24,213868,0.0,2025-02,15-30 days
+SL10443,2025-02-18,Inbound Call,West Bengal,Rep C,5,Contacted,Open,3,32,225365,0.0,2025-02,31+ days
+SL10670,2025-02-18,Partner,Maharashtra,Rep C,3,New,Open,2,26,143694,0.0,2025-02,15-30 days
+SL10414,2025-02-18,Referral,Telangana,Rep E,8,Contacted,Open,5,44,418960,0.0,2025-02,31+ days
+SL11358,2025-02-19,Partner,Telangana,Rep B,5,Converted,Won,1,23,237405,227682.0,2025-02,15-30 days
+SL10604,2025-02-19,Website,Telangana,Rep D,5,Converted,Won,2,27,232500,227812.0,2025-02,15-30 days
+SL11342,2025-02-19,Inbound Call,Telangana,Rep B,3,Contacted,Open,2,3,163827,0.0,2025-02,0-7 days
+SL10823,2025-02-19,Field Campaign,Maharashtra,Rep D,6,Qualified,Open,1,36,272676,0.0,2025-02,31+ days
+SL10721,2025-02-20,Partner,Andhra Pradesh,Rep B,3,Lost,Closed - Lost,2,34,133674,0.0,2025-02,31+ days
+SL11445,2025-02-20,Field Campaign,Maharashtra,Rep A,2,Converted,Won,1,27,106144,100647.0,2025-02,15-30 days
+SL10682,2025-02-20,Field Campaign,Telangana,Rep A,4,Lost,Closed - Lost,2,20,223424,0.0,2025-02,15-30 days
+SL10769,2025-02-21,Referral,Telangana,Rep A,8,Contacted,Open,3,3,363752,0.0,2025-02,0-7 days
+SL11090,2025-02-21,Inbound Call,Andhra Pradesh,Rep E,5,New,Open,2,0,282210,0.0,2025-02,0-7 days
+SL10620,2025-02-21,Website,Telangana,Rep E,5,New,Open,3,22,284690,0.0,2025-02,15-30 days
+SL10306,2025-02-21,Field Campaign,Karnataka,Rep D,5,Converted,Won,3,13,286665,263889.0,2025-02,8-14 days
+SL10100,2025-02-21,Partner,Telangana,Rep B,4,Converted,Won,1,14,212400,210687.0,2025-02,8-14 days
+SL10329,2025-02-21,Field Campaign,Telangana,Rep C,6,Contacted,Open,2,27,307458,0.0,2025-02,15-30 days
+SL10241,2025-02-21,Field Campaign,West Bengal,Rep A,3,Lost,Closed - Lost,4,40,150942,0.0,2025-02,31+ days
+SL10118,2025-02-21,Inbound Call,Andhra Pradesh,Rep E,5,Converted,Won,1,32,212550,197841.0,2025-02,31+ days
+SL11187,2025-02-21,Field Campaign,Telangana,Rep A,2,Lost,Closed - Lost,3,0,84170,0.0,2025-02,0-7 days
+SL10462,2025-02-21,Inbound Call,Telangana,Rep A,3,Qualified,Open,0,18,136266,0.0,2025-02,15-30 days
+SL10834,2025-02-22,Referral,Maharashtra,Rep A,3,Contacted,Open,1,32,138711,0.0,2025-02,31+ days
+SL11063,2025-02-22,Inbound Call,Karnataka,Rep E,3,Contacted,Open,2,22,167811,0.0,2025-02,15-30 days
+SL10408,2025-02-22,Referral,Karnataka,Rep D,3,Converted,Won,2,29,153264,146759.0,2025-02,15-30 days
+SL10924,2025-02-22,Referral,West Bengal,Rep B,2,Qualified,Open,2,19,101328,0.0,2025-02,15-30 days
+SL10256,2025-02-22,Website,Telangana,Rep E,5,Qualified,Open,2,33,223285,0.0,2025-02,31+ days
+SL10528,2025-02-22,Referral,Andhra Pradesh,Rep A,3,Converted,Won,5,11,137745,137575.0,2025-02,8-14 days
+SL10752,2025-02-23,Partner,Karnataka,Rep A,2,Converted,Won,2,3,106574,99184.0,2025-02,0-7 days
+SL10975,2025-02-23,Field Campaign,Telangana,Rep E,5,Lost,Closed - Lost,1,38,221320,0.0,2025-02,31+ days
+SL10522,2025-02-23,Website,Maharashtra,Rep B,6,Qualified,Open,4,10,327228,0.0,2025-02,8-14 days
+SL11104,2025-02-24,Inbound Call,Telangana,Rep D,8,Converted,Won,0,21,348776,343395.0,2025-02,15-30 days
+SL10938,2025-02-24,Field Campaign,West Bengal,Rep E,3,Qualified,Open,2,41,152718,0.0,2025-02,31+ days
+SL10457,2025-02-24,Field Campaign,West Bengal,Rep D,6,Lost,Closed - Lost,1,18,344574,0.0,2025-02,15-30 days
+SL10182,2025-02-25,Website,Maharashtra,Rep D,2,Lost,Closed - Lost,0,28,109686,0.0,2025-02,15-30 days
+SL10390,2025-02-25,Field Campaign,Telangana,Rep A,10,Converted,Won,4,2,560760,520669.0,2025-02,0-7 days
+SL10357,2025-02-25,Referral,Karnataka,Rep A,5,Converted,Won,1,20,231020,213099.0,2025-02,15-30 days
+SL11481,2025-02-25,Website,West Bengal,Rep E,5,Qualified,Open,2,26,226495,0.0,2025-02,15-30 days
+SL10273,2025-02-25,Partner,Andhra Pradesh,Rep C,2,Contacted,Open,2,42,87482,0.0,2025-02,31+ days
+SL10058,2025-02-26,Referral,Andhra Pradesh,Rep D,5,Contacted,Open,2,29,255105,0.0,2025-02,15-30 days
+SL11229,2025-02-26,Inbound Call,West Bengal,Rep E,8,Qualified,Open,1,21,459280,0.0,2025-02,15-30 days
+SL10961,2025-02-26,Inbound Call,Telangana,Rep D,5,Lost,Closed - Lost,5,28,264470,0.0,2025-02,15-30 days
+SL10884,2025-02-26,Inbound Call,Telangana,Rep D,3,Contacted,Open,3,26,141441,0.0,2025-02,15-30 days
+SL10536,2025-02-26,Partner,Karnataka,Rep C,3,Converted,Won,4,17,140532,133582.0,2025-02,15-30 days
+SL10533,2025-02-26,Website,Karnataka,Rep D,2,Qualified,Open,3,24,102156,0.0,2025-02,15-30 days
+SL11046,2025-02-26,Website,West Bengal,Rep E,3,New,Open,2,17,151062,0.0,2025-02,15-30 days
+SL11406,2025-02-26,Inbound Call,Telangana,Rep D,8,Converted,Won,1,45,384440,387092.0,2025-02,31+ days
+SL10937,2025-02-27,Field Campaign,Maharashtra,Rep A,6,Contacted,Open,5,2,271176,0.0,2025-02,0-7 days
+SL10847,2025-02-27,Referral,Telangana,Rep B,5,Converted,Won,2,42,251205,249648.0,2025-02,31+ days
+SL10750,2025-02-27,Field Campaign,Telangana,Rep E,6,Qualified,Open,5,37,252852,0.0,2025-02,31+ days
+SL10287,2025-02-28,Website,Maharashtra,Rep D,3,Qualified,Open,7,35,149697,0.0,2025-02,31+ days
+SL10083,2025-02-28,Website,Maharashtra,Rep D,6,Lost,Closed - Lost,3,3,255618,0.0,2025-02,0-7 days
+SL10178,2025-02-28,Inbound Call,Karnataka,Rep D,3,Contacted,Open,1,20,151506,0.0,2025-02,15-30 days
+SL11076,2025-03-01,Referral,Maharashtra,Rep B,3,Contacted,Open,1,27,131979,0.0,2025-03,15-30 days
+SL11487,2025-03-01,Referral,Telangana,Rep D,2,Converted,Won,1,9,88586,81794.0,2025-03,8-14 days
+SL10041,2025-03-02,Referral,West Bengal,Rep D,2,Lost,Closed - Lost,4,21,93622,0.0,2025-03,15-30 days
+SL10187,2025-03-02,Partner,Karnataka,Rep A,3,Lost,Closed - Lost,2,15,140073,0.0,2025-03,15-30 days
+SL10532,2025-03-02,Website,Telangana,Rep C,6,Contacted,Open,2,10,263496,0.0,2025-03,8-14 days
+SL10350,2025-03-02,Referral,West Bengal,Rep B,6,Lost,Closed - Lost,2,19,327066,0.0,2025-03,15-30 days
+SL11078,2025-03-02,Field Campaign,Maharashtra,Rep E,5,Lost,Closed - Lost,6,22,223000,0.0,2025-03,15-30 days
+SL10623,2025-03-02,Website,Telangana,Rep D,5,Converted,Won,2,14,221140,207931.0,2025-03,8-14 days
+SL10168,2025-03-02,Referral,Andhra Pradesh,Rep C,3,Contacted,Open,2,2,160353,0.0,2025-03,0-7 days
+SL10467,2025-03-02,Website,Andhra Pradesh,Rep B,4,Contacted,Open,0,38,193684,0.0,2025-03,31+ days
+SL10703,2025-03-03,Inbound Call,Telangana,Rep C,3,Lost,Closed - Lost,2,15,167097,0.0,2025-03,15-30 days
+SL10685,2025-03-03,Referral,Karnataka,Rep C,2,Converted,Won,0,17,114858,112242.0,2025-03,15-30 days
+SL10704,2025-03-04,Partner,West Bengal,Rep D,5,Converted,Won,3,38,255565,259584.0,2025-03,31+ days
+SL11433,2025-03-04,Inbound Call,Andhra Pradesh,Rep C,3,New,Open,2,34,126018,0.0,2025-03,31+ days
+SL11193,2025-03-04,Website,Telangana,Rep E,5,Lost,Closed - Lost,3,4,282380,0.0,2025-03,0-7 days
+SL10262,2025-03-04,Field Campaign,Andhra Pradesh,Rep D,5,Converted,Won,0,9,257645,240796.0,2025-03,8-14 days
+SL11032,2025-03-05,Inbound Call,Telangana,Rep C,6,Contacted,Open,4,41,320940,0.0,2025-03,31+ days
+SL10259,2025-03-05,Inbound Call,Andhra Pradesh,Rep E,2,Lost,Closed - Lost,3,2,90974,0.0,2025-03,0-7 days
+SL10908,2025-03-05,Inbound Call,Telangana,Rep D,3,Lost,Closed - Lost,1,23,135951,0.0,2025-03,15-30 days
+SL10411,2025-03-05,Referral,Maharashtra,Rep A,3,Converted,Won,3,29,142698,134661.0,2025-03,15-30 days
+SL10544,2025-03-05,Website,West Bengal,Rep A,4,Qualified,Open,1,11,225696,0.0,2025-03,8-14 days
+SL11174,2025-03-06,Website,Andhra Pradesh,Rep A,5,Contacted,Open,1,35,288515,0.0,2025-03,31+ days
+SL10661,2025-03-06,Inbound Call,Maharashtra,Rep A,10,Qualified,Open,1,36,485990,0.0,2025-03,31+ days
+SL11405,2025-03-06,Field Campaign,Telangana,Rep D,5,Contacted,Open,2,2,288265,0.0,2025-03,0-7 days
+SL10761,2025-03-06,Referral,Telangana,Rep D,5,Converted,Won,1,45,265360,244340.0,2025-03,31+ days
+SL10230,2025-03-06,Referral,West Bengal,Rep E,4,Contacted,Open,2,20,204308,0.0,2025-03,15-30 days
+SL10251,2025-03-07,Referral,Telangana,Rep D,3,Contacted,Open,3,32,168165,0.0,2025-03,31+ days
+SL10349,2025-03-07,Inbound Call,West Bengal,Rep A,3,Contacted,Open,4,40,144906,0.0,2025-03,31+ days
+SL10392,2025-03-07,Inbound Call,Maharashtra,Rep E,3,Qualified,Open,1,9,168042,0.0,2025-03,8-14 days
+SL10635,2025-03-08,Partner,Karnataka,Rep D,6,Qualified,Open,2,28,338838,0.0,2025-03,15-30 days
+SL10469,2025-03-08,Field Campaign,Telangana,Rep A,2,Qualified,Open,1,8,84780,0.0,2025-03,8-14 days
+SL10023,2025-03-08,Field Campaign,Maharashtra,Rep C,6,Converted,Won,6,5,301428,293144.0,2025-03,0-7 days
+SL11106,2025-03-08,Partner,Telangana,Rep E,5,Converted,Won,1,42,242075,238085.0,2025-03,31+ days
+SL10564,2025-03-08,Referral,Telangana,Rep B,3,New,Open,3,27,150036,0.0,2025-03,15-30 days
+SL10912,2025-03-08,Field Campaign,West Bengal,Rep D,6,Contacted,Open,3,24,260934,0.0,2025-03,15-30 days
+SL11432,2025-03-09,Partner,Telangana,Rep A,3,Qualified,Open,2,15,153699,0.0,2025-03,15-30 days
+SL10253,2025-03-10,Referral,West Bengal,Rep B,4,Lost,Closed - Lost,4,19,180988,0.0,2025-03,15-30 days
+SL11345,2025-03-10,Partner,Telangana,Rep C,5,Contacted,Open,2,6,218520,0.0,2025-03,0-7 days
+SL11326,2025-03-10,Field Campaign,Andhra Pradesh,Rep D,3,Qualified,Open,1,22,159765,0.0,2025-03,15-30 days
+SL11178,2025-03-11,Inbound Call,West Bengal,Rep C,5,Qualified,Open,1,43,272735,0.0,2025-03,31+ days
+SL10072,2025-03-11,Field Campaign,Telangana,Rep E,6,Converted,Won,1,0,315030,297722.0,2025-03,0-7 days
+SL10888,2025-03-12,Partner,Telangana,Rep E,3,Converted,Won,2,6,158490,150430.0,2025-03,0-7 days
+SL10523,2025-03-12,Website,West Bengal,Rep E,6,Converted,Won,1,45,259794,257522.0,2025-03,31+ days
+SL11115,2025-03-12,Field Campaign,Telangana,Rep A,5,Contacted,Open,3,7,272200,0.0,2025-03,0-7 days
+SL11113,2025-03-12,Partner,Karnataka,Rep B,3,Lost,Closed - Lost,1,34,149088,0.0,2025-03,31+ days
+SL10993,2025-03-13,Referral,West Bengal,Rep C,3,New,Open,3,12,159336,0.0,2025-03,8-14 days
+SL10052,2025-03-13,Website,Maharashtra,Rep C,5,Qualified,Open,2,43,226635,0.0,2025-03,31+ days
+SL10398,2025-03-13,Inbound Call,Maharashtra,Rep E,5,Converted,Won,4,39,224290,221094.0,2025-03,31+ days
+SL10543,2025-03-13,Field Campaign,Maharashtra,Rep E,3,Lost,Closed - Lost,1,29,146130,0.0,2025-03,15-30 days
+SL10838,2025-03-14,Field Campaign,Andhra Pradesh,Rep C,5,Qualified,Open,1,19,289385,0.0,2025-03,15-30 days
+SL10426,2025-03-14,Inbound Call,Andhra Pradesh,Rep D,3,Converted,Won,1,3,133071,133983.0,2025-03,0-7 days
+SL10102,2025-03-14,Referral,Maharashtra,Rep A,8,Converted,Won,1,0,353376,337748.0,2025-03,0-7 days
+SL10664,2025-03-15,Partner,Karnataka,Rep B,4,Qualified,Open,6,30,192016,0.0,2025-03,15-30 days
+SL10224,2025-03-15,Partner,Andhra Pradesh,Rep A,5,Converted,Won,3,43,262805,252083.0,2025-03,31+ days
+SL10872,2025-03-15,Field Campaign,Telangana,Rep E,10,Qualified,Open,1,36,516500,0.0,2025-03,31+ days
+SL11364,2025-03-15,Field Campaign,West Bengal,Rep E,6,New,Open,2,7,305778,0.0,2025-03,0-7 days
+SL10339,2025-03-15,Field Campaign,Andhra Pradesh,Rep D,3,Converted,Won,1,27,140379,141027.0,2025-03,15-30 days
+SL10653,2025-03-15,Partner,Telangana,Rep C,5,Contacted,Open,3,42,227240,0.0,2025-03,31+ days
+SL11085,2025-03-15,Referral,Andhra Pradesh,Rep A,5,Qualified,Open,0,16,243330,0.0,2025-03,15-30 days
+SL10009,2025-03-15,Referral,Telangana,Rep D,6,Lost,Closed - Lost,1,40,296322,0.0,2025-03,31+ days
+SL11474,2025-03-17,Referral,Andhra Pradesh,Rep D,10,Lost,Closed - Lost,3,21,532350,0.0,2025-03,15-30 days
+SL10735,2025-03-18,Field Campaign,Telangana,Rep B,5,Converted,Won,3,32,233460,215028.0,2025-03,31+ days
+SL11072,2025-03-18,Field Campaign,Andhra Pradesh,Rep A,2,Converted,Won,1,45,96712,97634.0,2025-03,31+ days
+SL10142,2025-03-20,Partner,Maharashtra,Rep D,2,Converted,Won,1,40,92842,91241.0,2025-03,31+ days
+SL11395,2025-03-20,Website,Telangana,Rep C,2,New,Open,2,16,114674,0.0,2025-03,15-30 days
+SL10964,2025-03-21,Partner,Karnataka,Rep A,6,New,Open,0,19,287016,0.0,2025-03,15-30 days
+SL10903,2025-03-21,Referral,Telangana,Rep A,4,Qualified,Open,5,39,204924,0.0,2025-03,31+ days
+SL11355,2025-03-22,Field Campaign,West Bengal,Rep C,2,Lost,Closed - Lost,3,23,101996,0.0,2025-03,15-30 days
+SL10363,2025-03-23,Field Campaign,Andhra Pradesh,Rep D,3,Lost,Closed - Lost,4,20,144408,0.0,2025-03,15-30 days
+SL11257,2025-03-23,Field Campaign,Andhra Pradesh,Rep D,3,New,Open,2,35,138972,0.0,2025-03,31+ days
+SL10078,2025-03-24,Referral,Telangana,Rep B,2,Contacted,Open,3,28,103102,0.0,2025-03,15-30 days
+SL10976,2025-03-24,Referral,Maharashtra,Rep E,3,Converted,Won,4,40,153249,151414.0,2025-03,31+ days
+SL10032,2025-03-24,Partner,Telangana,Rep D,3,New,Open,3,6,144210,0.0,2025-03,0-7 days
+SL10567,2025-03-25,Field Campaign,Telangana,Rep B,5,Qualified,Open,1,24,269815,0.0,2025-03,15-30 days
+SL10412,2025-03-25,Field Campaign,Andhra Pradesh,Rep C,5,Lost,Closed - Lost,4,11,216525,0.0,2025-03,8-14 days
+SL10626,2025-03-26,Referral,Telangana,Rep A,2,Lost,Closed - Lost,2,11,86206,0.0,2025-03,8-14 days
+SL10486,2025-03-26,Referral,Andhra Pradesh,Rep A,3,Lost,Closed - Lost,2,13,126780,0.0,2025-03,8-14 days
+SL11479,2025-03-26,Referral,Maharashtra,Rep D,3,Qualified,Open,0,15,127866,0.0,2025-03,15-30 days
+SL10326,2025-03-26,Website,Karnataka,Rep E,4,Converted,Won,2,15,189172,176443.0,2025-03,15-30 days
+SL11112,2025-03-26,Partner,Telangana,Rep A,5,Qualified,Open,2,13,288805,0.0,2025-03,8-14 days
+SL11288,2025-03-27,Referral,Karnataka,Rep D,6,Converted,Won,2,3,311652,287660.0,2025-03,0-7 days
+SL10148,2025-03-27,Referral,Telangana,Rep A,3,Converted,Won,2,12,142497,132278.0,2025-03,8-14 days
+SL10637,2025-03-27,Inbound Call,Telangana,Rep E,2,Converted,Won,3,26,96364,94775.0,2025-03,15-30 days
+SL11386,2025-03-27,Field Campaign,Telangana,Rep E,2,Qualified,Open,3,3,88340,0.0,2025-03,0-7 days
+SL11291,2025-03-27,Website,West Bengal,Rep C,6,Lost,Closed - Lost,2,37,253794,0.0,2025-03,31+ days
+SL10719,2025-03-28,Inbound Call,Karnataka,Rep C,3,Contacted,Open,4,21,131523,0.0,2025-03,15-30 days
+SL10327,2025-03-28,Field Campaign,Karnataka,Rep B,3,Contacted,Open,2,6,152664,0.0,2025-03,0-7 days
+SL10510,2025-03-28,Partner,Andhra Pradesh,Rep C,4,New,Open,2,43,199980,0.0,2025-03,31+ days
+SL10566,2025-03-28,Inbound Call,Karnataka,Rep D,5,Contacted,Open,0,37,259650,0.0,2025-03,31+ days
+SL11308,2025-03-28,Field Campaign,West Bengal,Rep B,6,Lost,Closed - Lost,2,18,269034,0.0,2025-03,15-30 days
+SL11265,2025-03-29,Website,West Bengal,Rep B,5,Qualified,Open,3,11,268420,0.0,2025-03,8-14 days
+SL10593,2025-03-29,Field Campaign,Andhra Pradesh,Rep D,3,Qualified,Open,1,0,138078,0.0,2025-03,0-7 days
+SL10854,2025-03-29,Inbound Call,Maharashtra,Rep D,5,Contacted,Open,1,34,260925,0.0,2025-03,31+ days
+SL10384,2025-03-29,Inbound Call,Karnataka,Rep A,3,Contacted,Open,2,3,145203,0.0,2025-03,0-7 days
+SL10097,2025-03-29,Website,West Bengal,Rep D,5,Converted,Won,4,39,275240,268283.0,2025-03,31+ days
+SL11047,2025-03-29,Field Campaign,Maharashtra,Rep D,10,Contacted,Open,2,24,450830,0.0,2025-03,15-30 days
+SL10832,2025-03-29,Website,Telangana,Rep B,6,Contacted,Open,2,8,258288,0.0,2025-03,8-14 days
+SL10189,2025-03-29,Partner,Andhra Pradesh,Rep A,6,Qualified,Open,3,35,316872,0.0,2025-03,31+ days
+SL11402,2025-03-30,Referral,Telangana,Rep E,2,Converted,Won,2,1,103964,102113.0,2025-03,0-7 days
+SL11251,2025-03-30,Inbound Call,Andhra Pradesh,Rep B,2,Lost,Closed - Lost,3,40,90226,0.0,2025-03,31+ days
+SL11124,2025-03-30,Partner,Telangana,Rep D,5,Qualified,Open,3,20,233405,0.0,2025-03,15-30 days
+SL10857,2025-03-31,Partner,Telangana,Rep E,5,Converted,Won,5,32,225410,225880.0,2025-03,31+ days
+SL10119,2025-03-31,Referral,Andhra Pradesh,Rep B,5,Contacted,Open,1,34,217150,0.0,2025-03,31+ days
+SL11013,2025-03-31,Referral,Telangana,Rep E,5,Converted,Won,1,1,218770,213876.0,2025-03,0-7 days
+SL11107,2025-03-31,Referral,Karnataka,Rep B,2,New,Open,4,45,107650,0.0,2025-03,31+ days
+SL10989,2025-03-31,Field Campaign,Telangana,Rep C,4,Converted,Won,2,0,177200,171849.0,2025-03,0-7 days
+SL10831,2025-03-31,Partner,Telangana,Rep A,6,Lost,Closed - Lost,7,31,252390,0.0,2025-03,31+ days
+SL11454,2025-03-31,Referral,Karnataka,Rep C,2,Qualified,Open,4,15,115458,0.0,2025-03,15-30 days
+SL10315,2025-03-31,Website,Karnataka,Rep C,4,Contacted,Open,1,35,173272,0.0,2025-03,31+ days
+SL10508,2025-04-01,Inbound Call,Karnataka,Rep B,5,Converted,Won,2,7,211970,211414.0,2025-04,0-7 days
+SL10925,2025-04-01,Inbound Call,Karnataka,Rep A,8,Lost,Closed - Lost,4,16,385144,0.0,2025-04,15-30 days
+SL10568,2025-04-02,Referral,Karnataka,Rep C,4,Contacted,Open,2,11,193960,0.0,2025-04,8-14 days
+SL11413,2025-04-02,Website,West Bengal,Rep D,5,Converted,Won,2,33,243600,236854.0,2025-04,31+ days
+SL10483,2025-04-02,Referral,Karnataka,Rep C,3,New,Open,4,39,133965,0.0,2025-04,31+ days
+SL10617,2025-04-02,Referral,Andhra Pradesh,Rep A,5,New,Open,2,7,257410,0.0,2025-04,0-7 days
+SL10696,2025-04-03,Field Campaign,Andhra Pradesh,Rep D,10,Lost,Closed - Lost,2,8,567020,0.0,2025-04,8-14 days
+SL11307,2025-04-03,Partner,Andhra Pradesh,Rep C,5,Converted,Won,4,35,214040,214637.0,2025-04,31+ days
+SL10919,2025-04-03,Referral,Telangana,Rep D,3,Converted,Won,5,17,161487,157984.0,2025-04,15-30 days
+SL10933,2025-04-04,Inbound Call,Andhra Pradesh,Rep A,5,Contacted,Open,4,42,275600,0.0,2025-04,31+ days
+SL10346,2025-04-04,Website,West Bengal,Rep B,3,Contacted,Open,1,34,132135,0.0,2025-04,31+ days
+SL11425,2025-04-04,Website,Maharashtra,Rep B,5,Contacted,Open,1,45,256675,0.0,2025-04,31+ days
+SL11179,2025-04-05,Referral,West Bengal,Rep C,6,Contacted,Open,3,36,321432,0.0,2025-04,31+ days
+SL10380,2025-04-06,Partner,Telangana,Rep A,4,Lost,Closed - Lost,1,30,225364,0.0,2025-04,15-30 days
+SL10211,2025-04-06,Field Campaign,West Bengal,Rep B,6,Converted,Won,1,43,259224,257264.0,2025-04,31+ days
+SL11297,2025-04-06,Website,Andhra Pradesh,Rep B,5,Lost,Closed - Lost,3,22,242320,0.0,2025-04,15-30 days
+SL10209,2025-04-07,Field Campaign,Telangana,Rep C,3,Converted,Won,3,37,172077,171618.0,2025-04,31+ days
+SL11459,2025-04-07,Referral,Andhra Pradesh,Rep C,5,Converted,Won,1,45,272945,254439.0,2025-04,31+ days
+SL10206,2025-04-08,Partner,Andhra Pradesh,Rep B,3,Qualified,Open,1,26,144162,0.0,2025-04,15-30 days
+SL11429,2025-04-08,Referral,Telangana,Rep D,6,New,Open,2,21,320634,0.0,2025-04,15-30 days
+SL11261,2025-04-08,Referral,West Bengal,Rep E,3,Qualified,Open,3,12,145386,0.0,2025-04,8-14 days
+SL10618,2025-04-08,Referral,Karnataka,Rep B,6,Lost,Closed - Lost,3,35,293976,0.0,2025-04,31+ days
+SL10292,2025-04-08,Field Campaign,Andhra Pradesh,Rep D,2,Contacted,Open,0,42,89748,0.0,2025-04,31+ days
+SL10890,2025-04-09,Inbound Call,Andhra Pradesh,Rep B,8,Contacted,Open,2,4,430888,0.0,2025-04,0-7 days
+SL11011,2025-04-09,Website,Telangana,Rep D,3,Converted,Won,2,43,145728,144026.0,2025-04,31+ days
+SL10744,2025-04-09,Inbound Call,Karnataka,Rep D,3,Converted,Won,2,28,137811,128532.0,2025-04,15-30 days
+SL11123,2025-04-09,Partner,Maharashtra,Rep E,5,Qualified,Open,1,44,219365,0.0,2025-04,31+ days
+SL10509,2025-04-09,Field Campaign,Karnataka,Rep B,5,Contacted,Open,2,14,221670,0.0,2025-04,8-14 days
+SL10779,2025-04-09,Referral,Karnataka,Rep A,3,Contacted,Open,2,7,167880,0.0,2025-04,0-7 days
+SL10216,2025-04-10,Field Campaign,Maharashtra,Rep C,3,Converted,Won,3,4,142086,137606.0,2025-04,0-7 days
+SL10281,2025-04-11,Field Campaign,Karnataka,Rep C,3,Contacted,Open,3,26,171681,0.0,2025-04,15-30 days
+SL11491,2025-04-11,Website,Telangana,Rep A,3,Qualified,Open,3,32,167295,0.0,2025-04,31+ days
+SL10143,2025-04-11,Referral,Telangana,Rep C,5,Converted,Won,1,12,227875,210369.0,2025-04,8-14 days
+SL10505,2025-04-11,Referral,West Bengal,Rep E,2,Lost,Closed - Lost,3,33,109654,0.0,2025-04,31+ days
+SL11322,2025-04-11,Website,Telangana,Rep B,6,Converted,Won,3,22,290904,279492.0,2025-04,15-30 days
+SL10111,2025-04-12,Inbound Call,Maharashtra,Rep A,6,Converted,Won,2,33,322602,309591.0,2025-04,31+ days
+SL10413,2025-04-12,Inbound Call,Andhra Pradesh,Rep B,4,Contacted,Open,1,42,204280,0.0,2025-04,31+ days
+SL10950,2025-04-12,Inbound Call,West Bengal,Rep B,5,Contacted,Open,1,42,268425,0.0,2025-04,31+ days
+SL11192,2025-04-12,Website,Telangana,Rep E,3,Qualified,Open,2,37,165639,0.0,2025-04,31+ days
+SL10039,2025-04-12,Inbound Call,Telangana,Rep B,3,Contacted,Open,5,31,126630,0.0,2025-04,31+ days
+SL10152,2025-04-13,Referral,Maharashtra,Rep C,6,Lost,Closed - Lost,2,34,292320,0.0,2025-04,31+ days
+SL10399,2025-04-13,Field Campaign,Karnataka,Rep E,8,Contacted,Open,2,14,428688,0.0,2025-04,8-14 days
+SL10314,2025-04-13,Field Campaign,Andhra Pradesh,Rep E,8,Converted,Won,1,22,414856,384075.0,2025-04,15-30 days
+SL11028,2025-04-13,Website,Andhra Pradesh,Rep E,3,Lost,Closed - Lost,1,25,158442,0.0,2025-04,15-30 days
+SL10534,2025-04-14,Field Campaign,Telangana,Rep B,5,Converted,Won,5,5,229110,216571.0,2025-04,0-7 days
+SL10814,2025-04-14,Partner,West Bengal,Rep E,5,Converted,Won,1,13,282055,272789.0,2025-04,8-14 days
+SL10573,2025-04-14,Referral,Telangana,Rep D,5,Contacted,Open,3,35,266380,0.0,2025-04,31+ days
+SL11209,2025-04-14,Inbound Call,Telangana,Rep C,2,Converted,Won,3,21,108508,101335.0,2025-04,15-30 days
+SL11382,2025-04-14,Inbound Call,West Bengal,Rep A,3,Lost,Closed - Lost,1,14,161538,0.0,2025-04,8-14 days
+SL11410,2025-04-14,Referral,Telangana,Rep C,3,Converted,Won,4,23,157521,147682.0,2025-04,15-30 days
+SL10299,2025-04-14,Inbound Call,Telangana,Rep C,6,Contacted,Open,1,5,253434,0.0,2025-04,0-7 days
+SL10450,2025-04-15,Inbound Call,West Bengal,Rep A,5,Qualified,Open,4,41,253770,0.0,2025-04,31+ days
+SL10660,2025-04-16,Inbound Call,Karnataka,Rep C,3,Lost,Closed - Lost,1,32,155688,0.0,2025-04,31+ days
+SL10481,2025-04-16,Referral,Telangana,Rep E,8,Lost,Closed - Lost,4,36,433792,0.0,2025-04,31+ days
+SL11483,2025-04-16,Referral,Karnataka,Rep E,6,Lost,Closed - Lost,3,30,345954,0.0,2025-04,15-30 days
+SL10841,2025-04-16,Referral,West Bengal,Rep E,3,Qualified,Open,3,38,148719,0.0,2025-04,31+ days
+SL10096,2025-04-16,Partner,Telangana,Rep D,10,Contacted,Open,1,3,527570,0.0,2025-04,0-7 days
+SL11230,2025-04-16,Referral,Karnataka,Rep D,3,New,Open,5,11,143952,0.0,2025-04,8-14 days
+SL10855,2025-04-16,Referral,Karnataka,Rep C,8,Converted,Won,1,26,362080,361408.0,2025-04,15-30 days
+SL10495,2025-04-16,Website,Andhra Pradesh,Rep E,5,New,Open,2,37,213850,0.0,2025-04,31+ days
+SL10342,2025-04-17,Field Campaign,West Bengal,Rep B,4,Qualified,Open,4,44,179368,0.0,2025-04,31+ days
+SL11114,2025-04-17,Field Campaign,Karnataka,Rep C,5,New,Open,1,41,269685,0.0,2025-04,31+ days
+SL10271,2025-04-18,Partner,Telangana,Rep B,5,New,Open,2,34,269430,0.0,2025-04,31+ days
+SL10796,2025-04-18,Website,West Bengal,Rep D,5,Lost,Closed - Lost,1,14,276160,0.0,2025-04,8-14 days
+SL10154,2025-04-18,Field Campaign,West Bengal,Rep B,3,Qualified,Open,1,26,132174,0.0,2025-04,15-30 days
+SL11451,2025-04-18,Referral,West Bengal,Rep A,3,Converted,Won,4,27,134130,133599.0,2025-04,15-30 days
+SL10419,2025-04-19,Inbound Call,Karnataka,Rep A,8,Lost,Closed - Lost,1,22,409304,0.0,2025-04,15-30 days
+SL11239,2025-04-19,Partner,Telangana,Rep D,8,Contacted,Open,1,24,357808,0.0,2025-04,15-30 days
+SL10638,2025-04-19,Website,West Bengal,Rep E,2,New,Open,3,33,98356,0.0,2025-04,31+ days
+SL11338,2025-04-19,Website,Andhra Pradesh,Rep A,5,Qualified,Open,2,44,262185,0.0,2025-04,31+ days
+SL10928,2025-04-20,Website,Andhra Pradesh,Rep A,6,Lost,Closed - Lost,1,45,273372,0.0,2025-04,31+ days
+SL10442,2025-04-20,Website,Andhra Pradesh,Rep E,2,Lost,Closed - Lost,4,11,96510,0.0,2025-04,8-14 days
+SL10353,2025-04-20,Inbound Call,Andhra Pradesh,Rep B,6,Contacted,Open,2,36,327408,0.0,2025-04,31+ days
+SL10971,2025-04-20,Referral,Telangana,Rep C,5,Contacted,Open,3,17,242360,0.0,2025-04,15-30 days
+SL11316,2025-04-20,Partner,Maharashtra,Rep B,6,Converted,Won,1,15,305814,284748.0,2025-04,15-30 days
+SL11403,2025-04-20,Inbound Call,Telangana,Rep C,3,Lost,Closed - Lost,4,14,146913,0.0,2025-04,8-14 days
+SL11400,2025-04-20,Referral,Maharashtra,Rep A,2,Contacted,Open,1,45,103238,0.0,2025-04,31+ days
+SL10263,2025-04-20,Field Campaign,Telangana,Rep C,8,Converted,Won,0,32,337768,340969.0,2025-04,31+ days
+SL11476,2025-04-21,Referral,Maharashtra,Rep A,3,New,Open,1,31,165198,0.0,2025-04,31+ days
+SL10307,2025-04-21,Partner,Telangana,Rep B,4,Lost,Closed - Lost,0,33,176552,0.0,2025-04,31+ days
+SL11367,2025-04-21,Referral,Andhra Pradesh,Rep A,6,Converted,Won,5,38,339522,329228.0,2025-04,31+ days
+SL10802,2025-04-21,Website,Telangana,Rep B,5,Contacted,Open,1,31,236915,0.0,2025-04,31+ days
+SL10190,2025-04-21,Referral,Maharashtra,Rep E,5,New,Open,0,45,250540,0.0,2025-04,31+ days
+SL10136,2025-04-21,Website,Maharashtra,Rep B,2,Lost,Closed - Lost,1,26,95472,0.0,2025-04,15-30 days
+SL10226,2025-04-22,Field Campaign,Telangana,Rep D,3,Converted,Won,2,15,134166,136095.0,2025-04,15-30 days
+SL11391,2025-04-22,Partner,Telangana,Rep E,10,Converted,Won,3,15,539480,498122.0,2025-04,15-30 days
+SL11105,2025-04-22,Inbound Call,Andhra Pradesh,Rep A,5,Qualified,Open,0,16,259055,0.0,2025-04,15-30 days
+SL11155,2025-04-22,Field Campaign,West Bengal,Rep A,3,Qualified,Open,2,38,170601,0.0,2025-04,31+ days
+SL10952,2025-04-22,Partner,West Bengal,Rep E,5,Lost,Closed - Lost,3,9,268325,0.0,2025-04,8-14 days
+SL11186,2025-04-23,Referral,Karnataka,Rep C,2,Lost,Closed - Lost,3,22,94676,0.0,2025-04,15-30 days
+SL10239,2025-04-23,Website,Telangana,Rep D,3,Qualified,Open,3,34,164040,0.0,2025-04,31+ days
+SL10333,2025-04-24,Partner,Telangana,Rep C,5,Contacted,Open,3,15,248010,0.0,2025-04,15-30 days
+SL11060,2025-04-24,Referral,Telangana,Rep D,3,Qualified,Open,0,24,145560,0.0,2025-04,15-30 days
+SL10526,2025-04-24,Website,Telangana,Rep E,5,Lost,Closed - Lost,5,9,270160,0.0,2025-04,8-14 days
+SL10400,2025-04-24,Partner,Maharashtra,Rep B,6,Qualified,Open,4,34,343236,0.0,2025-04,31+ days
+SL10748,2025-04-25,Field Campaign,Telangana,Rep B,3,Lost,Closed - Lost,0,37,127425,0.0,2025-04,31+ days
+SL11462,2025-04-25,Website,Maharashtra,Rep C,3,Qualified,Open,1,37,139407,0.0,2025-04,31+ days
+SL10749,2025-04-25,Website,West Bengal,Rep C,3,Lost,Closed - Lost,1,18,157755,0.0,2025-04,15-30 days
+SL11034,2025-04-25,Referral,Telangana,Rep C,3,Converted,Won,1,12,137445,133572.0,2025-04,8-14 days
+SL10447,2025-04-25,Referral,Maharashtra,Rep D,5,Lost,Closed - Lost,2,26,268625,0.0,2025-04,15-30 days
+SL11014,2025-04-25,Referral,Andhra Pradesh,Rep A,3,Lost,Closed - Lost,3,41,149808,0.0,2025-04,31+ days
+SL10088,2025-04-25,Partner,Andhra Pradesh,Rep A,8,Converted,Won,4,17,359328,352892.0,2025-04,15-30 days
+SL10968,2025-04-26,Field Campaign,Telangana,Rep D,3,Converted,Won,5,18,148776,145275.0,2025-04,15-30 days
+SL10799,2025-04-26,Website,West Bengal,Rep A,3,Contacted,Open,1,33,156258,0.0,2025-04,31+ days
+SL10368,2025-04-26,Inbound Call,West Bengal,Rep A,3,New,Open,4,12,172206,0.0,2025-04,8-14 days
+SL10338,2025-04-26,Inbound Call,Telangana,Rep D,2,Lost,Closed - Lost,1,32,88340,0.0,2025-04,31+ days
+SL11177,2025-04-26,Website,Telangana,Rep D,3,Converted,Won,3,8,126759,121613.0,2025-04,8-14 days
+SL10988,2025-04-26,Referral,Telangana,Rep C,3,Converted,Won,3,2,142740,137531.0,2025-04,0-7 days
+SL10309,2025-04-26,Field Campaign,Andhra Pradesh,Rep A,5,Contacted,Open,2,1,248280,0.0,2025-04,0-7 days
+SL10554,2025-04-27,Referral,Karnataka,Rep D,3,Converted,Won,2,11,145527,136867.0,2025-04,8-14 days
+SL10525,2025-04-27,Referral,Maharashtra,Rep A,5,Qualified,Open,2,0,266315,0.0,2025-04,0-7 days
+SL11435,2025-04-27,Field Campaign,Telangana,Rep B,3,Converted,Won,4,34,140595,130774.0,2025-04,31+ days
+SL10403,2025-04-27,Referral,Maharashtra,Rep B,3,Converted,Won,1,15,157743,155548.0,2025-04,15-30 days
+SL11439,2025-04-27,Referral,Karnataka,Rep E,5,Converted,Won,1,39,268755,254377.0,2025-04,31+ days
+SL10321,2025-04-28,Inbound Call,Telangana,Rep A,5,New,Open,5,37,274235,0.0,2025-04,31+ days
+SL10595,2025-04-28,Partner,Telangana,Rep B,10,Contacted,Open,2,22,535750,0.0,2025-04,15-30 days
+SL10167,2025-04-28,Referral,Telangana,Rep C,6,Contacted,Open,0,10,260670,0.0,2025-04,8-14 days
+SL11404,2025-04-28,Inbound Call,Telangana,Rep E,6,Contacted,Open,4,33,256524,0.0,2025-04,31+ days
+SL10607,2025-04-28,Field Campaign,Karnataka,Rep C,3,Lost,Closed - Lost,0,34,151506,0.0,2025-04,31+ days
+SL11249,2025-04-29,Inbound Call,Andhra Pradesh,Rep E,10,New,Open,1,27,471360,0.0,2025-04,15-30 days
+SL11388,2025-04-29,Inbound Call,Telangana,Rep E,3,Converted,Won,2,21,158553,152680.0,2025-04,15-30 days
+SL10066,2025-04-29,Partner,Telangana,Rep E,5,Contacted,Open,3,9,289375,0.0,2025-04,8-14 days
+SL11095,2025-04-30,Referral,Andhra Pradesh,Rep A,5,Contacted,Open,1,19,213645,0.0,2025-04,15-30 days
+SL10646,2025-04-30,Referral,Telangana,Rep C,6,Converted,Won,5,14,283644,264617.0,2025-04,8-14 days
+SL10632,2025-04-30,Referral,Telangana,Rep D,3,Converted,Won,2,11,159378,154743.0,2025-04,8-14 days
+SL10254,2025-05-01,Referral,Maharashtra,Rep A,5,Lost,Closed - Lost,3,20,231600,0.0,2025-05,15-30 days
+SL10077,2025-05-01,Field Campaign,Telangana,Rep E,6,Contacted,Open,0,12,280200,0.0,2025-05,8-14 days
+SL11145,2025-05-01,Website,Maharashtra,Rep A,5,Lost,Closed - Lost,3,34,269640,0.0,2025-05,31+ days
+SL11030,2025-05-02,Field Campaign,Telangana,Rep D,6,Contacted,Open,4,26,256782,0.0,2025-05,15-30 days
+SL11494,2025-05-02,Referral,Andhra Pradesh,Rep C,8,Converted,Won,4,7,463848,438867.0,2025-05,0-7 days
+SL10294,2025-05-02,Field Campaign,Telangana,Rep B,10,Contacted,Open,2,38,491740,0.0,2025-05,31+ days
+SL10487,2025-05-02,Referral,Telangana,Rep E,5,Converted,Won,0,33,213120,196083.0,2025-05,31+ days
+SL10738,2025-05-02,Field Campaign,Karnataka,Rep B,3,Lost,Closed - Lost,1,3,172704,0.0,2025-05,0-7 days
+SL11069,2025-05-02,Field Campaign,Telangana,Rep A,3,Contacted,Open,4,32,144735,0.0,2025-05,31+ days
+SL10371,2025-05-03,Field Campaign,West Bengal,Rep A,5,Lost,Closed - Lost,2,25,238225,0.0,2025-05,15-30 days
+SL10169,2025-05-03,Website,Telangana,Rep B,6,Lost,Closed - Lost,4,3,289032,0.0,2025-05,0-7 days
+SL10199,2025-05-04,Inbound Call,Karnataka,Rep A,5,Contacted,Open,1,31,286100,0.0,2025-05,31+ days
+SL11142,2025-05-04,Inbound Call,Karnataka,Rep E,6,Contacted,Open,2,32,267600,0.0,2025-05,31+ days
+SL11176,2025-05-04,Referral,Andhra Pradesh,Rep A,8,Converted,Won,2,9,463088,468630.0,2025-05,8-14 days
+SL10627,2025-05-04,Field Campaign,Telangana,Rep C,5,Contacted,Open,1,44,231135,0.0,2025-05,31+ days
+SL11160,2025-05-05,Partner,Telangana,Rep E,6,Converted,Won,5,14,323532,328607.0,2025-05,8-14 days
+SL11330,2025-05-05,Referral,Telangana,Rep B,6,Contacted,Open,4,21,267348,0.0,2025-05,15-30 days
+SL10197,2025-05-06,Inbound Call,Telangana,Rep C,4,Qualified,Open,2,15,175012,0.0,2025-05,15-30 days
+SL10991,2025-05-06,Referral,West Bengal,Rep C,3,Converted,Won,3,13,148701,140302.0,2025-05,8-14 days
+SL11357,2025-05-06,Inbound Call,Telangana,Rep A,5,Qualified,Open,2,45,254765,0.0,2025-05,31+ days
+SL11372,2025-05-06,Referral,Telangana,Rep C,3,Contacted,Open,2,29,171180,0.0,2025-05,15-30 days
+SL10139,2025-05-07,Referral,Maharashtra,Rep E,3,Converted,Won,1,9,137109,130324.0,2025-05,8-14 days
+SL11407,2025-05-07,Referral,Telangana,Rep E,5,Contacted,Open,6,7,211900,0.0,2025-05,0-7 days
+SL10268,2025-05-07,Inbound Call,Telangana,Rep C,5,Contacted,Open,2,32,263240,0.0,2025-05,31+ days
+SL11236,2025-05-07,Partner,Maharashtra,Rep C,10,Contacted,Open,1,6,478310,0.0,2025-05,0-7 days
+SL11383,2025-05-07,Partner,Karnataka,Rep B,6,Qualified,Open,2,13,265746,0.0,2025-05,8-14 days
+SL11312,2025-05-08,Referral,Andhra Pradesh,Rep C,2,Converted,Won,2,45,87274,84747.0,2025-05,31+ days
+SL11363,2025-05-09,Referral,Karnataka,Rep E,5,Contacted,Open,3,4,263685,0.0,2025-05,0-7 days
+SL10979,2025-05-09,Referral,Karnataka,Rep D,5,Qualified,Open,4,18,275305,0.0,2025-05,15-30 days
+SL10044,2025-05-10,Referral,Telangana,Rep E,5,Contacted,Open,2,26,285905,0.0,2025-05,15-30 days
+SL10521,2025-05-11,Partner,Telangana,Rep B,8,Lost,Closed - Lost,3,41,373552,0.0,2025-05,31+ days
+SL10998,2025-05-12,Field Campaign,Maharashtra,Rep A,3,New,Open,3,3,139527,0.0,2025-05,0-7 days
+SL10765,2025-05-12,Partner,Telangana,Rep A,4,New,Open,2,42,172756,0.0,2025-05,31+ days
+SL10301,2025-05-13,Field Campaign,Karnataka,Rep C,5,Converted,Won,1,25,233745,228446.0,2025-05,15-30 days
+SL10746,2025-05-13,Field Campaign,Andhra Pradesh,Rep E,5,Converted,Won,2,4,249115,236710.0,2025-05,0-7 days
+SL10053,2025-05-13,Partner,Andhra Pradesh,Rep C,2,Lost,Closed - Lost,2,31,88828,0.0,2025-05,31+ days
+SL10194,2025-05-13,Website,Andhra Pradesh,Rep D,6,Contacted,Open,4,9,347064,0.0,2025-05,8-14 days
+SL11052,2025-05-14,Field Campaign,Telangana,Rep A,2,Lost,Closed - Lost,2,7,113262,0.0,2025-05,0-7 days
+SL10630,2025-05-14,Website,Telangana,Rep A,10,Qualified,Open,3,13,545750,0.0,2025-05,8-14 days
+SL10063,2025-05-14,Partner,Andhra Pradesh,Rep C,3,Converted,Won,3,14,144213,142850.0,2025-05,8-14 days
+SL10201,2025-05-14,Field Campaign,Karnataka,Rep C,10,Lost,Closed - Lost,2,39,437670,0.0,2025-05,31+ days
+SL11360,2025-05-14,Referral,Telangana,Rep A,3,Contacted,Open,1,44,156837,0.0,2025-05,31+ days
+SL11138,2025-05-14,Referral,West Bengal,Rep E,5,Converted,Won,1,21,233490,230069.0,2025-05,15-30 days
+SL10628,2025-05-15,Inbound Call,Andhra Pradesh,Rep C,3,Lost,Closed - Lost,1,8,162723,0.0,2025-05,8-14 days
+SL11271,2025-05-15,Field Campaign,Andhra Pradesh,Rep C,6,Qualified,Open,1,26,268554,0.0,2025-05,15-30 days
+SL10393,2025-05-15,Inbound Call,Karnataka,Rep B,5,Contacted,Open,2,3,213830,0.0,2025-05,0-7 days
+SL10332,2025-05-16,Partner,Maharashtra,Rep B,3,New,Open,3,33,154446,0.0,2025-05,31+ days
+SL11044,2025-05-16,Inbound Call,Andhra Pradesh,Rep C,5,Contacted,Open,1,13,238010,0.0,2025-05,8-14 days
+SL10022,2025-05-16,Field Campaign,Karnataka,Rep E,4,Lost,Closed - Lost,1,38,186212,0.0,2025-05,31+ days
+SL10909,2025-05-16,Website,West Bengal,Rep A,3,Qualified,Open,5,15,168393,0.0,2025-05,15-30 days
+SL10068,2025-05-16,Field Campaign,Maharashtra,Rep B,2,New,Open,2,7,113558,0.0,2025-05,0-7 days
+SL11151,2025-05-16,Field Campaign,Telangana,Rep E,8,Lost,Closed - Lost,3,16,435376,0.0,2025-05,15-30 days
+SL10374,2025-05-17,Referral,West Bengal,Rep B,5,Contacted,Open,2,19,279075,0.0,2025-05,15-30 days
+SL10498,2025-05-17,Referral,Telangana,Rep B,5,Contacted,Open,3,9,223760,0.0,2025-05,8-14 days
+SL11268,2025-05-17,Referral,Telangana,Rep C,5,Qualified,Open,3,22,278015,0.0,2025-05,15-30 days
+SL10576,2025-05-17,Inbound Call,Maharashtra,Rep E,3,Qualified,Open,2,18,136533,0.0,2025-05,15-30 days
+SL10770,2025-05-18,Referral,Telangana,Rep C,5,Qualified,Open,1,38,287940,0.0,2025-05,31+ days
+SL10913,2025-05-18,Inbound Call,Telangana,Rep B,3,Contacted,Open,2,29,152298,0.0,2025-05,15-30 days
+SL10379,2025-05-19,Field Campaign,Telangana,Rep D,4,Lost,Closed - Lost,2,6,214880,0.0,2025-05,0-7 days
+SL10634,2025-05-19,Partner,Telangana,Rep B,5,New,Open,2,25,214260,0.0,2025-05,15-30 days
+SL11285,2025-05-20,Referral,Maharashtra,Rep B,3,Contacted,Open,2,38,170466,0.0,2025-05,31+ days
+SL10758,2025-05-20,Website,Telangana,Rep D,4,Qualified,Open,0,1,212544,0.0,2025-05,0-7 days
+SL10188,2025-05-20,Referral,Karnataka,Rep D,5,Converted,Won,3,3,270055,270346.0,2025-05,0-7 days
+SL11159,2025-05-21,Inbound Call,Andhra Pradesh,Rep B,3,Qualified,Open,5,28,137358,0.0,2025-05,15-30 days
+SL11017,2025-05-21,Partner,Telangana,Rep C,3,Lost,Closed - Lost,2,41,162015,0.0,2025-05,31+ days
+SL11468,2025-05-21,Partner,Maharashtra,Rep B,3,Converted,Won,1,28,150612,139387.0,2025-05,15-30 days
+SL10614,2025-05-21,Referral,Telangana,Rep B,8,Converted,Won,2,2,363880,339864.0,2025-05,0-7 days
+SL11066,2025-05-22,Field Campaign,Telangana,Rep D,3,Contacted,Open,0,31,158577,0.0,2025-05,31+ days
+SL11385,2025-05-22,Field Campaign,Karnataka,Rep A,5,Converted,Won,1,43,244755,240734.0,2025-05,31+ days
+SL10094,2025-05-22,Website,Telangana,Rep D,3,Contacted,Open,2,22,163317,0.0,2025-05,15-30 days
+SL10809,2025-05-23,Field Campaign,Telangana,Rep D,3,Lost,Closed - Lost,2,16,141105,0.0,2025-05,15-30 days
+SL11173,2025-05-23,Field Campaign,Karnataka,Rep B,4,Qualified,Open,6,43,225152,0.0,2025-05,31+ days
+SL11283,2025-05-24,Website,Andhra Pradesh,Rep A,5,Converted,Won,2,43,268030,273185.0,2025-05,31+ days
+SL10552,2025-05-24,Field Campaign,Andhra Pradesh,Rep E,4,Lost,Closed - Lost,0,8,183292,0.0,2025-05,8-14 days
+SL11352,2025-05-24,Referral,Telangana,Rep B,6,Converted,Won,3,34,296676,273989.0,2025-05,31+ days
+SL11478,2025-05-24,Referral,Telangana,Rep B,3,Converted,Won,1,30,162723,160874.0,2025-05,15-30 days
+SL11094,2025-05-24,Partner,Telangana,Rep C,2,Lost,Closed - Lost,7,10,99602,0.0,2025-05,8-14 days
+SL11320,2025-05-25,Field Campaign,Telangana,Rep A,4,Contacted,Open,3,42,173088,0.0,2025-05,31+ days
+SL11168,2025-05-26,Inbound Call,Maharashtra,Rep C,8,Contacted,Open,2,16,349976,0.0,2025-05,15-30 days
+SL10440,2025-05-26,Field Campaign,Andhra Pradesh,Rep A,3,Contacted,Open,3,28,172875,0.0,2025-05,15-30 days
+SL11302,2025-05-27,Referral,Karnataka,Rep D,5,Lost,Closed - Lost,1,7,285980,0.0,2025-05,0-7 days
+SL10027,2025-05-27,Field Campaign,Karnataka,Rep B,5,Converted,Won,1,3,225300,218315.0,2025-05,0-7 days
+SL10957,2025-05-27,Referral,Telangana,Rep E,3,Converted,Won,3,12,141027,138265.0,2025-05,8-14 days
+SL10942,2025-05-28,Partner,Telangana,Rep A,6,Contacted,Open,3,18,282162,0.0,2025-05,15-30 days
+SL10585,2025-05-28,Partner,Karnataka,Rep D,8,Contacted,Open,4,5,371320,0.0,2025-05,0-7 days
+SL10164,2025-05-29,Partner,Andhra Pradesh,Rep D,3,Lost,Closed - Lost,1,25,132300,0.0,2025-05,15-30 days
+SL11131,2025-05-29,Field Campaign,Telangana,Rep C,4,Lost,Closed - Lost,5,13,182000,0.0,2025-05,8-14 days
+SL11340,2025-05-29,Field Campaign,Telangana,Rep C,3,New,Open,3,38,130551,0.0,2025-05,31+ days
+SL10687,2025-05-29,Referral,Telangana,Rep C,2,Lost,Closed - Lost,4,23,111080,0.0,2025-05,15-30 days
+SL10373,2025-05-30,Inbound Call,Telangana,Rep C,5,Qualified,Open,2,38,251795,0.0,2025-05,31+ days
+SL10163,2025-05-30,Partner,Andhra Pradesh,Rep C,5,Lost,Closed - Lost,1,19,247515,0.0,2025-05,15-30 days
+SL11495,2025-05-30,Website,Telangana,Rep A,5,Contacted,Open,2,14,211765,0.0,2025-05,8-14 days
+SL10065,2025-05-30,Referral,Telangana,Rep B,3,Converted,Won,2,17,170364,168846.0,2025-05,15-30 days
+SL10962,2025-05-30,Website,Maharashtra,Rep E,3,Converted,Won,0,1,173247,176291.0,2025-05,0-7 days
+SL10144,2025-05-30,Referral,Telangana,Rep D,2,Qualified,Open,1,33,101584,0.0,2025-05,31+ days
+SL10907,2025-05-31,Referral,Telangana,Rep A,4,New,Open,0,6,225352,0.0,2025-05,0-7 days
+SL10960,2025-05-31,Website,Telangana,Rep B,2,Contacted,Open,4,14,96208,0.0,2025-05,8-14 days
+SL11252,2025-05-31,Website,Karnataka,Rep A,4,New,Open,5,12,181396,0.0,2025-05,8-14 days
+SL10496,2025-05-31,Referral,Maharashtra,Rep C,3,Converted,Won,0,15,159141,152102.0,2025-05,15-30 days
+SL11043,2025-06-01,Referral,Karnataka,Rep C,5,Converted,Won,0,27,240605,231554.0,2025-06,15-30 days
+SL11191,2025-06-01,Referral,Telangana,Rep B,5,Contacted,Open,1,32,288380,0.0,2025-06,31+ days
+SL10572,2025-06-01,Field Campaign,Karnataka,Rep B,3,Contacted,Open,3,36,138669,0.0,2025-06,31+ days
+SL11309,2025-06-01,Referral,Karnataka,Rep D,2,Converted,Won,6,16,90220,87337.0,2025-06,15-30 days
+SL10248,2025-06-01,Referral,Telangana,Rep A,5,Contacted,Open,1,24,276325,0.0,2025-06,15-30 days
+SL11485,2025-06-01,Inbound Call,Telangana,Rep B,5,Qualified,Open,2,32,217890,0.0,2025-06,31+ days
+SL10732,2025-06-02,Referral,Telangana,Rep B,8,Contacted,Open,2,7,455480,0.0,2025-06,0-7 days
+SL10624,2025-06-02,Inbound Call,Telangana,Rep D,5,Qualified,Open,3,25,219375,0.0,2025-06,15-30 days
+SL10165,2025-06-02,Partner,Andhra Pradesh,Rep D,5,Lost,Closed - Lost,0,37,241000,0.0,2025-06,31+ days
+SL10972,2025-06-02,Referral,Maharashtra,Rep A,2,Contacted,Open,2,16,111060,0.0,2025-06,15-30 days
+SL10425,2025-06-02,Field Campaign,Karnataka,Rep A,5,Converted,Won,2,24,238440,224714.0,2025-06,15-30 days
+SL10464,2025-06-02,Website,Telangana,Rep C,3,Contacted,Open,3,9,144597,0.0,2025-06,8-14 days
+SL11480,2025-06-02,Field Campaign,Maharashtra,Rep C,5,Qualified,Open,2,0,271670,0.0,2025-06,0-7 days
+SL10929,2025-06-02,Inbound Call,Telangana,Rep C,8,Lost,Closed - Lost,3,8,346664,0.0,2025-06,8-14 days
+SL11079,2025-06-02,Partner,Andhra Pradesh,Rep E,6,Converted,Won,2,38,321276,308298.0,2025-06,31+ days
+SL10275,2025-06-02,Field Campaign,West Bengal,Rep A,2,Converted,Won,1,14,113408,114053.0,2025-06,8-14 days
+SL11225,2025-06-02,Referral,Karnataka,Rep E,6,Contacted,Open,4,21,305850,0.0,2025-06,15-30 days
+SL11185,2025-06-03,Inbound Call,Telangana,Rep D,4,Converted,Won,3,36,172784,169829.0,2025-06,31+ days
+SL11374,2025-06-03,Referral,Maharashtra,Rep E,3,Contacted,Open,3,33,168573,0.0,2025-06,31+ days
+SL10777,2025-06-04,Website,Telangana,Rep D,5,Lost,Closed - Lost,1,20,259850,0.0,2025-06,15-30 days
+SL11059,2025-06-04,Website,Karnataka,Rep C,5,Contacted,Open,3,22,226745,0.0,2025-06,15-30 days
+SL10500,2025-06-05,Partner,Telangana,Rep A,5,Qualified,Open,3,18,249265,0.0,2025-06,15-30 days
+SL11333,2025-06-05,Inbound Call,Andhra Pradesh,Rep E,3,Lost,Closed - Lost,1,14,162735,0.0,2025-06,8-14 days
+SL11437,2025-06-05,Inbound Call,Telangana,Rep E,3,Converted,Won,5,31,172911,171948.0,2025-06,31+ days
+SL10547,2025-06-06,Referral,Karnataka,Rep C,3,Converted,Won,4,15,159453,157293.0,2025-06,15-30 days
+SL10954,2025-06-06,Field Campaign,Karnataka,Rep D,3,Qualified,Open,10,14,135672,0.0,2025-06,8-14 days
+SL11153,2025-06-07,Inbound Call,Andhra Pradesh,Rep B,5,New,Open,2,21,287485,0.0,2025-06,15-30 days
+SL10473,2025-06-07,Partner,Telangana,Rep C,3,Contacted,Open,0,30,145119,0.0,2025-06,15-30 days
+SL11496,2025-06-07,Referral,Maharashtra,Rep C,4,Lost,Closed - Lost,1,0,179180,0.0,2025-06,0-7 days
+SL10795,2025-06-07,Field Campaign,Maharashtra,Rep A,6,New,Open,2,17,254868,0.0,2025-06,15-30 days
+SL10238,2025-06-07,Referral,Maharashtra,Rep D,2,Contacted,Open,6,3,108920,0.0,2025-06,0-7 days
+SL10994,2025-06-07,Partner,Telangana,Rep E,3,New,Open,3,15,138345,0.0,2025-06,15-30 days
+SL11100,2025-06-08,Inbound Call,Andhra Pradesh,Rep D,5,Converted,Won,1,7,212895,214942.0,2025-06,0-7 days
+SL10435,2025-06-08,Referral,Telangana,Rep D,5,Qualified,Open,2,3,227780,0.0,2025-06,0-7 days
+SL10633,2025-06-08,Field Campaign,Karnataka,Rep D,3,New,Open,4,26,171309,0.0,2025-06,15-30 days
+SL10407,2025-06-08,Referral,Andhra Pradesh,Rep D,6,Contacted,Open,5,6,306924,0.0,2025-06,0-7 days
+SL10155,2025-06-08,Partner,Maharashtra,Rep A,4,Lost,Closed - Lost,1,29,204152,0.0,2025-06,15-30 days
+SL10005,2025-06-08,Inbound Call,West Bengal,Rep D,3,Converted,Won,4,22,144198,139560.0,2025-06,15-30 days
+SL10354,2025-06-08,Inbound Call,Maharashtra,Rep C,3,Qualified,Open,3,8,127134,0.0,2025-06,8-14 days
+SL10091,2025-06-08,Referral,Telangana,Rep A,3,Converted,Won,1,10,148656,146729.0,2025-06,8-14 days
+SL11444,2025-06-08,Referral,Karnataka,Rep B,6,Converted,Won,2,44,300672,289548.0,2025-06,31+ days
+SL10621,2025-06-08,Referral,Karnataka,Rep C,5,Contacted,Open,3,33,262985,0.0,2025-06,31+ days
+SL10082,2025-06-09,Field Campaign,Andhra Pradesh,Rep B,6,Converted,Won,5,39,258426,238404.0,2025-06,31+ days
+SL10140,2025-06-09,Inbound Call,Telangana,Rep E,3,Lost,Closed - Lost,3,19,131418,0.0,2025-06,15-30 days
+SL11039,2025-06-09,Inbound Call,Telangana,Rep A,4,Contacted,Open,2,7,181916,0.0,2025-06,0-7 days
+SL10756,2025-06-09,Field Campaign,Maharashtra,Rep C,6,Converted,Won,1,44,304590,286630.0,2025-06,31+ days
+SL10004,2025-06-10,Field Campaign,Karnataka,Rep C,5,Converted,Won,1,42,251360,254577.0,2025-06,31+ days
+SL10298,2025-06-10,Inbound Call,Telangana,Rep A,5,Lost,Closed - Lost,0,13,279310,0.0,2025-06,8-14 days
+SL11220,2025-06-10,Field Campaign,West Bengal,Rep D,3,Converted,Won,1,5,172131,173815.0,2025-06,0-7 days
+SL10121,2025-06-10,Inbound Call,Andhra Pradesh,Rep E,3,Converted,Won,2,11,163614,161828.0,2025-06,8-14 days
+SL11418,2025-06-10,Website,Telangana,Rep A,6,Contacted,Open,3,10,307542,0.0,2025-06,8-14 days
+SL10800,2025-06-11,Referral,Telangana,Rep C,3,Converted,Won,5,33,129798,127993.0,2025-06,31+ days
+SL10285,2025-06-11,Website,West Bengal,Rep C,10,Qualified,Open,5,11,508980,0.0,2025-06,8-14 days
+SL10935,2025-06-11,Referral,Telangana,Rep B,6,New,Open,4,30,263226,0.0,2025-06,15-30 days
+SL10030,2025-06-11,Inbound Call,Karnataka,Rep A,5,Converted,Won,3,22,235715,232085.0,2025-06,15-30 days
+SL11293,2025-06-11,Field Campaign,West Bengal,Rep D,3,Contacted,Open,2,31,158187,0.0,2025-06,31+ days
+SL11263,2025-06-12,Referral,West Bengal,Rep D,6,Lost,Closed - Lost,2,24,293844,0.0,2025-06,15-30 days
+SL10186,2025-06-12,Referral,West Bengal,Rep D,3,Lost,Closed - Lost,3,40,160941,0.0,2025-06,31+ days
+SL10923,2025-06-12,Inbound Call,Maharashtra,Rep B,6,Lost,Closed - Lost,3,10,255312,0.0,2025-06,8-14 days
+SL10689,2025-06-12,Partner,Telangana,Rep A,8,Lost,Closed - Lost,3,17,352640,0.0,2025-06,15-30 days
+SL10047,2025-06-12,Referral,Maharashtra,Rep D,10,Contacted,Open,1,9,486160,0.0,2025-06,8-14 days
+SL10869,2025-06-12,Partner,Telangana,Rep C,6,Lost,Closed - Lost,1,3,282342,0.0,2025-06,0-7 days
+SL10267,2025-06-13,Field Campaign,Telangana,Rep E,5,Converted,Won,3,31,222190,213939.0,2025-06,31+ days
+SL11092,2025-06-13,Field Campaign,Maharashtra,Rep C,6,New,Open,4,34,347766,0.0,2025-06,31+ days
+SL11473,2025-06-13,Website,Maharashtra,Rep B,5,New,Open,4,9,241670,0.0,2025-06,8-14 days
+SL10883,2025-06-13,Field Campaign,Telangana,Rep C,6,Contacted,Open,4,4,258666,0.0,2025-06,0-7 days
+SL11319,2025-06-13,Referral,Maharashtra,Rep D,4,Lost,Closed - Lost,1,17,179708,0.0,2025-06,15-30 days
+SL10219,2025-06-13,Field Campaign,Karnataka,Rep C,5,Converted,Won,4,28,272805,270817.0,2025-06,15-30 days
+SL11184,2025-06-13,Inbound Call,Telangana,Rep A,5,Qualified,Open,2,38,236225,0.0,2025-06,31+ days
+SL10214,2025-06-14,Referral,Karnataka,Rep E,8,Lost,Closed - Lost,5,44,404800,0.0,2025-06,31+ days
+SL10020,2025-06-14,Field Campaign,West Bengal,Rep A,3,New,Open,6,35,126693,0.0,2025-06,31+ days
+SL10031,2025-06-14,Referral,Andhra Pradesh,Rep C,6,New,Open,4,2,345030,0.0,2025-06,0-7 days
+SL11331,2025-06-14,Website,Maharashtra,Rep E,5,Qualified,Open,4,25,252550,0.0,2025-06,15-30 days
+SL11057,2025-06-14,Referral,Telangana,Rep E,3,Qualified,Open,3,17,139914,0.0,2025-06,15-30 days
+SL11373,2025-06-14,Referral,Andhra Pradesh,Rep E,3,New,Open,3,27,146169,0.0,2025-06,15-30 days
+SL11368,2025-06-15,Referral,Telangana,Rep B,5,Lost,Closed - Lost,2,41,255710,0.0,2025-06,31+ days
+SL10833,2025-06-15,Website,Karnataka,Rep D,3,Lost,Closed - Lost,5,19,148704,0.0,2025-06,15-30 days
+SL10506,2025-06-15,Inbound Call,Maharashtra,Rep E,5,Converted,Won,2,9,260745,262466.0,2025-06,8-14 days
+SL10792,2025-06-15,Referral,West Bengal,Rep B,5,Converted,Won,2,45,251920,239775.0,2025-06,31+ days
+SL10537,2025-06-16,Website,Karnataka,Rep E,8,Converted,Won,0,27,458200,447399.0,2025-06,15-30 days
+SL10205,2025-06-16,Partner,Karnataka,Rep E,3,Converted,Won,0,11,154365,154515.0,2025-06,8-14 days
+SL10871,2025-06-16,Referral,Telangana,Rep E,3,Qualified,Open,2,33,143739,0.0,2025-06,31+ days
+SL11458,2025-06-16,Website,Karnataka,Rep E,2,New,Open,0,30,103386,0.0,2025-06,15-30 days
+SL10222,2025-06-16,Referral,West Bengal,Rep C,5,Converted,Won,1,26,210680,197939.0,2025-06,15-30 days
+SL10114,2025-06-17,Field Campaign,West Bengal,Rep D,5,Lost,Closed - Lost,1,29,272490,0.0,2025-06,15-30 days
+SL10335,2025-06-17,Partner,Telangana,Rep E,3,Contacted,Open,0,29,154116,0.0,2025-06,15-30 days
+SL10798,2025-06-17,Inbound Call,Karnataka,Rep C,3,Qualified,Open,3,21,127113,0.0,2025-06,15-30 days
+SL10916,2025-06-17,Inbound Call,Karnataka,Rep A,5,New,Open,4,14,275600,0.0,2025-06,8-14 days
+SL10905,2025-06-17,Partner,Telangana,Rep E,5,Qualified,Open,1,13,278260,0.0,2025-06,8-14 days
+SL10073,2025-06-18,Website,Andhra Pradesh,Rep A,3,Converted,Won,1,19,146262,146277.0,2025-06,15-30 days
+SL10612,2025-06-18,Website,Andhra Pradesh,Rep E,5,Qualified,Open,0,12,286680,0.0,2025-06,8-14 days
+SL10647,2025-06-18,Field Campaign,West Bengal,Rep E,8,Converted,Won,2,34,358584,363091.0,2025-06,31+ days
+SL10176,2025-06-18,Referral,Maharashtra,Rep A,3,New,Open,1,32,128691,0.0,2025-06,31+ days
+SL10485,2025-06-18,Referral,Telangana,Rep D,3,Contacted,Open,2,5,139662,0.0,2025-06,0-7 days
+SL10939,2025-06-18,Field Campaign,Telangana,Rep B,8,Converted,Won,2,30,370488,376944.0,2025-06,15-30 days
+SL11213,2025-06-18,Field Campaign,Telangana,Rep E,10,New,Open,3,35,474890,0.0,2025-06,31+ days
+SL11248,2025-06-19,Website,Maharashtra,Rep A,10,Converted,Won,2,25,544470,504383.0,2025-06,15-30 days
+SL10231,2025-06-19,Partner,Andhra Pradesh,Rep C,3,Lost,Closed - Lost,2,32,161115,0.0,2025-06,31+ days
+SL10474,2025-06-20,Field Campaign,Andhra Pradesh,Rep B,6,Lost,Closed - Lost,2,43,260670,0.0,2025-06,31+ days
+SL10710,2025-06-20,Website,West Bengal,Rep E,2,Converted,Won,0,43,103100,99976.0,2025-06,31+ days
+SL11075,2025-06-20,Inbound Call,Karnataka,Rep E,3,Qualified,Open,2,39,146682,0.0,2025-06,31+ days
+SL11499,2025-06-20,Website,Telangana,Rep A,6,Lost,Closed - Lost,7,36,264468,0.0,2025-06,31+ days
+SL10054,2025-06-20,Field Campaign,Andhra Pradesh,Rep D,5,New,Open,4,29,224940,0.0,2025-06,15-30 days
+SL10277,2025-06-20,Partner,West Bengal,Rep E,5,Converted,Won,0,11,218005,209844.0,2025-06,8-14 days
+SL11431,2025-06-21,Inbound Call,Maharashtra,Rep E,10,Contacted,Open,1,29,422380,0.0,2025-06,15-30 days
+SL10124,2025-06-21,Website,Telangana,Rep A,8,Lost,Closed - Lost,1,0,377808,0.0,2025-06,0-7 days
+SL10367,2025-06-21,Referral,Telangana,Rep D,3,Qualified,Open,4,15,126273,0.0,2025-06,15-30 days
+SL11102,2025-06-21,Partner,Telangana,Rep C,2,Converted,Won,8,32,97664,90356.0,2025-06,31+ days
+SL10070,2025-06-21,Referral,West Bengal,Rep C,5,Converted,Won,1,41,216070,206301.0,2025-06,31+ days
+SL10109,2025-06-22,Website,West Bengal,Rep B,3,New,Open,0,12,147558,0.0,2025-06,8-14 days
+SL10290,2025-06-22,Referral,Andhra Pradesh,Rep E,5,Contacted,Open,3,22,264060,0.0,2025-06,15-30 days
+SL10076,2025-06-23,Referral,West Bengal,Rep A,3,Qualified,Open,2,4,159063,0.0,2025-06,0-7 days
+SL10519,2025-06-23,Field Campaign,Maharashtra,Rep B,5,Converted,Won,3,39,252610,249905.0,2025-06,31+ days
+SL10974,2025-06-23,Field Campaign,Karnataka,Rep B,3,Qualified,Open,0,29,133452,0.0,2025-06,15-30 days
+SL11420,2025-06-23,Field Campaign,Karnataka,Rep E,3,Converted,Won,2,23,140979,141942.0,2025-06,15-30 days
+SL10944,2025-06-23,Inbound Call,Karnataka,Rep A,6,Qualified,Open,3,35,301938,0.0,2025-06,31+ days
+SL10709,2025-06-23,Partner,Telangana,Rep B,2,Contacted,Open,1,44,99950,0.0,2025-06,31+ days
+SL11202,2025-06-24,Referral,Karnataka,Rep A,3,Qualified,Open,1,43,129162,0.0,2025-06,31+ days
+SL10768,2025-06-24,Partner,Telangana,Rep C,6,Lost,Closed - Lost,4,37,280722,0.0,2025-06,31+ days
+SL10785,2025-06-24,Referral,West Bengal,Rep D,3,Lost,Closed - Lost,3,43,155199,0.0,2025-06,31+ days
+SL10973,2025-06-24,Inbound Call,Maharashtra,Rep C,8,Lost,Closed - Lost,1,12,354856,0.0,2025-06,8-14 days
+SL10622,2025-06-24,Partner,Andhra Pradesh,Rep E,3,Converted,Won,4,26,132639,131462.0,2025-06,15-30 days
+SL10644,2025-06-25,Referral,Karnataka,Rep D,8,Converted,Won,2,43,400144,408004.0,2025-06,31+ days
+SL11101,2025-06-25,Referral,Telangana,Rep E,5,Converted,Won,3,6,246330,250620.0,2025-06,0-7 days
+SL11146,2025-06-26,Referral,West Bengal,Rep D,3,Contacted,Open,2,41,147453,0.0,2025-06,31+ days
+SL10276,2025-06-26,Website,Telangana,Rep E,2,Contacted,Open,3,43,115506,0.0,2025-06,31+ days
+SL10282,2025-06-27,Inbound Call,Karnataka,Rep A,10,Lost,Closed - Lost,3,45,436460,0.0,2025-06,31+ days
+SL11031,2025-06-27,Referral,Karnataka,Rep D,3,Converted,Won,1,28,173334,168251.0,2025-06,15-30 days
+SL10444,2025-06-28,Partner,West Bengal,Rep A,10,Lost,Closed - Lost,1,6,443990,0.0,2025-06,0-7 days
+SL10651,2025-06-28,Website,Andhra Pradesh,Rep E,5,Lost,Closed - Lost,3,32,267815,0.0,2025-06,31+ days
+SL11244,2025-06-28,Referral,Karnataka,Rep A,8,Lost,Closed - Lost,1,12,379888,0.0,2025-06,8-14 days
+SL11492,2025-06-28,Referral,Telangana,Rep B,5,Contacted,Open,2,0,227385,0.0,2025-06,0-7 days
+SL10729,2025-06-28,Field Campaign,Maharashtra,Rep B,3,Contacted,Open,2,1,127932,0.0,2025-06,0-7 days
+SL11116,2025-06-28,Inbound Call,Telangana,Rep B,3,Lost,Closed - Lost,3,10,155190,0.0,2025-06,8-14 days
+SL10563,2025-06-29,Field Campaign,Karnataka,Rep A,3,Converted,Won,1,17,138831,138642.0,2025-06,15-30 days
+SL10284,2025-06-29,Partner,Telangana,Rep D,5,Converted,Won,1,36,287480,288479.0,2025-06,31+ days
+SL10718,2025-06-29,Referral,Telangana,Rep E,2,Qualified,Open,3,0,85020,0.0,2025-06,0-7 days
+SL11477,2025-06-29,Inbound Call,West Bengal,Rep D,6,New,Open,6,22,341706,0.0,2025-06,15-30 days
+SL10235,2025-06-29,Referral,Maharashtra,Rep A,8,Contacted,Open,2,34,435792,0.0,2025-06,31+ days
+SL10252,2025-06-30,Website,Karnataka,Rep C,5,Lost,Closed - Lost,2,16,229040,0.0,2025-06,15-30 days
+SL11353,2025-06-30,Inbound Call,Andhra Pradesh,Rep C,2,Lost,Closed - Lost,2,0,101448,0.0,2025-06,0-7 days
+SL11018,2025-06-30,Referral,Maharashtra,Rep E,3,Converted,Won,3,45,141153,135458.0,2025-06,31+ days
+SL10203,2025-06-30,Referral,Karnataka,Rep C,3,Lost,Closed - Lost,2,41,127002,0.0,2025-06,31+ days
+SL11120,2025-06-30,Inbound Call,Andhra Pradesh,Rep D,2,Contacted,Open,2,8,105092,0.0,2025-06,8-14 days
+SL10185,2025-06-30,Inbound Call,Karnataka,Rep C,10,Qualified,Open,0,1,554190,0.0,2025-06,0-7 days
+SL11356,2025-07-01,Inbound Call,Telangana,Rep A,6,Contacted,Open,3,3,341094,0.0,2025-07,0-7 days
+SL10055,2025-07-01,Referral,Andhra Pradesh,Rep D,3,Converted,Won,3,39,157599,157157.0,2025-07,31+ days
+SL10183,2025-07-01,Website,Karnataka,Rep E,6,New,Open,0,16,279912,0.0,2025-07,15-30 days
+SL11162,2025-07-02,Referral,Telangana,Rep A,2,Lost,Closed - Lost,5,34,114256,0.0,2025-07,31+ days
+SL10405,2025-07-02,Field Campaign,Andhra Pradesh,Rep D,5,Converted,Won,1,31,253890,246703.0,2025-07,31+ days
+SL10406,2025-07-02,Referral,West Bengal,Rep E,5,Lost,Closed - Lost,3,0,217215,0.0,2025-07,0-7 days
+SL10453,2025-07-02,Inbound Call,Andhra Pradesh,Rep E,3,Qualified,Open,2,7,140253,0.0,2025-07,0-7 days
+SL10180,2025-07-02,Inbound Call,Maharashtra,Rep B,6,Lost,Closed - Lost,3,24,255804,0.0,2025-07,15-30 days
+SL10021,2025-07-02,Referral,Karnataka,Rep A,3,Qualified,Open,3,6,132243,0.0,2025-07,0-7 days
+SL11053,2025-07-03,Referral,Telangana,Rep C,4,Lost,Closed - Lost,6,5,215648,0.0,2025-07,0-7 days
+SL11379,2025-07-03,Referral,Karnataka,Rep B,5,Qualified,Open,1,3,220215,0.0,2025-07,0-7 days
+SL10667,2025-07-03,Field Campaign,Telangana,Rep A,4,New,Open,0,27,198844,0.0,2025-07,15-30 days
+SL11091,2025-07-03,Referral,Telangana,Rep C,4,Qualified,Open,5,13,229616,0.0,2025-07,8-14 days
+SL11008,2025-07-03,Partner,Telangana,Rep C,4,Converted,Won,4,29,205588,201507.0,2025-07,15-30 days
+SL11152,2025-07-04,Referral,Maharashtra,Rep C,5,Contacted,Open,2,11,277460,0.0,2025-07,8-14 days
+SL10115,2025-07-04,Referral,Karnataka,Rep D,3,New,Open,1,0,163014,0.0,2025-07,0-7 days
+SL10876,2025-07-04,Inbound Call,Telangana,Rep A,5,Lost,Closed - Lost,1,9,257695,0.0,2025-07,8-14 days
+SL10159,2025-07-04,Referral,Telangana,Rep D,5,Converted,Won,2,29,224005,221933.0,2025-07,15-30 days
+SL10420,2025-07-04,Referral,Andhra Pradesh,Rep B,4,Contacted,Open,1,43,212444,0.0,2025-07,31+ days
+SL10556,2025-07-04,Partner,Telangana,Rep D,3,Contacted,Open,3,28,165051,0.0,2025-07,15-30 days
+SL10629,2025-07-04,Field Campaign,Andhra Pradesh,Rep B,8,Converted,Won,0,27,447832,420114.0,2025-07,15-30 days
+SL10897,2025-07-05,Website,Maharashtra,Rep D,3,Qualified,Open,3,35,161919,0.0,2025-07,31+ days
+SL11241,2025-07-05,Referral,Karnataka,Rep A,5,Contacted,Open,3,42,228390,0.0,2025-07,31+ days
+SL11051,2025-07-05,Field Campaign,West Bengal,Rep E,3,Contacted,Open,1,9,128358,0.0,2025-07,8-14 days
+SL10445,2025-07-05,Inbound Call,West Bengal,Rep E,5,New,Open,1,5,230435,0.0,2025-07,0-7 days
+SL11490,2025-07-05,Field Campaign,Andhra Pradesh,Rep B,5,Converted,Won,2,1,255890,260321.0,2025-07,0-7 days
+SL11217,2025-07-05,Inbound Call,Karnataka,Rep D,6,Qualified,Open,4,34,262578,0.0,2025-07,31+ days
+SL10940,2025-07-05,Website,Telangana,Rep D,3,Contacted,Open,8,32,172566,0.0,2025-07,31+ days
+SL10608,2025-07-07,Field Campaign,Andhra Pradesh,Rep C,3,New,Open,4,43,172155,0.0,2025-07,31+ days
+SL11442,2025-07-07,Field Campaign,Karnataka,Rep E,5,Contacted,Open,4,5,272135,0.0,2025-07,0-7 days
+SL11000,2025-07-07,Website,Andhra Pradesh,Rep E,3,Lost,Closed - Lost,3,21,157179,0.0,2025-07,15-30 days
+SL10017,2025-07-07,Referral,Maharashtra,Rep A,5,Converted,Won,6,27,210885,205930.0,2025-07,15-30 days
+SL10344,2025-07-07,Referral,Telangana,Rep E,4,Lost,Closed - Lost,2,41,185924,0.0,2025-07,31+ days
+SL11296,2025-07-07,Referral,Andhra Pradesh,Rep D,5,Qualified,Open,0,37,213710,0.0,2025-07,31+ days
+SL11207,2025-07-08,Field Campaign,West Bengal,Rep C,8,Lost,Closed - Lost,1,25,434160,0.0,2025-07,15-30 days
+SL11460,2025-07-08,Referral,Maharashtra,Rep E,3,Contacted,Open,3,16,129354,0.0,2025-07,15-30 days
+SL11165,2025-07-08,Referral,Telangana,Rep B,3,Contacted,Open,1,35,159690,0.0,2025-07,31+ days
+SL10717,2025-07-08,Website,Telangana,Rep C,4,Contacted,Open,4,5,172524,0.0,2025-07,0-7 days
+SL10549,2025-07-08,Inbound Call,Karnataka,Rep D,3,Lost,Closed - Lost,3,35,142146,0.0,2025-07,31+ days
+SL10803,2025-07-08,Website,Karnataka,Rep C,5,Contacted,Open,2,37,251575,0.0,2025-07,31+ days
+SL11015,2025-07-09,Referral,Telangana,Rep C,3,Converted,Won,0,2,164898,162370.0,2025-07,0-7 days
+SL11010,2025-07-09,Partner,Telangana,Rep E,5,New,Open,1,22,212065,0.0,2025-07,15-30 days
+SL10701,2025-07-09,Inbound Call,Telangana,Rep C,3,Contacted,Open,2,27,163392,0.0,2025-07,15-30 days
+SL10366,2025-07-09,Referral,Andhra Pradesh,Rep C,3,Lost,Closed - Lost,1,38,154149,0.0,2025-07,31+ days
+SL10449,2025-07-10,Website,Andhra Pradesh,Rep C,5,Lost,Closed - Lost,1,33,241200,0.0,2025-07,31+ days
+SL10712,2025-07-10,Field Campaign,West Bengal,Rep A,3,Lost,Closed - Lost,2,25,161934,0.0,2025-07,15-30 days
+SL10893,2025-07-10,Field Campaign,West Bengal,Rep E,10,Converted,Won,4,36,476030,466685.0,2025-07,31+ days
+SL10679,2025-07-10,Inbound Call,Andhra Pradesh,Rep D,5,Converted,Won,0,25,271515,269779.0,2025-07,15-30 days
+SL10296,2025-07-10,Website,Andhra Pradesh,Rep C,3,Qualified,Open,5,5,164310,0.0,2025-07,0-7 days
+SL11195,2025-07-11,Inbound Call,West Bengal,Rep C,6,Lost,Closed - Lost,2,13,253356,0.0,2025-07,8-14 days
+SL10578,2025-07-11,Field Campaign,Telangana,Rep B,3,Qualified,Open,1,3,167643,0.0,2025-07,0-7 days
+SL11074,2025-07-11,Field Campaign,Maharashtra,Rep E,6,Qualified,Open,2,33,310770,0.0,2025-07,31+ days
+SL11311,2025-07-11,Partner,Maharashtra,Rep E,5,Qualified,Open,1,38,225180,0.0,2025-07,31+ days
+SL10997,2025-07-12,Inbound Call,Telangana,Rep E,10,Contacted,Open,2,2,483090,0.0,2025-07,0-7 days
+SL10011,2025-07-12,Inbound Call,Karnataka,Rep B,5,Lost,Closed - Lost,8,45,215700,0.0,2025-07,31+ days
+SL11392,2025-07-13,Website,Telangana,Rep C,5,Converted,Won,1,35,252410,239847.0,2025-07,31+ days
+SL11147,2025-07-13,Field Campaign,Telangana,Rep D,5,Contacted,Open,4,9,234555,0.0,2025-07,8-14 days
+SL10507,2025-07-13,Inbound Call,West Bengal,Rep C,6,Lost,Closed - Lost,0,12,263496,0.0,2025-07,8-14 days
+SL11299,2025-07-13,Referral,Telangana,Rep E,5,Lost,Closed - Lost,3,6,288635,0.0,2025-07,0-7 days
+SL11164,2025-07-13,Field Campaign,Telangana,Rep E,3,Contacted,Open,2,31,144279,0.0,2025-07,31+ days
+SL10995,2025-07-13,Inbound Call,Telangana,Rep B,6,Contacted,Open,4,42,286062,0.0,2025-07,31+ days
+SL10488,2025-07-13,Website,Andhra Pradesh,Rep B,3,Contacted,Open,3,17,163152,0.0,2025-07,15-30 days
+SL11341,2025-07-14,Website,Maharashtra,Rep B,4,Qualified,Open,3,22,186740,0.0,2025-07,15-30 days
+SL10656,2025-07-14,Website,Karnataka,Rep C,2,Lost,Closed - Lost,3,9,104818,0.0,2025-07,8-14 days
+SL10747,2025-07-14,Inbound Call,Karnataka,Rep C,5,Lost,Closed - Lost,2,23,249530,0.0,2025-07,15-30 days
+SL10351,2025-07-14,Referral,Andhra Pradesh,Rep B,3,New,Open,4,32,135669,0.0,2025-07,31+ days
+SL11335,2025-07-14,Field Campaign,West Bengal,Rep E,5,Qualified,Open,2,12,268240,0.0,2025-07,8-14 days
+SL10561,2025-07-15,Website,Telangana,Rep B,3,Lost,Closed - Lost,1,22,166818,0.0,2025-07,15-30 days
+SL10606,2025-07-15,Referral,West Bengal,Rep C,5,Converted,Won,3,36,221305,224823.0,2025-07,31+ days
+SL10648,2025-07-15,Partner,Telangana,Rep A,5,Converted,Won,2,29,287580,269230.0,2025-07,15-30 days
+SL10931,2025-07-16,Inbound Call,West Bengal,Rep A,4,Qualified,Open,1,4,220676,0.0,2025-07,0-7 days
+SL11140,2025-07-16,Website,Telangana,Rep B,5,Converted,Won,2,4,249920,253720.0,2025-07,0-7 days
+SL10877,2025-07-17,Website,Karnataka,Rep A,3,Converted,Won,2,44,160275,161689.0,2025-07,31+ days
+SL11259,2025-07-17,Referral,Karnataka,Rep B,3,Lost,Closed - Lost,0,25,155040,0.0,2025-07,15-30 days
+SL10927,2025-07-17,Inbound Call,West Bengal,Rep B,10,New,Open,3,27,572070,0.0,2025-07,15-30 days
+SL10289,2025-07-17,Website,Telangana,Rep E,3,Qualified,Open,3,3,129909,0.0,2025-07,0-7 days
+SL10539,2025-07-17,Website,West Bengal,Rep B,8,Lost,Closed - Lost,4,27,447528,0.0,2025-07,15-30 days
+SL11380,2025-07-17,Referral,Telangana,Rep B,3,Lost,Closed - Lost,4,41,130584,0.0,2025-07,31+ days
+SL10917,2025-07-18,Inbound Call,Telangana,Rep C,2,Contacted,Open,1,4,84868,0.0,2025-07,0-7 days
+SL10305,2025-07-18,Website,Telangana,Rep D,6,Qualified,Open,2,13,306822,0.0,2025-07,8-14 days
+SL10789,2025-07-18,Inbound Call,Telangana,Rep C,3,New,Open,3,6,165636,0.0,2025-07,0-7 days
+SL10807,2025-07-18,Partner,Karnataka,Rep C,10,New,Open,4,14,434840,0.0,2025-07,8-14 days
+SL10295,2025-07-18,Referral,Andhra Pradesh,Rep A,3,Converted,Won,4,41,133320,128015.0,2025-07,31+ days
+SL10331,2025-07-19,Referral,Telangana,Rep A,5,Contacted,Open,1,12,240115,0.0,2025-07,8-14 days
+SL10229,2025-07-19,Field Campaign,Andhra Pradesh,Rep B,5,Qualified,Open,0,24,278600,0.0,2025-07,15-30 days
+SL10983,2025-07-19,Inbound Call,Andhra Pradesh,Rep E,4,Lost,Closed - Lost,1,24,183556,0.0,2025-07,15-30 days
+SL10029,2025-07-19,Inbound Call,West Bengal,Rep E,3,Contacted,Open,5,13,135852,0.0,2025-07,8-14 days
+SL10057,2025-07-19,Inbound Call,Andhra Pradesh,Rep E,6,Converted,Won,1,25,255606,242300.0,2025-07,15-30 days
+SL11323,2025-07-20,Referral,Telangana,Rep D,5,Qualified,Open,3,22,218410,0.0,2025-07,15-30 days
+SL10879,2025-07-20,Referral,Karnataka,Rep E,3,Lost,Closed - Lost,2,9,132774,0.0,2025-07,8-14 days
+SL10992,2025-07-20,Referral,Karnataka,Rep B,5,Converted,Won,6,45,286680,264306.0,2025-07,31+ days
+SL11497,2025-07-21,Referral,Telangana,Rep B,5,Converted,Won,2,28,221685,209107.0,2025-07,15-30 days
+SL10762,2025-07-21,Referral,West Bengal,Rep D,5,Lost,Closed - Lost,1,12,245900,0.0,2025-07,8-14 days
+SL10655,2025-07-21,Referral,Andhra Pradesh,Rep C,2,Lost,Closed - Lost,1,23,108660,0.0,2025-07,15-30 days
+SL11222,2025-07-21,Partner,Andhra Pradesh,Rep B,2,Converted,Won,2,11,93452,93081.0,2025-07,8-14 days
+SL10308,2025-07-22,Referral,Telangana,Rep C,5,Lost,Closed - Lost,5,23,230175,0.0,2025-07,15-30 days
+SL10456,2025-07-22,Referral,Andhra Pradesh,Rep A,3,Lost,Closed - Lost,2,36,171924,0.0,2025-07,31+ days
+SL11365,2025-07-22,Referral,Karnataka,Rep E,5,Converted,Won,0,2,218415,217822.0,2025-07,0-7 days
+SL10113,2025-07-22,Inbound Call,Andhra Pradesh,Rep C,5,Lost,Closed - Lost,1,44,242425,0.0,2025-07,31+ days
+SL11084,2025-07-22,Referral,Telangana,Rep A,5,Converted,Won,2,15,264170,261661.0,2025-07,15-30 days
+SL10330,2025-07-22,Website,West Bengal,Rep B,8,Lost,Closed - Lost,2,35,407616,0.0,2025-07,31+ days
+SL10034,2025-07-22,Field Campaign,Maharashtra,Rep C,5,Converted,Won,4,14,264785,269072.0,2025-07,8-14 days
+SL10755,2025-07-22,Inbound Call,Telangana,Rep E,6,Lost,Closed - Lost,2,40,335556,0.0,2025-07,31+ days
+SL11258,2025-07-22,Referral,Maharashtra,Rep E,5,Lost,Closed - Lost,4,35,241355,0.0,2025-07,31+ days
+SL10132,2025-07-22,Field Campaign,Telangana,Rep B,5,Qualified,Open,2,26,249175,0.0,2025-07,15-30 days
+SL11003,2025-07-23,Partner,Telangana,Rep B,3,Lost,Closed - Lost,4,0,128040,0.0,2025-07,0-7 days
+SL11129,2025-07-23,Field Campaign,Andhra Pradesh,Rep B,2,Lost,Closed - Lost,4,18,106586,0.0,2025-07,15-30 days
+SL10158,2025-07-23,Referral,Telangana,Rep E,3,Converted,Won,3,44,127701,120496.0,2025-07,31+ days
+SL11387,2025-07-24,Website,Maharashtra,Rep D,3,Qualified,Open,3,10,141861,0.0,2025-07,8-14 days
+SL11412,2025-07-24,Referral,West Bengal,Rep B,3,Lost,Closed - Lost,2,40,165759,0.0,2025-07,31+ days
+SL10134,2025-07-24,Field Campaign,Telangana,Rep C,3,Contacted,Open,2,8,133185,0.0,2025-07,8-14 days
+SL11434,2025-07-25,Referral,Andhra Pradesh,Rep A,3,Converted,Won,2,10,145182,143769.0,2025-07,8-14 days
+SL10079,2025-07-26,Inbound Call,Karnataka,Rep D,5,Converted,Won,2,30,229480,224587.0,2025-07,15-30 days
+SL11029,2025-07-26,Website,Telangana,Rep E,10,Contacted,Open,3,15,507220,0.0,2025-07,15-30 days
+SL10980,2025-07-26,Website,Andhra Pradesh,Rep D,10,Qualified,Open,2,29,556200,0.0,2025-07,15-30 days
+SL11189,2025-07-26,Referral,Telangana,Rep C,6,Converted,Won,2,15,288492,274779.0,2025-07,15-30 days
+SL10126,2025-07-26,Partner,Telangana,Rep C,5,Qualified,Open,5,12,210910,0.0,2025-07,8-14 days
+SL10131,2025-07-26,Website,Maharashtra,Rep B,3,Lost,Closed - Lost,1,9,153975,0.0,2025-07,8-14 days
+SL10706,2025-07-26,Referral,Telangana,Rep C,2,Contacted,Open,2,22,104438,0.0,2025-07,15-30 days
+SL10116,2025-07-27,Partner,Karnataka,Rep D,3,New,Open,2,11,138315,0.0,2025-07,8-14 days
+SL10437,2025-07-27,Website,Telangana,Rep A,4,Contacted,Open,1,0,217132,0.0,2025-07,0-7 days
+SL10708,2025-07-28,Website,Telangana,Rep B,8,Contacted,Open,2,5,441808,0.0,2025-07,0-7 days
+SL10570,2025-07-28,Inbound Call,West Bengal,Rep A,5,Qualified,Open,4,42,244505,0.0,2025-07,31+ days
+SL10288,2025-07-28,Website,Andhra Pradesh,Rep C,6,Qualified,Open,1,28,324240,0.0,2025-07,15-30 days
+SL10978,2025-07-28,Inbound Call,Telangana,Rep C,5,Lost,Closed - Lost,2,29,259490,0.0,2025-07,15-30 days
+SL10922,2025-07-28,Field Campaign,Karnataka,Rep D,5,Qualified,Open,2,1,262975,0.0,2025-07,0-7 days
+SL11455,2025-07-28,Website,Telangana,Rep E,5,Contacted,Open,5,17,215170,0.0,2025-07,15-30 days
+SL11344,2025-07-29,Referral,Telangana,Rep A,5,Converted,Won,1,9,239470,224371.0,2025-07,8-14 days
+SL10129,2025-07-29,Field Campaign,Telangana,Rep D,3,New,Open,2,19,131040,0.0,2025-07,15-30 days
+SL10930,2025-07-30,Field Campaign,Andhra Pradesh,Rep C,5,Qualified,Open,2,17,227800,0.0,2025-07,15-30 days
+SL10535,2025-07-30,Partner,Telangana,Rep E,5,Qualified,Open,1,44,254970,0.0,2025-07,31+ days
+SL10228,2025-07-31,Website,Telangana,Rep B,3,New,Open,0,34,160776,0.0,2025-07,31+ days
+SL10677,2025-07-31,Referral,Karnataka,Rep A,3,Qualified,Open,3,9,160638,0.0,2025-07,8-14 days
+SL10597,2025-07-31,Website,Telangana,Rep B,5,Contacted,Open,4,40,276055,0.0,2025-07,31+ days
+SL11161,2025-08-01,Referral,Karnataka,Rep E,4,Lost,Closed - Lost,1,34,168632,0.0,2025-08,31+ days
+SL10424,2025-08-01,Inbound Call,Andhra Pradesh,Rep A,6,Qualified,Open,2,18,265188,0.0,2025-08,15-30 days
+SL10266,2025-08-01,Referral,Maharashtra,Rep D,3,Contacted,Open,6,31,138954,0.0,2025-08,31+ days
+SL11415,2025-08-02,Inbound Call,Telangana,Rep D,3,Lost,Closed - Lost,2,17,164580,0.0,2025-08,15-30 days
+SL10242,2025-08-02,Inbound Call,Andhra Pradesh,Rep B,3,Converted,Won,2,44,160689,159604.0,2025-08,31+ days
+SL11118,2025-08-03,Referral,Karnataka,Rep E,6,Qualified,Open,2,38,324408,0.0,2025-08,31+ days
+SL10966,2025-08-03,Inbound Call,Maharashtra,Rep D,6,Qualified,Open,1,23,299778,0.0,2025-08,15-30 days
+SL10260,2025-08-03,Field Campaign,Karnataka,Rep C,8,New,Open,3,24,360704,0.0,2025-08,15-30 days
+SL11423,2025-08-03,Field Campaign,Telangana,Rep D,6,Qualified,Open,1,27,333240,0.0,2025-08,15-30 days
+SL10985,2025-08-03,Inbound Call,Telangana,Rep A,8,Contacted,Open,2,19,436848,0.0,2025-08,15-30 days
+SL10786,2025-08-03,Field Campaign,Maharashtra,Rep A,3,Lost,Closed - Lost,1,43,169614,0.0,2025-08,31+ days
+SL11156,2025-08-03,Website,Maharashtra,Rep D,3,Contacted,Open,3,6,145986,0.0,2025-08,0-7 days
+SL10548,2025-08-04,Referral,Telangana,Rep E,6,Qualified,Open,1,41,285066,0.0,2025-08,31+ days
+SL11396,2025-08-04,Partner,Maharashtra,Rep C,6,Qualified,Open,2,0,257706,0.0,2025-08,0-7 days
+SL11318,2025-08-04,Partner,Andhra Pradesh,Rep E,3,New,Open,1,41,145416,0.0,2025-08,31+ days
+SL10698,2025-08-04,Field Campaign,Maharashtra,Rep D,3,Converted,Won,4,19,160410,150385.0,2025-08,15-30 days
+SL10270,2025-08-04,Website,Telangana,Rep E,5,Converted,Won,5,45,241885,233605.0,2025-08,31+ days
+SL10981,2025-08-04,Partner,Andhra Pradesh,Rep D,2,Contacted,Open,4,6,103220,0.0,2025-08,0-7 days
+SL10915,2025-08-05,Partner,Karnataka,Rep D,5,Qualified,Open,3,6,257830,0.0,2025-08,0-7 days
+SL10520,2025-08-05,Field Campaign,West Bengal,Rep D,5,Contacted,Open,3,33,212885,0.0,2025-08,31+ days
+SL10688,2025-08-05,Field Campaign,Telangana,Rep A,5,Qualified,Open,4,11,214520,0.0,2025-08,8-14 days
+SL10455,2025-08-06,Referral,Maharashtra,Rep D,3,Contacted,Open,2,43,126579,0.0,2025-08,31+ days
+SL11350,2025-08-06,Referral,Andhra Pradesh,Rep C,6,Converted,Won,1,0,253278,255724.0,2025-08,0-7 days
+SL10468,2025-08-06,Field Campaign,West Bengal,Rep B,3,Lost,Closed - Lost,1,42,154605,0.0,2025-08,31+ days
+SL10531,2025-08-07,Website,Telangana,Rep B,2,New,Open,1,32,100766,0.0,2025-08,31+ days
+SL10720,2025-08-07,Referral,Telangana,Rep C,3,New,Open,2,12,144555,0.0,2025-08,8-14 days
+SL10394,2025-08-07,Inbound Call,West Bengal,Rep B,3,Converted,Won,0,32,160626,156524.0,2025-08,31+ days
+SL11188,2025-08-07,Field Campaign,Telangana,Rep B,3,Lost,Closed - Lost,0,34,158994,0.0,2025-08,31+ days
+SL10665,2025-08-07,Referral,Andhra Pradesh,Rep B,5,Converted,Won,2,35,231760,220917.0,2025-08,31+ days
+SL10967,2025-08-08,Website,Telangana,Rep B,6,Contacted,Open,2,19,328020,0.0,2025-08,15-30 days
+SL11048,2025-08-08,Website,Andhra Pradesh,Rep E,5,Contacted,Open,3,35,287790,0.0,2025-08,31+ days
+SL10494,2025-08-09,Referral,Maharashtra,Rep A,4,Converted,Won,3,39,224300,211958.0,2025-08,31+ days
+SL10137,2025-08-09,Website,West Bengal,Rep A,3,Lost,Closed - Lost,2,28,151638,0.0,2025-08,15-30 days
+SL10625,2025-08-09,Partner,Telangana,Rep D,5,Converted,Won,3,6,234320,222693.0,2025-08,0-7 days
+SL10193,2025-08-10,Referral,Telangana,Rep B,5,Converted,Won,0,45,279945,269243.0,2025-08,31+ days
+SL10490,2025-08-10,Referral,Karnataka,Rep B,3,New,Open,2,20,127086,0.0,2025-08,15-30 days
+SL10850,2025-08-10,Referral,Telangana,Rep D,3,New,Open,1,43,166140,0.0,2025-08,31+ days
+SL11181,2025-08-10,Field Campaign,Karnataka,Rep E,6,Lost,Closed - Lost,4,40,265134,0.0,2025-08,31+ days
+SL11305,2025-08-11,Website,Telangana,Rep C,5,Lost,Closed - Lost,4,29,245760,0.0,2025-08,15-30 days
+SL10767,2025-08-12,Referral,West Bengal,Rep A,3,New,Open,1,44,129018,0.0,2025-08,31+ days
+SL10956,2025-08-12,Partner,Andhra Pradesh,Rep A,5,Lost,Closed - Lost,4,40,245925,0.0,2025-08,31+ days
+SL10269,2025-08-12,Referral,Karnataka,Rep B,3,Converted,Won,3,16,166227,156257.0,2025-08,15-30 days
+SL10896,2025-08-12,Field Campaign,Karnataka,Rep E,4,Converted,Won,2,42,212044,197929.0,2025-08,31+ days
+SL10672,2025-08-13,Field Campaign,Telangana,Rep E,5,New,Open,2,10,223390,0.0,2025-08,8-14 days
+SL11135,2025-08-13,Website,Telangana,Rep E,3,Lost,Closed - Lost,1,24,139446,0.0,2025-08,15-30 days
+SL10702,2025-08-13,Field Campaign,Maharashtra,Rep B,3,Contacted,Open,2,4,151560,0.0,2025-08,0-7 days
+SL10601,2025-08-13,Inbound Call,Andhra Pradesh,Rep C,5,Converted,Won,2,16,279830,265308.0,2025-08,15-30 days
+SL10953,2025-08-13,Website,West Bengal,Rep D,6,Converted,Won,0,43,284694,277736.0,2025-08,31+ days
+SL10900,2025-08-13,Inbound Call,Telangana,Rep A,2,Contacted,Open,2,34,94738,0.0,2025-08,31+ days
+SL10323,2025-08-13,Website,Maharashtra,Rep A,5,Contacted,Open,6,41,228710,0.0,2025-08,31+ days
+SL10987,2025-08-14,Partner,West Bengal,Rep C,8,Contacted,Open,6,16,461920,0.0,2025-08,15-30 days
+SL11290,2025-08-15,Inbound Call,Telangana,Rep B,5,Contacted,Open,5,1,258070,0.0,2025-08,0-7 days
+SL10343,2025-08-15,Website,Karnataka,Rep E,3,Contacted,Open,0,14,171648,0.0,2025-08,8-14 days
+SL11397,2025-08-15,Referral,Telangana,Rep B,3,Lost,Closed - Lost,4,5,150642,0.0,2025-08,0-7 days
+SL10675,2025-08-15,Website,Telangana,Rep A,3,Lost,Closed - Lost,2,29,146016,0.0,2025-08,15-30 days
+SL11200,2025-08-15,Partner,Maharashtra,Rep E,2,Qualified,Open,6,44,96490,0.0,2025-08,31+ days
+SL10825,2025-08-16,Referral,West Bengal,Rep C,3,Contacted,Open,3,37,159960,0.0,2025-08,31+ days
+SL11211,2025-08-16,Field Campaign,Andhra Pradesh,Rep B,6,Lost,Closed - Lost,1,20,275472,0.0,2025-08,15-30 days
+SL10996,2025-08-17,Field Campaign,Karnataka,Rep A,3,New,Open,2,39,155289,0.0,2025-08,31+ days
+SL10240,2025-08-17,Inbound Call,Karnataka,Rep C,5,Qualified,Open,2,4,253630,0.0,2025-08,0-7 days
+SL10245,2025-08-18,Partner,West Bengal,Rep A,2,Converted,Won,5,21,109708,109540.0,2025-08,15-30 days
+SL10599,2025-08-18,Website,Maharashtra,Rep A,6,Converted,Won,2,43,319656,297449.0,2025-08,31+ days
+SL11171,2025-08-18,Field Campaign,West Bengal,Rep D,5,Contacted,Open,4,37,273665,0.0,2025-08,31+ days
+SL10085,2025-08-18,Inbound Call,Andhra Pradesh,Rep A,5,Converted,Won,2,43,258500,263041.0,2025-08,31+ days
+SL10880,2025-08-18,Website,West Bengal,Rep C,6,Converted,Won,5,6,285318,288573.0,2025-08,0-7 days
+SL11111,2025-08-19,Field Campaign,Telangana,Rep B,2,Contacted,Open,3,35,88086,0.0,2025-08,31+ days
+SL10192,2025-08-19,Inbound Call,Telangana,Rep C,3,Converted,Won,2,1,170418,167938.0,2025-08,0-7 days
+SL10040,2025-08-19,Field Campaign,Telangana,Rep D,4,Lost,Closed - Lost,5,37,209272,0.0,2025-08,31+ days
+SL11172,2025-08-19,Website,Telangana,Rep A,6,Lost,Closed - Lost,4,17,323424,0.0,2025-08,15-30 days
+SL10958,2025-08-20,Website,Telangana,Rep C,5,Contacted,Open,4,21,274895,0.0,2025-08,15-30 days
+SL10743,2025-08-20,Field Campaign,Telangana,Rep C,3,Converted,Won,7,31,132882,123453.0,2025-08,31+ days
+SL10130,2025-08-20,Field Campaign,Karnataka,Rep C,3,Converted,Won,1,35,164046,152124.0,2025-08,31+ days
+SL10475,2025-08-20,Referral,Telangana,Rep A,5,Converted,Won,2,21,277190,257947.0,2025-08,15-30 days
+SL10458,2025-08-20,Field Campaign,Telangana,Rep C,3,Contacted,Open,5,42,138153,0.0,2025-08,31+ days
+SL11467,2025-08-20,Referral,Maharashtra,Rep D,6,Converted,Won,4,14,306258,303399.0,2025-08,8-14 days
+SL11196,2025-08-20,Partner,Telangana,Rep E,3,Contacted,Open,2,26,163203,0.0,2025-08,15-30 days
+SL10341,2025-08-20,Referral,Maharashtra,Rep C,6,Qualified,Open,2,42,267444,0.0,2025-08,31+ days
+SL11417,2025-08-20,Partner,Telangana,Rep B,6,Converted,Won,0,39,252126,236575.0,2025-08,31+ days
+SL10658,2025-08-20,Referral,Telangana,Rep A,5,Contacted,Open,2,0,210195,0.0,2025-08,0-7 days
+SL11370,2025-08-20,Referral,West Bengal,Rep C,3,Contacted,Open,3,2,134241,0.0,2025-08,0-7 days
+SL10782,2025-08-21,Referral,Telangana,Rep B,3,Qualified,Open,4,5,140559,0.0,2025-08,0-7 days
+SL11235,2025-08-21,Field Campaign,Karnataka,Rep D,3,Lost,Closed - Lost,3,45,171594,0.0,2025-08,31+ days
+SL11128,2025-08-21,Website,West Bengal,Rep E,6,New,Open,3,5,276816,0.0,2025-08,0-7 days
+SL10920,2025-08-21,Inbound Call,Karnataka,Rep B,4,Contacted,Open,1,28,195168,0.0,2025-08,15-30 days
+SL11337,2025-08-21,Website,Andhra Pradesh,Rep B,6,Contacted,Open,3,21,264534,0.0,2025-08,15-30 days
+SL10673,2025-08-21,Website,Telangana,Rep B,6,Contacted,Open,6,14,342210,0.0,2025-08,8-14 days
+SL10099,2025-08-21,Referral,Telangana,Rep A,3,Lost,Closed - Lost,1,11,158154,0.0,2025-08,8-14 days
+SL11068,2025-08-22,Field Campaign,Telangana,Rep A,3,Contacted,Open,1,20,153759,0.0,2025-08,15-30 days
+SL10616,2025-08-22,Field Campaign,Telangana,Rep E,8,Converted,Won,4,45,338272,326322.0,2025-08,31+ days
+SL10600,2025-08-23,Referral,Andhra Pradesh,Rep D,6,Lost,Closed - Lost,1,1,285654,0.0,2025-08,0-7 days
+SL10569,2025-08-23,Inbound Call,Andhra Pradesh,Rep E,3,Lost,Closed - Lost,3,41,163605,0.0,2025-08,31+ days
+SL10026,2025-08-24,Inbound Call,Telangana,Rep A,5,Qualified,Open,1,8,214590,0.0,2025-08,8-14 days
+SL10934,2025-08-25,Website,Telangana,Rep D,4,Contacted,Open,4,22,197544,0.0,2025-08,15-30 days
+SL11130,2025-08-25,Field Campaign,West Bengal,Rep A,3,Lost,Closed - Lost,3,12,149361,0.0,2025-08,8-14 days
+SL10984,2025-08-25,Referral,Telangana,Rep E,4,Lost,Closed - Lost,2,7,229444,0.0,2025-08,0-7 days
+SL10771,2025-08-26,Website,Andhra Pradesh,Rep B,10,Contacted,Open,2,29,444510,0.0,2025-08,15-30 days
+SL10244,2025-08-26,Referral,West Bengal,Rep B,3,Contacted,Open,3,36,145869,0.0,2025-08,31+ days
+SL10824,2025-08-26,Inbound Call,Maharashtra,Rep B,2,Converted,Won,1,7,88458,85704.0,2025-08,0-7 days
+SL11205,2025-08-26,Partner,West Bengal,Rep D,5,Contacted,Open,6,23,273845,0.0,2025-08,15-30 days
+SL11221,2025-08-26,Website,Andhra Pradesh,Rep D,6,Qualified,Open,1,17,252624,0.0,2025-08,15-30 days
+SL11089,2025-08-26,Inbound Call,Telangana,Rep C,5,Contacted,Open,2,4,242140,0.0,2025-08,0-7 days
+SL11255,2025-08-26,Referral,Maharashtra,Rep D,3,Contacted,Open,4,42,135750,0.0,2025-08,31+ days
+SL10502,2025-08-26,Referral,Maharashtra,Rep D,5,Converted,Won,1,32,267755,249618.0,2025-08,31+ days
+SL10652,2025-08-27,Referral,West Bengal,Rep C,3,Contacted,Open,3,33,143862,0.0,2025-08,31+ days
+SL10003,2025-08-27,Referral,Andhra Pradesh,Rep D,5,Lost,Closed - Lost,2,22,236665,0.0,2025-08,15-30 days
+SL10986,2025-08-27,Inbound Call,Telangana,Rep C,8,Lost,Closed - Lost,5,13,447640,0.0,2025-08,8-14 days
+SL10123,2025-08-27,Partner,Telangana,Rep E,5,Contacted,Open,2,32,255610,0.0,2025-08,31+ days
+SL11398,2025-08-27,Partner,Andhra Pradesh,Rep C,6,Contacted,Open,3,37,256932,0.0,2025-08,31+ days
+SL11224,2025-08-27,Website,Andhra Pradesh,Rep C,8,Converted,Won,1,33,399184,398848.0,2025-08,31+ days
+SL11438,2025-08-27,Field Campaign,West Bengal,Rep E,4,Contacted,Open,4,5,212700,0.0,2025-08,0-7 days
+SL10842,2025-08-28,Referral,West Bengal,Rep E,2,Lost,Closed - Lost,0,34,86854,0.0,2025-08,31+ days
+SL11277,2025-08-28,Inbound Call,Telangana,Rep E,5,Contacted,Open,2,44,249170,0.0,2025-08,31+ days
+SL10730,2025-08-29,Field Campaign,West Bengal,Rep D,3,Contacted,Open,0,37,146553,0.0,2025-08,31+ days
+SL10316,2025-08-29,Partner,Andhra Pradesh,Rep E,2,Lost,Closed - Lost,2,8,105096,0.0,2025-08,8-14 days
+SL10446,2025-08-30,Referral,Telangana,Rep C,6,Converted,Won,1,32,264996,245026.0,2025-08,31+ days
+SL10156,2025-08-30,Field Campaign,Telangana,Rep B,6,Converted,Won,3,28,255726,244343.0,2025-08,15-30 days
+SL10372,2025-08-30,Referral,West Bengal,Rep B,3,Converted,Won,2,1,141036,142330.0,2025-08,0-7 days
+SL10255,2025-08-30,Field Campaign,Telangana,Rep A,8,Lost,Closed - Lost,1,27,398920,0.0,2025-08,15-30 days
+SL10819,2025-08-31,Field Campaign,Maharashtra,Rep B,4,Converted,Won,4,25,186868,183670.0,2025-08,15-30 days
+SL10822,2025-08-31,Field Campaign,West Bengal,Rep C,5,Lost,Closed - Lost,3,19,218875,0.0,2025-08,15-30 days
+SL10162,2025-08-31,Inbound Call,West Bengal,Rep C,8,Contacted,Open,7,36,428008,0.0,2025-08,31+ days
+SL10479,2025-08-31,Partner,Andhra Pradesh,Rep C,6,Converted,Won,3,8,299748,291311.0,2025-08,8-14 days
+SL10237,2025-08-31,Website,Maharashtra,Rep A,5,Lost,Closed - Lost,1,43,210250,0.0,2025-08,31+ days
+SL10108,2025-08-31,Inbound Call,Andhra Pradesh,Rep A,3,Converted,Won,1,33,167547,162705.0,2025-08,31+ days
+SL10311,2025-09-01,Partner,Karnataka,Rep C,5,Converted,Won,1,3,220925,213146.0,2025-09,0-7 days
+SL10122,2025-09-01,Referral,Telangana,Rep C,8,Lost,Closed - Lost,4,9,400768,0.0,2025-09,8-14 days
+SL11049,2025-09-01,Field Campaign,Andhra Pradesh,Rep A,5,Lost,Closed - Lost,2,6,268410,0.0,2025-09,0-7 days
+SL11132,2025-09-02,Field Campaign,West Bengal,Rep D,3,Contacted,Open,1,35,133014,0.0,2025-09,31+ days
+SL10641,2025-09-02,Partner,Telangana,Rep D,5,Converted,Won,1,13,228425,214032.0,2025-09,8-14 days
+SL10736,2025-09-02,Referral,Telangana,Rep E,5,Lost,Closed - Lost,3,21,247125,0.0,2025-09,15-30 days
+SL10080,2025-09-02,Referral,Andhra Pradesh,Rep D,2,Qualified,Open,3,28,112456,0.0,2025-09,15-30 days
+SL10859,2025-09-02,Website,Telangana,Rep D,4,Contacted,Open,3,19,196148,0.0,2025-09,15-30 days
+SL10283,2025-09-02,Field Campaign,Karnataka,Rep E,8,New,Open,3,13,370392,0.0,2025-09,8-14 days
+SL11306,2025-09-03,Field Campaign,Maharashtra,Rep A,5,Contacted,Open,0,40,248110,0.0,2025-09,31+ days
+SL11427,2025-09-03,Website,Telangana,Rep B,6,Qualified,Open,0,17,285804,0.0,2025-09,15-30 days
+SL10312,2025-09-03,Field Campaign,Karnataka,Rep D,5,Lost,Closed - Lost,2,44,228490,0.0,2025-09,31+ days
+SL11329,2025-09-04,Website,Maharashtra,Rep D,5,Lost,Closed - Lost,2,16,227510,0.0,2025-09,15-30 days
+SL11424,2025-09-04,Referral,Telangana,Rep C,3,New,Open,3,15,126201,0.0,2025-09,15-30 days
+SL11274,2025-09-04,Referral,Andhra Pradesh,Rep B,5,Converted,Won,1,7,247580,231331.0,2025-09,0-7 days
+SL11071,2025-09-04,Partner,Telangana,Rep E,3,Lost,Closed - Lost,1,19,136236,0.0,2025-09,15-30 days
+SL10416,2025-09-05,Inbound Call,Maharashtra,Rep E,6,Converted,Won,6,8,322194,316015.0,2025-09,8-14 days
+SL10049,2025-09-05,Inbound Call,Telangana,Rep C,5,New,Open,2,20,227275,0.0,2025-09,15-30 days
+SL10257,2025-09-05,Partner,West Bengal,Rep A,4,Contacted,Open,3,9,178212,0.0,2025-09,8-14 days
+SL11298,2025-09-05,Field Campaign,West Bengal,Rep A,8,Converted,Won,4,41,376128,374252.0,2025-09,31+ days
+SL11327,2025-09-05,Partner,Maharashtra,Rep B,5,Contacted,Open,0,40,216745,0.0,2025-09,31+ days
+SL10711,2025-09-05,Inbound Call,Maharashtra,Rep D,5,Converted,Won,3,4,288080,284252.0,2025-09,0-7 days
+SL10827,2025-09-06,Inbound Call,Telangana,Rep B,5,Converted,Won,0,11,266400,258715.0,2025-09,8-14 days
+SL10550,2025-09-06,Website,Maharashtra,Rep D,10,Qualified,Open,2,44,571630,0.0,2025-09,31+ days
+SL10098,2025-09-07,Inbound Call,Maharashtra,Rep C,3,Contacted,Open,1,43,163257,0.0,2025-09,31+ days
+SL10060,2025-09-07,Partner,West Bengal,Rep E,5,Contacted,Open,3,43,244050,0.0,2025-09,31+ days
+SL10813,2025-09-07,Partner,Telangana,Rep C,3,Contacted,Open,4,33,152562,0.0,2025-09,31+ days
+SL10191,2025-09-07,Referral,West Bengal,Rep E,5,New,Open,0,23,245290,0.0,2025-09,15-30 days
+SL10075,2025-09-08,Inbound Call,Telangana,Rep C,6,Lost,Closed - Lost,1,34,299442,0.0,2025-09,31+ days
+SL10788,2025-09-08,Inbound Call,Telangana,Rep B,5,Contacted,Open,1,31,248840,0.0,2025-09,31+ days
+SL10615,2025-09-08,Field Campaign,Andhra Pradesh,Rep B,3,Contacted,Open,1,43,167385,0.0,2025-09,31+ days
+SL10636,2025-09-08,Referral,Telangana,Rep D,5,Converted,Won,1,14,267865,249199.0,2025-09,8-14 days
+SL11062,2025-09-08,Website,West Bengal,Rep A,4,Converted,Won,2,30,188824,180913.0,2025-09,15-30 days
+SL10587,2025-09-09,Referral,Karnataka,Rep D,6,Converted,Won,0,1,259056,248006.0,2025-09,0-7 days
+SL11149,2025-09-09,Referral,Karnataka,Rep E,5,Lost,Closed - Lost,2,35,212145,0.0,2025-09,31+ days
+SL10941,2025-09-10,Inbound Call,Telangana,Rep C,3,Contacted,Open,2,24,144105,0.0,2025-09,15-30 days
+SL11183,2025-09-10,Inbound Call,West Bengal,Rep A,3,Qualified,Open,3,17,168363,0.0,2025-09,15-30 days
+SL10666,2025-09-11,Inbound Call,Telangana,Rep D,6,Lost,Closed - Lost,2,20,319812,0.0,2025-09,15-30 days
+SL10422,2025-09-11,Inbound Call,Andhra Pradesh,Rep B,3,New,Open,0,14,134592,0.0,2025-09,8-14 days
+SL11472,2025-09-12,Website,Andhra Pradesh,Rep B,2,Contacted,Open,1,32,92402,0.0,2025-09,31+ days
+SL10175,2025-09-12,Referral,West Bengal,Rep E,5,Lost,Closed - Lost,3,3,256720,0.0,2025-09,0-7 days
+SL10008,2025-09-12,Partner,Maharashtra,Rep D,3,Qualified,Open,2,43,156582,0.0,2025-09,31+ days
+SL10875,2025-09-12,Website,Telangana,Rep E,5,Qualified,Open,3,10,236410,0.0,2025-09,8-14 days
+SL10866,2025-09-12,Referral,Karnataka,Rep D,10,Contacted,Open,1,27,496510,0.0,2025-09,15-30 days
+SL10184,2025-09-12,Inbound Call,Telangana,Rep D,6,Lost,Closed - Lost,0,21,299322,0.0,2025-09,15-30 days
+SL10086,2025-09-13,Field Campaign,Karnataka,Rep A,6,Contacted,Open,3,31,346608,0.0,2025-09,31+ days
+SL10043,2025-09-13,Website,Karnataka,Rep B,10,Contacted,Open,3,40,516480,0.0,2025-09,31+ days
+SL10204,2025-09-13,Referral,Maharashtra,Rep B,4,Converted,Won,4,33,201984,202484.0,2025-09,31+ days
+SL10932,2025-09-13,Inbound Call,Telangana,Rep A,5,Contacted,Open,2,0,257995,0.0,2025-09,0-7 days
+SL11303,2025-09-13,Website,Telangana,Rep D,6,Lost,Closed - Lost,4,38,273966,0.0,2025-09,31+ days
+SL11348,2025-09-13,Field Campaign,West Bengal,Rep B,3,Lost,Closed - Lost,1,11,153360,0.0,2025-09,8-14 days
+SL10982,2025-09-14,Referral,Telangana,Rep D,2,New,Open,1,37,103494,0.0,2025-09,31+ days
+SL11194,2025-09-14,Referral,Andhra Pradesh,Rep D,6,Lost,Closed - Lost,3,37,347742,0.0,2025-09,31+ days
+SL10223,2025-09-14,Referral,Maharashtra,Rep E,3,Lost,Closed - Lost,3,29,160938,0.0,2025-09,15-30 days
+SL10110,2025-09-15,Field Campaign,Telangana,Rep A,10,Contacted,Open,1,7,459400,0.0,2025-09,0-7 days
+SL11041,2025-09-15,Inbound Call,Telangana,Rep C,10,Qualified,Open,1,2,440140,0.0,2025-09,0-7 days
+SL11064,2025-09-15,Referral,Karnataka,Rep B,3,Converted,Won,5,22,167562,164526.0,2025-09,15-30 days
+SL10541,2025-09-16,Field Campaign,Maharashtra,Rep E,3,Contacted,Open,2,3,130074,0.0,2025-09,0-7 days
+SL11045,2025-09-16,Partner,Andhra Pradesh,Rep A,5,Qualified,Open,3,0,265200,0.0,2025-09,0-7 days
+SL10906,2025-09-16,Website,Telangana,Rep A,5,Qualified,Open,3,41,219390,0.0,2025-09,31+ days
+SL11077,2025-09-17,Field Campaign,Andhra Pradesh,Rep C,10,Lost,Closed - Lost,2,30,565000,0.0,2025-09,15-30 days
+SL10892,2025-09-17,Referral,Telangana,Rep C,4,Converted,Won,2,11,176096,177008.0,2025-09,8-14 days
+SL11317,2025-09-17,Field Campaign,West Bengal,Rep B,3,New,Open,0,18,172095,0.0,2025-09,15-30 days
+SL11197,2025-09-18,Referral,Karnataka,Rep D,3,Converted,Won,1,39,163803,163372.0,2025-09,31+ days
+SL11276,2025-09-18,Website,Andhra Pradesh,Rep A,2,Qualified,Open,2,37,111294,0.0,2025-09,31+ days
+SL10015,2025-09-19,Partner,Karnataka,Rep B,3,Converted,Won,4,44,161733,160785.0,2025-09,31+ days
+SL10430,2025-09-19,Referral,Telangana,Rep B,3,Converted,Won,1,44,163383,162856.0,2025-09,31+ days
+SL10177,2025-09-19,Referral,Telangana,Rep D,3,New,Open,1,41,130368,0.0,2025-09,31+ days
+SL11332,2025-09-19,Referral,Maharashtra,Rep D,3,Qualified,Open,2,10,144831,0.0,2025-09,8-14 days
+SL10774,2025-09-19,Inbound Call,Karnataka,Rep C,6,Contacted,Open,2,45,314460,0.0,2025-09,31+ days
+SL10212,2025-09-19,Website,Karnataka,Rep B,3,Contacted,Open,2,9,139152,0.0,2025-09,8-14 days
+SL10395,2025-09-20,Website,Telangana,Rep D,5,Lost,Closed - Lost,0,16,251765,0.0,2025-09,15-30 days
+SL10236,2025-09-20,Partner,Andhra Pradesh,Rep B,6,Converted,Won,3,10,334236,322129.0,2025-09,8-14 days
+SL10225,2025-09-21,Website,Andhra Pradesh,Rep E,2,Lost,Closed - Lost,2,43,105366,0.0,2025-09,31+ days
+SL11119,2025-09-21,Field Campaign,Telangana,Rep A,5,Qualified,Open,7,29,248105,0.0,2025-09,15-30 days
+SL11208,2025-09-21,Referral,West Bengal,Rep A,6,Converted,Won,1,23,339300,345138.0,2025-09,15-30 days
+SL10793,2025-09-21,Website,Maharashtra,Rep A,6,Contacted,Open,2,21,272490,0.0,2025-09,15-30 days
+SL10727,2025-09-21,Website,Karnataka,Rep D,3,Converted,Won,4,25,163794,156045.0,2025-09,15-30 days
+SL10697,2025-09-21,Partner,Telangana,Rep B,5,Lost,Closed - Lost,3,26,267700,0.0,2025-09,15-30 days
+SL10174,2025-09-21,Field Campaign,Telangana,Rep D,3,Contacted,Open,3,31,135360,0.0,2025-09,31+ days
+SL10681,2025-09-22,Partner,Karnataka,Rep C,5,New,Open,4,40,248035,0.0,2025-09,31+ days
+SL10676,2025-09-22,Website,Karnataka,Rep D,2,Converted,Won,4,23,94220,88313.0,2025-09,15-30 days
+SL11137,2025-09-22,Referral,Karnataka,Rep A,3,Converted,Won,1,43,138942,128682.0,2025-09,31+ days
+SL10461,2025-09-22,Inbound Call,West Bengal,Rep B,3,New,Open,1,36,152913,0.0,2025-09,31+ days
+SL10713,2025-09-23,Referral,Telangana,Rep E,10,Converted,Won,2,31,500400,467872.0,2025-09,31+ days
+SL10318,2025-09-23,Inbound Call,Telangana,Rep C,5,New,Open,5,12,236275,0.0,2025-09,8-14 days
+SL11033,2025-09-24,Referral,Telangana,Rep B,5,Converted,Won,4,43,247010,230459.0,2025-09,31+ days
+SL10731,2025-09-24,Website,Karnataka,Rep B,6,Lost,Closed - Lost,2,42,330984,0.0,2025-09,31+ days
+SL10737,2025-09-24,Partner,Telangana,Rep E,3,Converted,Won,4,14,131220,133094.0,2025-09,8-14 days
+SL10317,2025-09-24,Website,Telangana,Rep C,3,Contacted,Open,3,1,146421,0.0,2025-09,0-7 days
+SL10760,2025-09-24,Inbound Call,Maharashtra,Rep E,3,Qualified,Open,7,43,127545,0.0,2025-09,31+ days
+SL11232,2025-09-25,Website,Maharashtra,Rep A,8,Lost,Closed - Lost,4,38,412008,0.0,2025-09,31+ days
+SL11218,2025-09-25,Inbound Call,Telangana,Rep C,10,Lost,Closed - Lost,1,30,546040,0.0,2025-09,15-30 days
+SL11009,2025-09-25,Partner,Karnataka,Rep A,6,Converted,Won,4,28,255300,238531.0,2025-09,15-30 days
+SL10557,2025-09-26,Field Campaign,Telangana,Rep D,5,Lost,Closed - Lost,4,41,279500,0.0,2025-09,31+ days
+SL11349,2025-09-26,Referral,West Bengal,Rep B,3,Converted,Won,3,28,146664,146327.0,2025-09,15-30 days
+SL10886,2025-09-26,Website,Maharashtra,Rep C,6,Qualified,Open,3,29,315738,0.0,2025-09,15-30 days
+SL10631,2025-09-26,Website,Telangana,Rep A,3,Lost,Closed - Lost,3,21,149811,0.0,2025-09,15-30 days
+SL11002,2025-09-26,Referral,Karnataka,Rep B,5,Contacted,Open,3,16,217490,0.0,2025-09,15-30 days
+SL10662,2025-09-26,Partner,Telangana,Rep B,8,Lost,Closed - Lost,3,30,367200,0.0,2025-09,15-30 days
+SL10377,2025-09-26,Field Campaign,Karnataka,Rep C,3,Lost,Closed - Lost,1,8,136293,0.0,2025-09,8-14 days
+SL10013,2025-09-26,Referral,Andhra Pradesh,Rep C,6,Converted,Won,3,38,314316,306548.0,2025-09,31+ days
+SL10215,2025-09-26,Partner,Telangana,Rep A,5,Converted,Won,1,15,270260,261971.0,2025-09,15-30 days
+SL11449,2025-09-27,Referral,Telangana,Rep E,4,Contacted,Open,5,9,183384,0.0,2025-09,8-14 days
+SL10603,2025-09-27,Website,Maharashtra,Rep A,2,Qualified,Open,1,24,110708,0.0,2025-09,15-30 days
+SL10739,2025-09-27,Partner,Telangana,Rep C,5,Qualified,Open,6,1,273220,0.0,2025-09,0-7 days
+SL11282,2025-09-27,Field Campaign,Telangana,Rep B,10,Converted,Won,1,23,430300,426076.0,2025-09,15-30 days
+SL10757,2025-09-27,Inbound Call,Karnataka,Rep C,5,Lost,Closed - Lost,0,4,279070,0.0,2025-09,0-7 days
+SL10432,2025-09-27,Referral,Maharashtra,Rep A,5,Contacted,Open,0,31,257750,0.0,2025-09,31+ days
+SL10471,2025-09-27,Referral,Andhra Pradesh,Rep B,5,Qualified,Open,3,25,250480,0.0,2025-09,15-30 days
+SL10805,2025-09-27,Referral,Karnataka,Rep B,2,Lost,Closed - Lost,4,13,98770,0.0,2025-09,8-14 days
+SL11281,2025-09-28,Referral,Telangana,Rep C,10,New,Open,2,11,460050,0.0,2025-09,8-14 days
+SL11394,2025-09-28,Inbound Call,Telangana,Rep B,6,Lost,Closed - Lost,2,39,301968,0.0,2025-09,31+ days
+SL10062,2025-09-29,Referral,Telangana,Rep A,3,Lost,Closed - Lost,2,2,139083,0.0,2025-09,0-7 days
+SL11139,2025-09-29,Inbound Call,Andhra Pradesh,Rep D,2,New,Open,1,38,107648,0.0,2025-09,31+ days
+SL10059,2025-09-29,Field Campaign,Karnataka,Rep A,2,Lost,Closed - Lost,1,13,110956,0.0,2025-09,8-14 days
+SL10878,2025-09-29,Referral,Telangana,Rep A,5,Converted,Won,0,28,264045,253767.0,2025-09,15-30 days
+SL11036,2025-09-29,Inbound Call,Karnataka,Rep E,6,Lost,Closed - Lost,1,37,295344,0.0,2025-09,31+ days
+SL10378,2025-09-30,Inbound Call,Telangana,Rep C,5,Contacted,Open,3,14,272065,0.0,2025-09,8-14 days
+SL10391,2025-09-30,Website,Maharashtra,Rep B,3,Converted,Won,2,41,154140,147573.0,2025-09,31+ days
+SL10512,2025-09-30,Website,West Bengal,Rep A,5,Converted,Won,1,25,222235,215652.0,2025-09,15-30 days
+SL10463,2025-10-01,Field Campaign,Telangana,Rep C,5,New,Open,4,1,273255,0.0,2025-10,0-7 days
+SL11234,2025-10-01,Referral,Karnataka,Rep C,8,Lost,Closed - Lost,6,7,396264,0.0,2025-10,0-7 days
+SL10895,2025-10-01,Referral,Maharashtra,Rep A,5,Converted,Won,1,11,244615,229642.0,2025-10,8-14 days
+SL10360,2025-10-01,Referral,Telangana,Rep E,3,Contacted,Open,0,15,168261,0.0,2025-10,15-30 days
+SL10493,2025-10-02,Website,Telangana,Rep D,5,Qualified,Open,2,27,288240,0.0,2025-10,15-30 days
+SL11065,2025-10-02,Inbound Call,Telangana,Rep A,8,New,Open,3,14,337072,0.0,2025-10,8-14 days
+SL11378,2025-10-02,Website,Karnataka,Rep B,3,Contacted,Open,1,6,163281,0.0,2025-10,0-7 days
+SL11098,2025-10-03,Field Campaign,Karnataka,Rep C,4,Lost,Closed - Lost,3,41,217500,0.0,2025-10,31+ days
+SL10247,2025-10-04,Field Campaign,Karnataka,Rep E,5,Lost,Closed - Lost,1,45,226555,0.0,2025-10,31+ days
+SL10234,2025-10-04,Field Campaign,Telangana,Rep C,3,New,Open,3,16,159315,0.0,2025-10,15-30 days
+SL11073,2025-10-04,Field Campaign,Maharashtra,Rep E,5,New,Open,5,33,284955,0.0,2025-10,31+ days
+SL10042,2025-10-04,Website,Maharashtra,Rep E,2,Converted,Won,1,0,94314,87092.0,2025-10,0-7 days
+SL11204,2025-10-05,Partner,Telangana,Rep A,6,Qualified,Open,1,28,328098,0.0,2025-10,15-30 days
+SL10014,2025-10-05,Referral,Telangana,Rep B,3,Qualified,Open,1,28,138495,0.0,2025-10,15-30 days
+SL11301,2025-10-05,Partner,West Bengal,Rep D,4,New,Open,1,2,203720,0.0,2025-10,0-7 days
+SL10051,2025-10-05,Inbound Call,West Bengal,Rep B,2,Lost,Closed - Lost,0,39,93608,0.0,2025-10,31+ days
+SL10742,2025-10-06,Inbound Call,Maharashtra,Rep E,3,Lost,Closed - Lost,2,6,167937,0.0,2025-10,0-7 days
+SL10714,2025-10-06,Website,Karnataka,Rep D,8,Lost,Closed - Lost,2,40,371960,0.0,2025-10,31+ days
+SL10207,2025-10-06,Inbound Call,Karnataka,Rep E,3,Contacted,Open,2,43,161718,0.0,2025-10,31+ days
+SL11134,2025-10-06,Inbound Call,Karnataka,Rep E,2,Qualified,Open,2,33,102092,0.0,2025-10,31+ days
+SL11275,2025-10-06,Website,Andhra Pradesh,Rep C,3,Qualified,Open,4,10,161238,0.0,2025-10,8-14 days
+SL10128,2025-10-07,Website,Karnataka,Rep A,3,Converted,Won,1,11,127695,119857.0,2025-10,8-14 days
+SL10489,2025-10-07,Referral,Maharashtra,Rep A,8,Converted,Won,1,32,385528,361092.0,2025-10,31+ days
+SL10423,2025-10-07,Referral,Andhra Pradesh,Rep C,3,New,Open,2,0,144990,0.0,2025-10,0-7 days
+SL10657,2025-10-07,Partner,West Bengal,Rep A,3,Lost,Closed - Lost,1,21,153186,0.0,2025-10,15-30 days
+SL10089,2025-10-08,Website,Karnataka,Rep A,5,Lost,Closed - Lost,1,20,239460,0.0,2025-10,15-30 days
+SL11148,2025-10-08,Referral,Telangana,Rep A,3,Qualified,Open,1,40,142908,0.0,2025-10,31+ days
+SL10320,2025-10-08,Website,West Bengal,Rep E,5,Qualified,Open,3,36,275510,0.0,2025-10,31+ days
+SL10911,2025-10-09,Referral,West Bengal,Rep E,3,Qualified,Open,4,10,126660,0.0,2025-10,8-14 days
+SL10370,2025-10-09,Partner,West Bengal,Rep C,5,New,Open,0,1,285910,0.0,2025-10,0-7 days
+SL10645,2025-10-09,Inbound Call,West Bengal,Rep D,3,Lost,Closed - Lost,2,17,148872,0.0,2025-10,15-30 days
+SL11058,2025-10-09,Website,Telangana,Rep B,3,Converted,Won,0,43,137046,138593.0,2025-10,31+ days
+SL11061,2025-10-09,Referral,West Bengal,Rep E,8,Converted,Won,4,29,341960,324999.0,2025-10,15-30 days
+SL10173,2025-10-09,Field Campaign,Maharashtra,Rep D,2,Lost,Closed - Lost,1,9,95828,0.0,2025-10,8-14 days
+SL10864,2025-10-09,Website,Karnataka,Rep A,8,Qualified,Open,2,32,453344,0.0,2025-10,31+ days
+SL11339,2025-10-10,Inbound Call,Maharashtra,Rep D,5,Converted,Won,3,10,250720,231103.0,2025-10,8-14 days
+SL10002,2025-10-10,Website,Maharashtra,Rep A,5,Converted,Won,4,28,250695,241140.0,2025-10,15-30 days
+SL10734,2025-10-10,Referral,Karnataka,Rep C,4,Contacted,Open,2,32,221512,0.0,2025-10,31+ days
+SL11278,2025-10-10,Website,Telangana,Rep D,5,Contacted,Open,2,2,282600,0.0,2025-10,0-7 days
+SL11469,2025-10-11,Partner,West Bengal,Rep B,5,Lost,Closed - Lost,2,6,212445,0.0,2025-10,0-7 days
+SL10836,2025-10-11,Partner,Telangana,Rep C,6,Converted,Won,3,20,291234,284307.0,2025-10,15-30 days
+SL11242,2025-10-11,Field Campaign,Telangana,Rep B,5,Contacted,Open,1,36,229335,0.0,2025-10,31+ days
+SL10815,2025-10-11,Inbound Call,Andhra Pradesh,Rep A,3,Contacted,Open,1,29,141786,0.0,2025-10,15-30 days
+SL10402,2025-10-11,Inbound Call,Andhra Pradesh,Rep C,3,Lost,Closed - Lost,1,24,129081,0.0,2025-10,15-30 days
+SL11498,2025-10-12,Field Campaign,West Bengal,Rep E,6,Contacted,Open,1,6,284214,0.0,2025-10,0-7 days
+SL10598,2025-10-12,Website,Telangana,Rep B,5,Contacted,Open,1,2,240400,0.0,2025-10,0-7 days
+SL10050,2025-10-12,Inbound Call,Maharashtra,Rep D,3,Contacted,Open,3,19,142503,0.0,2025-10,15-30 days
+SL11441,2025-10-12,Referral,Telangana,Rep A,5,Contacted,Open,2,1,215115,0.0,2025-10,0-7 days
+SL10112,2025-10-12,Inbound Call,Telangana,Rep A,3,New,Open,3,18,132117,0.0,2025-10,15-30 days
+SL10766,2025-10-12,Referral,Maharashtra,Rep C,2,Contacted,Open,1,8,112472,0.0,2025-10,8-14 days
+SL11313,2025-10-12,Field Campaign,West Bengal,Rep C,5,New,Open,1,23,258410,0.0,2025-10,15-30 days
+SL10107,2025-10-12,Inbound Call,Andhra Pradesh,Rep C,6,Lost,Closed - Lost,2,40,281616,0.0,2025-10,31+ days
+SL10210,2025-10-12,Field Campaign,Andhra Pradesh,Rep D,3,Contacted,Open,2,21,162633,0.0,2025-10,15-30 days
+SL10602,2025-10-12,Inbound Call,Andhra Pradesh,Rep E,3,Converted,Won,5,6,155304,143065.0,2025-10,0-7 days
+SL10025,2025-10-13,Referral,West Bengal,Rep C,6,Lost,Closed - Lost,2,22,272952,0.0,2025-10,15-30 days
+SL11212,2025-10-13,Website,Maharashtra,Rep D,5,Contacted,Open,2,21,234410,0.0,2025-10,15-30 days
+SL10278,2025-10-13,Website,West Bengal,Rep E,3,Contacted,Open,0,29,153123,0.0,2025-10,15-30 days
+SL10806,2025-10-13,Inbound Call,Andhra Pradesh,Rep C,5,Qualified,Open,2,23,241860,0.0,2025-10,15-30 days
+SL10690,2025-10-13,Partner,Telangana,Rep B,5,Lost,Closed - Lost,3,41,233850,0.0,2025-10,31+ days
+SL10476,2025-10-14,Partner,Maharashtra,Rep C,4,Converted,Won,1,1,193996,180320.0,2025-10,0-7 days
+SL10725,2025-10-14,Field Campaign,Andhra Pradesh,Rep E,5,New,Open,1,44,276325,0.0,2025-10,31+ days
+SL11416,2025-10-14,Referral,Andhra Pradesh,Rep C,5,Lost,Closed - Lost,3,13,253860,0.0,2025-10,8-14 days
+SL10613,2025-10-14,Field Campaign,Telangana,Rep A,6,Contacted,Open,3,27,342336,0.0,2025-10,15-30 days
+SL10016,2025-10-14,Referral,Telangana,Rep B,3,Converted,Won,4,15,144834,142944.0,2025-10,15-30 days
+SL10955,2025-10-14,Field Campaign,West Bengal,Rep E,8,Contacted,Open,2,16,403760,0.0,2025-10,15-30 days
+SL10918,2025-10-14,Referral,Telangana,Rep C,10,Lost,Closed - Lost,2,0,504260,0.0,2025-10,0-7 days
+SL10160,2025-10-14,Website,West Bengal,Rep D,3,Lost,Closed - Lost,3,16,142809,0.0,2025-10,15-30 days
+SL11430,2025-10-15,Partner,Telangana,Rep A,2,Qualified,Open,5,32,104168,0.0,2025-10,31+ days
+SL10249,2025-10-15,Partner,Maharashtra,Rep C,6,Contacted,Open,3,37,283344,0.0,2025-10,31+ days
+SL10990,2025-10-15,Inbound Call,Telangana,Rep D,6,Converted,Won,5,16,334554,340823.0,2025-10,15-30 days
+SL10213,2025-10-15,Referral,Telangana,Rep B,5,Lost,Closed - Lost,2,33,270340,0.0,2025-10,31+ days
+SL10106,2025-10-15,Field Campaign,Maharashtra,Rep B,3,Qualified,Open,2,26,163290,0.0,2025-10,15-30 days
+SL11461,2025-10-16,Partner,West Bengal,Rep C,2,Lost,Closed - Lost,3,12,107656,0.0,2025-10,8-14 days
+SL11133,2025-10-17,Website,West Bengal,Rep C,4,Converted,Won,1,21,193280,180964.0,2025-10,15-30 days
+SL10559,2025-10-17,Referral,Telangana,Rep D,5,Lost,Closed - Lost,4,29,266315,0.0,2025-10,15-30 days
+SL11414,2025-10-17,Website,Karnataka,Rep A,3,Qualified,Open,1,32,146196,0.0,2025-10,31+ days
+SL11254,2025-10-17,Field Campaign,Karnataka,Rep D,6,Lost,Closed - Lost,3,7,303768,0.0,2025-10,0-7 days
+SL10639,2025-10-17,Partner,Telangana,Rep E,3,Qualified,Open,5,33,147051,0.0,2025-10,31+ days
+SL10261,2025-10-17,Field Campaign,Andhra Pradesh,Rep B,5,Lost,Closed - Lost,2,30,282975,0.0,2025-10,15-30 days
+SL10745,2025-10-18,Website,Karnataka,Rep C,5,Converted,Won,3,15,212985,199429.0,2025-10,15-30 days
+SL10135,2025-10-18,Referral,Telangana,Rep A,5,Converted,Won,5,31,247320,231885.0,2025-10,31+ days
+SL10484,2025-10-18,Field Campaign,Telangana,Rep C,3,New,Open,5,40,167988,0.0,2025-10,31+ days
+SL10105,2025-10-18,Referral,Andhra Pradesh,Rep A,5,Lost,Closed - Lost,4,7,259455,0.0,2025-10,0-7 days
+SL10692,2025-10-18,Referral,Telangana,Rep B,5,Converted,Won,1,6,216250,218569.0,2025-10,0-7 days
+SL10071,2025-10-18,Referral,Telangana,Rep D,3,New,Open,2,14,149559,0.0,2025-10,8-14 days
+SL10716,2025-10-19,Field Campaign,Karnataka,Rep D,5,Qualified,Open,3,39,288145,0.0,2025-10,31+ days
+SL11012,2025-10-19,Referral,Karnataka,Rep A,5,Lost,Closed - Lost,3,38,265635,0.0,2025-10,31+ days
+SL10591,2025-10-20,Referral,Maharashtra,Rep C,4,Converted,Won,4,26,207576,205973.0,2025-10,15-30 days
+SL10852,2025-10-20,Referral,Telangana,Rep C,6,Contacted,Open,0,32,341112,0.0,2025-10,31+ days
+SL11284,2025-10-20,Website,Telangana,Rep D,6,Converted,Won,1,9,324660,323943.0,2025-10,8-14 days
+SL10686,2025-10-20,Partner,Andhra Pradesh,Rep E,6,Lost,Closed - Lost,1,41,331434,0.0,2025-10,31+ days
+SL11260,2025-10-20,Inbound Call,Telangana,Rep A,2,Converted,Won,2,5,97756,92960.0,2025-10,0-7 days
+SL10596,2025-10-20,Field Campaign,Karnataka,Rep B,5,Lost,Closed - Lost,0,21,287025,0.0,2025-10,15-30 days
+SL11087,2025-10-20,Referral,Andhra Pradesh,Rep D,5,Lost,Closed - Lost,4,9,231120,0.0,2025-10,8-14 days
+SL10860,2025-10-20,Website,West Bengal,Rep E,6,Converted,Won,2,3,332148,318898.0,2025-10,0-7 days
+SL10428,2025-10-21,Website,Maharashtra,Rep B,5,Lost,Closed - Lost,0,18,257925,0.0,2025-10,15-30 days
+SL10103,2025-10-21,Inbound Call,Telangana,Rep B,10,Qualified,Open,5,4,481000,0.0,2025-10,0-7 days
+SL10472,2025-10-21,Referral,Maharashtra,Rep A,2,Contacted,Open,8,13,99136,0.0,2025-10,8-14 days
+SL11199,2025-10-21,Referral,Telangana,Rep C,6,Lost,Closed - Lost,2,10,277446,0.0,2025-10,8-14 days
+SL10092,2025-10-21,Inbound Call,Telangana,Rep D,5,Converted,Won,2,29,268320,249457.0,2025-10,15-30 days
+SL10551,2025-10-21,Referral,West Bengal,Rep B,3,Contacted,Open,1,30,160302,0.0,2025-10,15-30 days
+SL10654,2025-10-21,Website,West Bengal,Rep D,3,Lost,Closed - Lost,2,23,158313,0.0,2025-10,15-30 days
+SL11334,2025-10-22,Referral,Maharashtra,Rep C,5,Contacted,Open,3,28,218110,0.0,2025-10,15-30 days
+SL10291,2025-10-22,Referral,Andhra Pradesh,Rep E,5,Qualified,Open,1,6,215330,0.0,2025-10,0-7 days
+SL11001,2025-10-23,Field Campaign,West Bengal,Rep B,3,Qualified,Open,5,26,127686,0.0,2025-10,15-30 days
+SL10227,2025-10-23,Field Campaign,Telangana,Rep A,6,Lost,Closed - Lost,2,13,322200,0.0,2025-10,8-14 days
+SL10837,2025-10-23,Website,Telangana,Rep B,5,Converted,Won,3,3,246150,243529.0,2025-10,0-7 days
+SL11219,2025-10-23,Field Campaign,Telangana,Rep D,3,Contacted,Open,1,19,157614,0.0,2025-10,15-30 days
+SL10336,2025-10-23,Inbound Call,Andhra Pradesh,Rep C,6,Lost,Closed - Lost,3,45,309624,0.0,2025-10,31+ days
+SL10885,2025-10-24,Partner,Maharashtra,Rep E,3,Contacted,Open,4,19,158580,0.0,2025-10,15-30 days
+SL11426,2025-10-25,Field Campaign,West Bengal,Rep B,3,Converted,Won,3,8,166134,162554.0,2025-10,8-14 days
+SL10166,2025-10-25,Partner,Telangana,Rep C,4,Qualified,Open,2,10,218368,0.0,2025-10,8-14 days
+SL10514,2025-10-26,Partner,Telangana,Rep C,5,Lost,Closed - Lost,0,16,213820,0.0,2025-10,15-30 days
+SL10741,2025-10-26,Referral,Maharashtra,Rep D,3,Contacted,Open,0,24,160899,0.0,2025-10,15-30 days
+SL10849,2025-10-27,Inbound Call,Telangana,Rep D,5,Qualified,Open,1,9,232045,0.0,2025-10,8-14 days
+SL10867,2025-10-27,Referral,Telangana,Rep B,4,Contacted,Open,1,2,179568,0.0,2025-10,0-7 days
+SL10149,2025-10-27,Referral,Telangana,Rep C,3,Contacted,Open,2,18,142386,0.0,2025-10,15-30 days
+SL11231,2025-10-27,Inbound Call,Andhra Pradesh,Rep C,3,New,Open,5,16,135054,0.0,2025-10,15-30 days
+SL11025,2025-10-27,Field Campaign,Maharashtra,Rep C,3,Converted,Won,6,14,159708,150284.0,2025-10,8-14 days
+SL11264,2025-10-28,Website,West Bengal,Rep B,8,Converted,Won,6,26,350464,356669.0,2025-10,15-30 days
+SL10028,2025-10-28,Referral,Telangana,Rep B,5,Converted,Won,2,2,235550,219690.0,2025-10,0-7 days
+SL10794,2025-10-29,Referral,Andhra Pradesh,Rep A,5,Lost,Closed - Lost,1,37,270875,0.0,2025-10,31+ days
+SL10605,2025-10-29,Inbound Call,Maharashtra,Rep A,6,Qualified,Open,3,29,253428,0.0,2025-10,15-30 days
+SL10433,2025-10-29,Referral,Telangana,Rep C,6,Converted,Won,4,27,317610,312198.0,2025-10,15-30 days
+SL10524,2025-10-29,Field Campaign,Telangana,Rep A,5,Converted,Won,2,4,266510,258552.0,2025-10,0-7 days
+SL10302,2025-10-29,Referral,Andhra Pradesh,Rep A,3,Contacted,Open,7,39,154605,0.0,2025-10,31+ days
+SL11040,2025-10-29,Referral,Andhra Pradesh,Rep D,2,Contacted,Open,2,22,87610,0.0,2025-10,15-30 days
+SL10482,2025-10-30,Field Campaign,Telangana,Rep E,3,Qualified,Open,2,36,152373,0.0,2025-10,31+ days
+SL10038,2025-10-30,Website,Maharashtra,Rep D,6,Contacted,Open,4,43,296184,0.0,2025-10,31+ days
+SL10334,2025-10-30,Inbound Call,Telangana,Rep C,6,Qualified,Open,1,20,297834,0.0,2025-10,15-30 days
+SL10553,2025-10-30,Inbound Call,Telangana,Rep C,5,New,Open,2,1,282950,0.0,2025-10,0-7 days
+SL10388,2025-10-31,Website,Telangana,Rep D,5,Converted,Won,2,4,269025,265042.0,2025-10,0-7 days
+SL10545,2025-10-31,Website,Maharashtra,Rep C,3,Lost,Closed - Lost,2,3,134460,0.0,2025-10,0-7 days
+SL10101,2025-10-31,Referral,Telangana,Rep A,5,New,Open,3,28,225010,0.0,2025-10,15-30 days
+SL10084,2025-10-31,Field Campaign,Telangana,Rep B,10,Converted,Won,0,37,475930,445340.0,2025-10,31+ days
+SL10090,2025-10-31,Field Campaign,Telangana,Rep C,8,Lost,Closed - Lost,0,7,352296,0.0,2025-10,0-7 days
+SL11097,2025-11-01,Website,Maharashtra,Rep E,8,Qualified,Open,2,32,409816,0.0,2025-11,31+ days
+SL10611,2025-11-01,Field Campaign,Andhra Pradesh,Rep B,3,Lost,Closed - Lost,2,7,148524,0.0,2025-11,0-7 days
+SL10582,2025-11-01,Field Campaign,Andhra Pradesh,Rep C,5,Contacted,Open,1,34,242820,0.0,2025-11,31+ days
+SL11080,2025-11-02,Field Campaign,Telangana,Rep D,6,Contacted,Open,1,32,281100,0.0,2025-11,31+ days
+SL11016,2025-11-02,Referral,Telangana,Rep C,10,Qualified,Open,0,22,520040,0.0,2025-11,15-30 days
+SL10816,2025-11-02,Field Campaign,Andhra Pradesh,Rep A,4,Converted,Won,1,12,203884,206350.0,2025-11,8-14 days
+SL10868,2025-11-02,Field Campaign,Karnataka,Rep C,6,Converted,Won,1,19,327624,314157.0,2025-11,15-30 days
+SL10589,2025-11-02,Inbound Call,Andhra Pradesh,Rep D,8,Contacted,Open,4,5,423264,0.0,2025-11,0-7 days
+SL10019,2025-11-03,Referral,Maharashtra,Rep B,6,Qualified,Open,3,7,269382,0.0,2025-11,0-7 days
+SL11125,2025-11-03,Partner,Andhra Pradesh,Rep B,2,New,Open,5,3,114010,0.0,2025-11,0-7 days
+SL10513,2025-11-03,Website,Telangana,Rep A,3,Converted,Won,4,16,159954,147327.0,2025-11,15-30 days
+SL10963,2025-11-03,Partner,Maharashtra,Rep D,3,Contacted,Open,4,45,126570,0.0,2025-11,31+ days
+SL11086,2025-11-03,Referral,Telangana,Rep A,10,Lost,Closed - Lost,1,5,423960,0.0,2025-11,0-7 days
+SL10459,2025-11-03,Referral,Telangana,Rep E,4,Lost,Closed - Lost,2,14,188524,0.0,2025-11,8-14 days
+SL11500,2025-11-04,Website,Telangana,Rep D,6,Converted,Won,3,25,268518,267967.0,2025-11,15-30 days
+SL11093,2025-11-04,Referral,Telangana,Rep B,5,Lost,Closed - Lost,6,39,219010,0.0,2025-11,31+ days
+SL10590,2025-11-04,Website,Telangana,Rep C,3,Contacted,Open,1,42,147135,0.0,2025-11,31+ days
+SL11024,2025-11-04,Partner,Maharashtra,Rep E,5,Contacted,Open,6,19,285520,0.0,2025-11,15-30 days
+SL11126,2025-11-04,Inbound Call,Andhra Pradesh,Rep B,5,New,Open,4,4,251615,0.0,2025-11,0-7 days
+SL10093,2025-11-04,Field Campaign,Maharashtra,Rep C,5,Lost,Closed - Lost,1,25,212840,0.0,2025-11,15-30 days
+SL10361,2025-11-05,Referral,West Bengal,Rep D,5,Qualified,Open,3,1,289745,0.0,2025-11,0-7 days
+SL10723,2025-11-05,Referral,Telangana,Rep D,3,Contacted,Open,2,18,169884,0.0,2025-11,15-30 days
+SL10865,2025-11-05,Inbound Call,Andhra Pradesh,Rep E,8,Qualified,Open,1,28,398976,0.0,2025-11,15-30 days
+SL10775,2025-11-05,Inbound Call,Telangana,Rep A,4,New,Open,2,2,173780,0.0,2025-11,0-7 days
+SL11144,2025-11-05,Referral,Telangana,Rep C,4,Converted,Won,4,36,229596,222258.0,2025-11,31+ days
+SL10477,2025-11-06,Field Campaign,Maharashtra,Rep A,5,Contacted,Open,4,38,247600,0.0,2025-11,31+ days
+SL11163,2025-11-06,Partner,Andhra Pradesh,Rep D,5,Contacted,Open,2,9,271985,0.0,2025-11,8-14 days
+SL10650,2025-11-06,Website,Andhra Pradesh,Rep A,3,Lost,Closed - Lost,4,0,148788,0.0,2025-11,0-7 days
+SL10856,2025-11-07,Referral,Karnataka,Rep E,8,Converted,Won,3,41,463352,437837.0,2025-11,31+ days
+SL10780,2025-11-07,Referral,Andhra Pradesh,Rep D,6,Qualified,Open,2,12,330354,0.0,2025-11,8-14 days
+SL10560,2025-11-07,Partner,Telangana,Rep E,2,Converted,Won,2,3,91508,90649.0,2025-11,0-7 days
+SL11465,2025-11-07,Partner,Maharashtra,Rep E,5,Contacted,Open,3,33,212160,0.0,2025-11,31+ days
+SL11158,2025-11-07,Referral,Telangana,Rep E,6,Qualified,Open,3,2,275568,0.0,2025-11,0-7 days
+SL11007,2025-11-07,Referral,Telangana,Rep C,3,Contacted,Open,1,5,131823,0.0,2025-11,0-7 days
+SL11150,2025-11-07,Referral,Karnataka,Rep B,3,New,Open,2,15,127401,0.0,2025-11,15-30 days
+SL10297,2025-11-07,Referral,West Bengal,Rep E,3,Contacted,Open,2,34,140490,0.0,2025-11,31+ days
+SL10882,2025-11-07,Inbound Call,West Bengal,Rep A,5,Contacted,Open,5,22,227300,0.0,2025-11,15-30 days
+SL11401,2025-11-08,Field Campaign,Telangana,Rep A,6,Contacted,Open,4,36,256536,0.0,2025-11,31+ days
+SL10643,2025-11-08,Referral,Karnataka,Rep C,3,Converted,Won,0,24,126279,120114.0,2025-11,15-30 days
+SL11127,2025-11-08,Referral,Telangana,Rep D,6,Converted,Won,0,1,313062,306290.0,2025-11,0-7 days
+SL11314,2025-11-08,Referral,Telangana,Rep E,5,Lost,Closed - Lost,3,22,279805,0.0,2025-11,15-30 days
+SL10835,2025-11-08,Field Campaign,Maharashtra,Rep E,4,Contacted,Open,2,41,173700,0.0,2025-11,31+ days
+SL11310,2025-11-08,Referral,Andhra Pradesh,Rep C,6,Qualified,Open,3,4,298842,0.0,2025-11,0-7 days
+SL10146,2025-11-08,Partner,West Bengal,Rep C,10,Contacted,Open,4,29,453600,0.0,2025-11,15-30 days
+SL10151,2025-11-09,Field Campaign,Karnataka,Rep B,6,Lost,Closed - Lost,3,5,265344,0.0,2025-11,0-7 days
+SL11042,2025-11-09,Website,Maharashtra,Rep E,5,Converted,Won,0,13,237645,223097.0,2025-11,8-14 days
+SL10125,2025-11-09,Inbound Call,Andhra Pradesh,Rep E,3,Converted,Won,6,37,135216,132232.0,2025-11,31+ days
+SL11347,2025-11-09,Referral,West Bengal,Rep B,8,Converted,Won,1,36,443960,440402.0,2025-11,31+ days
+SL10232,2025-11-09,Inbound Call,Telangana,Rep B,8,Qualified,Open,1,30,387392,0.0,2025-11,15-30 days
+SL10006,2025-11-10,Referral,Andhra Pradesh,Rep C,4,Contacted,Open,1,4,168332,0.0,2025-11,0-7 days
+SL10610,2025-11-10,Referral,Andhra Pradesh,Rep E,6,Converted,Won,3,8,329718,314382.0,2025-11,8-14 days
+SL10037,2025-11-10,Inbound Call,West Bengal,Rep B,5,Contacted,Open,1,1,243255,0.0,2025-11,0-7 days
+SL11247,2025-11-10,Website,Maharashtra,Rep A,3,Qualified,Open,3,37,169131,0.0,2025-11,31+ days
+SL11292,2025-11-10,Inbound Call,Karnataka,Rep C,5,New,Open,0,26,213600,0.0,2025-11,15-30 days
+SL10668,2025-11-11,Field Campaign,Maharashtra,Rep B,6,Lost,Closed - Lost,3,29,305508,0.0,2025-11,15-30 days
+SL11419,2025-11-11,Website,Andhra Pradesh,Rep D,6,Lost,Closed - Lost,2,19,314010,0.0,2025-11,15-30 days
+SL11486,2025-11-11,Inbound Call,West Bengal,Rep E,4,Contacted,Open,4,24,212620,0.0,2025-11,15-30 days
+SL10829,2025-11-12,Partner,Karnataka,Rep A,5,Contacted,Open,1,43,211205,0.0,2025-11,31+ days
+SL11280,2025-11-12,Field Campaign,Andhra Pradesh,Rep C,3,Contacted,Open,4,22,167880,0.0,2025-11,15-30 days
+SL10427,2025-11-12,Field Campaign,Andhra Pradesh,Rep E,3,Converted,Won,1,24,169038,167183.0,2025-11,15-30 days
+SL10504,2025-11-13,Field Campaign,Telangana,Rep B,3,Lost,Closed - Lost,1,40,170994,0.0,2025-11,31+ days
+SL11325,2025-11-13,Website,Telangana,Rep D,4,Contacted,Open,3,44,219332,0.0,2025-11,31+ days
+SL10492,2025-11-13,Website,Maharashtra,Rep A,6,Qualified,Open,5,1,281208,0.0,2025-11,0-7 days
+SL11214,2025-11-13,Referral,Telangana,Rep E,5,Contacted,Open,2,2,238850,0.0,2025-11,0-7 days
+SL11023,2025-11-14,Field Campaign,Karnataka,Rep D,4,Contacted,Open,2,12,170032,0.0,2025-11,8-14 days
+SL10921,2025-11-15,Website,West Bengal,Rep D,4,Contacted,Open,2,17,227204,0.0,2025-11,15-30 days
+SL11408,2025-11-16,Referral,Andhra Pradesh,Rep D,5,Lost,Closed - Lost,1,36,259030,0.0,2025-11,31+ days
+SL11245,2025-11-16,Field Campaign,Telangana,Rep C,5,New,Open,6,39,256615,0.0,2025-11,31+ days
+SL10396,2025-11-16,Website,West Bengal,Rep A,5,Qualified,Open,3,32,286555,0.0,2025-11,31+ days
+SL10558,2025-11-16,Field Campaign,Maharashtra,Rep C,5,Converted,Won,5,6,245430,232490.0,2025-11,0-7 days
+SL10812,2025-11-17,Field Campaign,Andhra Pradesh,Rep A,3,Qualified,Open,1,15,139863,0.0,2025-11,15-30 days
+SL10781,2025-11-17,Website,Maharashtra,Rep D,10,New,Open,3,17,502990,0.0,2025-11,15-30 days
+SL11201,2025-11-17,Partner,Karnataka,Rep C,6,Qualified,Open,0,17,341202,0.0,2025-11,15-30 days
+SL10517,2025-11-18,Referral,Andhra Pradesh,Rep C,5,Contacted,Open,2,34,276270,0.0,2025-11,31+ days
+SL11371,2025-11-18,Referral,Karnataka,Rep A,5,Converted,Won,2,28,227425,216347.0,2025-11,15-30 days
+SL11141,2025-11-18,Referral,Telangana,Rep C,4,Lost,Closed - Lost,1,39,198024,0.0,2025-11,31+ days
+SL10904,2025-11-19,Referral,Telangana,Rep E,3,Converted,Won,5,5,143310,145538.0,2025-11,0-7 days
+SL11324,2025-11-20,Inbound Call,Andhra Pradesh,Rep A,3,Qualified,Open,1,14,167577,0.0,2025-11,8-14 days
+SL11375,2025-11-20,Website,Karnataka,Rep B,3,Lost,Closed - Lost,1,25,164802,0.0,2025-11,15-30 days
+SL11004,2025-11-20,Inbound Call,Andhra Pradesh,Rep A,5,Contacted,Open,2,9,268735,0.0,2025-11,8-14 days
+SL10375,2025-11-20,Website,Karnataka,Rep B,5,Contacted,Open,3,10,253910,0.0,2025-11,8-14 days
+SL10035,2025-11-21,Partner,Telangana,Rep B,5,Contacted,Open,2,34,220410,0.0,2025-11,31+ days
+SL10565,2025-11-21,Referral,Telangana,Rep D,8,Lost,Closed - Lost,1,33,370200,0.0,2025-11,31+ days
+SL10358,2025-11-22,Website,Telangana,Rep A,5,Lost,Closed - Lost,3,17,282760,0.0,2025-11,15-30 days
+SL10048,2025-11-22,Referral,Telangana,Rep E,3,Converted,Won,3,17,131742,127007.0,2025-11,15-30 days
+SL10362,2025-11-22,Website,Maharashtra,Rep C,8,New,Open,3,43,441352,0.0,2025-11,31+ days
+SL11389,2025-11-22,Inbound Call,Maharashtra,Rep C,6,Converted,Won,1,16,345324,345349.0,2025-11,15-30 days
+SL10389,2025-11-22,Referral,Maharashtra,Rep E,4,Lost,Closed - Lost,1,30,231504,0.0,2025-11,15-30 days
+SL10364,2025-11-23,Partner,Maharashtra,Rep C,6,Converted,Won,2,7,347256,341817.0,2025-11,0-7 days
+SL11304,2025-11-23,Inbound Call,Andhra Pradesh,Rep D,5,Contacted,Open,2,18,289355,0.0,2025-11,15-30 days
+SL10579,2025-11-23,Referral,Maharashtra,Rep A,3,New,Open,2,9,169254,0.0,2025-11,8-14 days
+SL11471,2025-11-24,Website,Karnataka,Rep D,4,Converted,Won,2,2,170248,164334.0,2025-11,0-7 days
+SL10828,2025-11-24,Inbound Call,Karnataka,Rep B,8,Lost,Closed - Lost,4,10,413736,0.0,2025-11,8-14 days
+SL10095,2025-11-24,Referral,Maharashtra,Rep C,3,New,Open,3,21,136971,0.0,2025-11,15-30 days
+SL10740,2025-11-24,Field Campaign,Karnataka,Rep C,5,Qualified,Open,4,8,261385,0.0,2025-11,8-14 days
+SL10304,2025-11-24,Referral,West Bengal,Rep E,5,Converted,Won,1,10,222565,211212.0,2025-11,8-14 days
+SL11384,2025-11-24,Partner,Andhra Pradesh,Rep B,10,Converted,Won,1,2,465190,466274.0,2025-11,0-7 days
+SL10179,2025-11-25,Field Campaign,Karnataka,Rep C,2,New,Open,3,22,115806,0.0,2025-11,15-30 days
+SL11315,2025-11-26,Website,West Bengal,Rep C,5,Qualified,Open,0,39,215595,0.0,2025-11,31+ days
+SL11428,2025-11-26,Inbound Call,Karnataka,Rep E,6,Converted,Won,4,38,271218,257471.0,2025-11,31+ days
+SL11206,2025-11-26,Partner,Maharashtra,Rep D,4,New,Open,2,45,206220,0.0,2025-11,31+ days
+SL11037,2025-11-26,Website,Karnataka,Rep C,3,Converted,Won,4,5,128742,124513.0,2025-11,0-7 days
+SL10220,2025-11-26,Referral,Telangana,Rep A,3,New,Open,4,22,156699,0.0,2025-11,15-30 days
+SL10592,2025-11-26,Inbound Call,Andhra Pradesh,Rep B,6,Qualified,Open,2,42,297102,0.0,2025-11,31+ days
+SL10067,2025-11-27,Partner,Telangana,Rep C,6,Qualified,Open,0,40,284952,0.0,2025-11,31+ days
+SL10345,2025-11-27,Field Campaign,Telangana,Rep A,4,Lost,Closed - Lost,3,20,215296,0.0,2025-11,15-30 days
+SL11154,2025-11-28,Referral,West Bengal,Rep A,4,Contacted,Open,2,41,208052,0.0,2025-11,31+ days
+SL11108,2025-11-28,Website,Andhra Pradesh,Rep B,5,Qualified,Open,2,22,288710,0.0,2025-11,15-30 days
+SL11390,2025-11-28,Inbound Call,Andhra Pradesh,Rep A,3,Lost,Closed - Lost,3,1,148551,0.0,2025-11,0-7 days
+SL11287,2025-11-28,Partner,Telangana,Rep B,6,Lost,Closed - Lost,1,33,261816,0.0,2025-11,31+ days
+SL10843,2025-11-28,Partner,Maharashtra,Rep B,6,Lost,Closed - Lost,1,7,289116,0.0,2025-11,0-7 days
+SL10202,2025-11-28,Referral,Maharashtra,Rep C,5,Contacted,Open,1,7,227865,0.0,2025-11,0-7 days
+SL10840,2025-11-29,Referral,West Bengal,Rep C,3,Contacted,Open,4,40,144864,0.0,2025-11,31+ days
+SL10943,2025-11-30,Referral,Karnataka,Rep B,6,Contacted,Open,4,19,346512,0.0,2025-11,15-30 days
+SL10642,2025-12-01,Inbound Call,West Bengal,Rep B,5,Lost,Closed - Lost,3,24,233610,0.0,2025-12,15-30 days
+SL11354,2025-12-01,Partner,Telangana,Rep A,3,Qualified,Open,1,16,166503,0.0,2025-12,15-30 days
+SL10153,2025-12-01,Referral,Maharashtra,Rep B,3,Qualified,Open,2,15,153954,0.0,2025-12,15-30 days
+SL10324,2025-12-01,Partner,Maharashtra,Rep C,5,Converted,Won,2,21,278405,263922.0,2025-12,15-30 days
+SL10529,2025-12-01,Inbound Call,Telangana,Rep C,5,New,Open,2,29,225880,0.0,2025-12,15-30 days
+SL11170,2025-12-01,Partner,Maharashtra,Rep E,6,Converted,Won,3,12,252606,245857.0,2025-12,8-14 days
+SL10969,2025-12-02,Field Campaign,Telangana,Rep D,5,Lost,Closed - Lost,4,0,215150,0.0,2025-12,0-7 days
+SL10669,2025-12-02,Partner,Telangana,Rep C,3,Converted,Won,4,26,157119,159666.0,2025-12,15-30 days
+SL10715,2025-12-02,Field Campaign,Telangana,Rep A,4,Qualified,Open,2,25,225976,0.0,2025-12,15-30 days
+SL11103,2025-12-02,Field Campaign,Telangana,Rep B,8,Contacted,Open,2,1,415896,0.0,2025-12,0-7 days
+SL10804,2025-12-02,Website,Maharashtra,Rep C,3,Lost,Closed - Lost,2,21,170046,0.0,2025-12,15-30 days
+SL11081,2025-12-02,Field Campaign,West Bengal,Rep A,5,New,Open,3,24,232290,0.0,2025-12,15-30 days
+SL11006,2025-12-03,Field Campaign,Maharashtra,Rep A,4,Qualified,Open,0,17,194868,0.0,2025-12,15-30 days
+SL10530,2025-12-03,Field Campaign,Telangana,Rep C,2,Converted,Won,4,5,96594,97164.0,2025-12,0-7 days
+SL10061,2025-12-03,Referral,West Bengal,Rep D,10,Qualified,Open,3,10,470970,0.0,2025-12,8-14 days
+SL10733,2025-12-03,Field Campaign,Telangana,Rep E,4,Lost,Closed - Lost,1,34,175752,0.0,2025-12,31+ days
+SL10452,2025-12-04,Field Campaign,Andhra Pradesh,Rep B,6,Qualified,Open,2,38,269682,0.0,2025-12,31+ days
+SL10527,2025-12-04,Referral,Karnataka,Rep C,5,Converted,Won,4,28,227375,221632.0,2025-12,15-30 days
+SL10586,2025-12-04,Inbound Call,Karnataka,Rep A,4,Contacted,Open,1,31,168444,0.0,2025-12,31+ days
+SL11262,2025-12-04,Website,Maharashtra,Rep C,8,Qualified,Open,2,28,462064,0.0,2025-12,15-30 days
+SL10577,2025-12-04,Website,Andhra Pradesh,Rep C,5,Contacted,Open,4,11,225740,0.0,2025-12,8-14 days
+SL10264,2025-12-04,Partner,Telangana,Rep E,5,Contacted,Open,3,0,218125,0.0,2025-12,0-7 days
+SL11067,2025-12-04,Inbound Call,Maharashtra,Rep D,5,Lost,Closed - Lost,0,30,289290,0.0,2025-12,15-30 days
+SL10438,2025-12-05,Partner,Karnataka,Rep C,5,Qualified,Open,1,16,273785,0.0,2025-12,15-30 days
+SL10024,2025-12-05,Inbound Call,Maharashtra,Rep B,6,Qualified,Open,2,8,347004,0.0,2025-12,8-14 days
+SL11182,2025-12-05,Field Campaign,Karnataka,Rep A,4,New,Open,0,36,230576,0.0,2025-12,31+ days
+SL10499,2025-12-05,Partner,Andhra Pradesh,Rep A,4,New,Open,2,29,189956,0.0,2025-12,15-30 days
+SL10862,2025-12-05,Inbound Call,Telangana,Rep D,2,Contacted,Open,0,45,111426,0.0,2025-12,31+ days
+SL10421,2025-12-05,Website,Karnataka,Rep B,4,Lost,Closed - Lost,0,27,169180,0.0,2025-12,15-30 days
+SL11143,2025-12-06,Field Campaign,West Bengal,Rep E,6,Contacted,Open,7,11,304278,0.0,2025-12,8-14 days
+SL10722,2025-12-06,Referral,Karnataka,Rep B,5,Contacted,Open,4,15,280565,0.0,2025-12,15-30 days
+SL10693,2025-12-06,Referral,Maharashtra,Rep B,3,Contacted,Open,2,45,129978,0.0,2025-12,31+ days
+SL10491,2025-12-07,Inbound Call,Telangana,Rep B,2,Contacted,Open,0,20,109966,0.0,2025-12,15-30 days
+SL11273,2025-12-07,Referral,Telangana,Rep C,3,Converted,Won,1,21,136368,136594.0,2025-12,15-30 days
+SL10470,2025-12-07,Referral,Karnataka,Rep B,5,Lost,Closed - Lost,4,36,215400,0.0,2025-12,31+ days
+SL10764,2025-12-08,Inbound Call,Karnataka,Rep D,8,New,Open,3,30,423576,0.0,2025-12,15-30 days
+SL10409,2025-12-08,Website,Telangana,Rep A,5,Contacted,Open,1,1,277945,0.0,2025-12,0-7 days
+SL10382,2025-12-08,Field Campaign,Andhra Pradesh,Rep A,5,Qualified,Open,4,22,240735,0.0,2025-12,15-30 days
+SL10754,2025-12-08,Website,Maharashtra,Rep C,6,Contacted,Open,1,40,263352,0.0,2025-12,31+ days
+SL10680,2025-12-08,Website,Karnataka,Rep A,5,Contacted,Open,1,19,252750,0.0,2025-12,15-30 days
+SL11443,2025-12-08,Inbound Call,Telangana,Rep E,3,Qualified,Open,2,8,146556,0.0,2025-12,8-14 days
+SL10348,2025-12-08,Inbound Call,Andhra Pradesh,Rep E,5,Lost,Closed - Lost,1,35,227000,0.0,2025-12,31+ days
+SL10286,2025-12-09,Field Campaign,Karnataka,Rep C,6,Contacted,Open,2,45,317208,0.0,2025-12,31+ days
+SL10319,2025-12-09,Referral,Karnataka,Rep D,5,Contacted,Open,7,9,278975,0.0,2025-12,8-14 days
+SL10181,2025-12-09,Website,Maharashtra,Rep B,8,Converted,Won,3,4,394976,390040.0,2025-12,0-7 days
+SL11447,2025-12-09,Referral,Telangana,Rep A,2,New,Open,4,12,105820,0.0,2025-12,8-14 days
+SL10936,2025-12-10,Referral,Telangana,Rep A,3,Lost,Closed - Lost,3,12,144603,0.0,2025-12,8-14 days
+SL11109,2025-12-10,Referral,Karnataka,Rep D,4,Converted,Won,6,26,182568,186100.0,2025-12,15-30 days
+SL10081,2025-12-10,Field Campaign,Karnataka,Rep A,5,Converted,Won,3,15,216770,218444.0,2025-12,15-30 days
+SL10694,2025-12-12,Referral,Telangana,Rep C,5,New,Open,2,39,212530,0.0,2025-12,31+ days
+SL10926,2025-12-12,Partner,Telangana,Rep C,5,Converted,Won,3,37,220520,216220.0,2025-12,31+ days
+SL10383,2025-12-12,Referral,West Bengal,Rep E,5,Contacted,Open,1,4,217095,0.0,2025-12,0-7 days
+SL10949,2025-12-12,Partner,Telangana,Rep E,5,Qualified,Open,2,44,255895,0.0,2025-12,31+ days
+SL10763,2025-12-13,Field Campaign,Maharashtra,Rep D,3,Lost,Closed - Lost,1,17,166764,0.0,2025-12,15-30 days
+SL11421,2025-12-13,Website,Telangana,Rep D,5,Converted,Won,2,17,224460,208788.0,2025-12,15-30 days
+SL10965,2025-12-13,Website,Telangana,Rep C,2,Converted,Won,2,30,107612,103217.0,2025-12,15-30 days
+SL10640,2025-12-13,Referral,Telangana,Rep A,6,New,Open,1,26,267156,0.0,2025-12,15-30 days
+SL10571,2025-12-13,Field Campaign,Telangana,Rep A,3,Lost,Closed - Lost,4,44,172572,0.0,2025-12,31+ days
+SL10776,2025-12-14,Referral,Telangana,Rep E,6,Contacted,Open,3,3,289626,0.0,2025-12,0-7 days
+SL11295,2025-12-14,Partner,Telangana,Rep C,6,Lost,Closed - Lost,1,42,269202,0.0,2025-12,31+ days
+SL10340,2025-12-14,Website,Andhra Pradesh,Rep C,3,Qualified,Open,5,19,145623,0.0,2025-12,15-30 days
+SL10671,2025-12-14,Inbound Call,West Bengal,Rep E,5,Contacted,Open,2,35,222180,0.0,2025-12,31+ days
+SL11269,2025-12-14,Field Campaign,Karnataka,Rep A,4,Lost,Closed - Lost,1,4,193084,0.0,2025-12,0-7 days
+SL11440,2025-12-15,Partner,Andhra Pradesh,Rep B,6,New,Open,2,28,254178,0.0,2025-12,15-30 days
+SL10293,2025-12-15,Field Campaign,Telangana,Rep D,3,Contacted,Open,1,17,150300,0.0,2025-12,15-30 days
+SL10448,2025-12-15,Field Campaign,Telangana,Rep A,6,Contacted,Open,3,39,309360,0.0,2025-12,31+ days
+SL11083,2025-12-16,Website,Telangana,Rep B,3,Contacted,Open,1,37,144003,0.0,2025-12,31+ days
+SL10274,2025-12-16,Field Campaign,Karnataka,Rep E,5,Converted,Won,2,34,273835,270369.0,2025-12,31+ days
+SL11054,2025-12-16,Inbound Call,West Bengal,Rep C,3,Contacted,Open,2,34,148155,0.0,2025-12,31+ days
+SL10684,2025-12-16,Referral,West Bengal,Rep D,5,Qualified,Open,0,45,241215,0.0,2025-12,31+ days
+SL10751,2025-12-17,Field Campaign,Maharashtra,Rep D,5,Converted,Won,0,13,273430,275605.0,2025-12,8-14 days
+SL10451,2025-12-17,Field Campaign,Karnataka,Rep D,3,New,Open,1,30,155001,0.0,2025-12,15-30 days
+SL10195,2025-12-17,Website,Andhra Pradesh,Rep D,4,Converted,Won,3,11,211224,195429.0,2025-12,8-14 days
+SL11448,2025-12-17,Field Campaign,Telangana,Rep A,5,Lost,Closed - Lost,1,1,268150,0.0,2025-12,0-7 days
+SL10649,2025-12-17,Field Campaign,Karnataka,Rep A,8,Lost,Closed - Lost,3,19,422848,0.0,2025-12,15-30 days
+SL11223,2025-12-17,Inbound Call,Karnataka,Rep D,2,Lost,Closed - Lost,3,9,112748,0.0,2025-12,8-14 days
+SL11376,2025-12-17,Website,Karnataka,Rep B,5,Converted,Won,1,32,236955,229040.0,2025-12,31+ days
+SL10683,2025-12-17,Referral,Karnataka,Rep D,2,Lost,Closed - Lost,0,7,111404,0.0,2025-12,0-7 days
+SL10515,2025-12-17,Field Campaign,Telangana,Rep D,3,Converted,Won,2,44,138747,135194.0,2025-12,31+ days
+SL11377,2025-12-18,Website,West Bengal,Rep B,5,Converted,Won,1,22,285965,287099.0,2025-12,15-30 days
+SL10853,2025-12-18,Field Campaign,West Bengal,Rep B,5,Contacted,Open,2,17,251770,0.0,2025-12,15-30 days
+SL11243,2025-12-18,Website,Maharashtra,Rep E,6,Contacted,Open,4,44,253026,0.0,2025-12,31+ days
+SL10337,2025-12-18,Inbound Call,Telangana,Rep B,2,Lost,Closed - Lost,2,25,94558,0.0,2025-12,15-30 days
+SL10503,2025-12-18,Referral,Maharashtra,Rep B,6,Qualified,Open,4,3,278622,0.0,2025-12,0-7 days
+SL10999,2025-12-18,Field Campaign,West Bengal,Rep D,2,Lost,Closed - Lost,2,4,90714,0.0,2025-12,0-7 days
+SL11210,2025-12-18,Field Campaign,Maharashtra,Rep E,5,Lost,Closed - Lost,2,17,219275,0.0,2025-12,15-30 days
+SL10200,2025-12-18,Website,Karnataka,Rep B,6,New,Open,2,12,286872,0.0,2025-12,8-14 days
+SL11369,2025-12-18,Referral,Telangana,Rep D,3,New,Open,5,26,163167,0.0,2025-12,15-30 days
+SL10466,2025-12-19,Field Campaign,Telangana,Rep C,2,Contacted,Open,4,45,111304,0.0,2025-12,31+ days
+SL10609,2025-12-19,Inbound Call,Maharashtra,Rep D,5,Converted,Won,1,20,260165,248184.0,2025-12,15-30 days
+SL10797,2025-12-20,Referral,Andhra Pradesh,Rep D,10,New,Open,2,37,568650,0.0,2025-12,31+ days
+SL10208,2025-12-20,Field Campaign,Telangana,Rep B,4,New,Open,3,2,198748,0.0,2025-12,0-7 days
+SL10417,2025-12-20,Inbound Call,West Bengal,Rep D,6,Qualified,Open,2,41,342054,0.0,2025-12,31+ days
+SL10861,2025-12-20,Referral,Telangana,Rep A,5,Converted,Won,1,22,283695,269496.0,2025-12,15-30 days
+SL10064,2025-12-20,Field Campaign,Telangana,Rep E,6,Qualified,Open,3,37,278748,0.0,2025-12,31+ days
+SL10355,2025-12-20,Referral,Telangana,Rep D,3,Converted,Won,2,33,127215,118017.0,2025-12,31+ days
+SL11226,2025-12-20,Referral,Andhra Pradesh,Rep D,8,Converted,Won,3,36,339704,316558.0,2025-12,31+ days
+SL10404,2025-12-21,Referral,Maharashtra,Rep E,6,Contacted,Open,1,14,305340,0.0,2025-12,8-14 days
+SL11233,2025-12-21,Inbound Call,Maharashtra,Rep B,5,Qualified,Open,0,32,248195,0.0,2025-12,31+ days
+SL10959,2025-12-21,Inbound Call,Telangana,Rep C,3,Lost,Closed - Lost,4,42,169650,0.0,2025-12,31+ days
+SL10046,2025-12-21,Website,Telangana,Rep D,3,New,Open,2,7,173025,0.0,2025-12,0-7 days
+SL10947,2025-12-22,Referral,Karnataka,Rep C,6,Lost,Closed - Lost,4,14,276450,0.0,2025-12,8-14 days
+SL10325,2025-12-22,Inbound Call,Karnataka,Rep E,4,Contacted,Open,2,11,179264,0.0,2025-12,8-14 days
+SL10441,2025-12-22,Website,West Bengal,Rep D,6,Contacted,Open,2,16,278298,0.0,2025-12,15-30 days
+SL11250,2025-12-23,Field Campaign,Maharashtra,Rep C,10,Lost,Closed - Lost,4,5,552070,0.0,2025-12,0-7 days
+SL11475,2025-12-23,Partner,Maharashtra,Rep A,10,Qualified,Open,1,3,485230,0.0,2025-12,0-7 days
+SL10012,2025-12-23,Referral,West Bengal,Rep B,5,Qualified,Open,2,15,248300,0.0,2025-12,15-30 days
+SL11381,2025-12-24,Referral,Telangana,Rep C,3,Qualified,Open,1,20,132078,0.0,2025-12,15-30 days
+SL10594,2025-12-24,Field Campaign,Telangana,Rep B,4,Qualified,Open,3,34,215920,0.0,2025-12,31+ days
+SL10914,2025-12-24,Referral,Maharashtra,Rep A,3,Lost,Closed - Lost,1,31,138783,0.0,2025-12,31+ days
+SL10894,2025-12-24,Referral,Telangana,Rep A,5,Converted,Won,3,27,275485,263203.0,2025-12,15-30 days
+SL10851,2025-12-24,Partner,West Bengal,Rep A,8,Lost,Closed - Lost,3,38,382952,0.0,2025-12,31+ days
+SL11198,2025-12-25,Partner,Maharashtra,Rep C,8,Lost,Closed - Lost,1,10,436056,0.0,2025-12,8-14 days
+SL10141,2025-12-25,Website,Karnataka,Rep D,3,Converted,Won,2,5,146376,148079.0,2025-12,0-7 days
+SL11246,2025-12-26,Inbound Call,Maharashtra,Rep C,2,Contacted,Open,2,9,106558,0.0,2025-12,8-14 days
+SL10555,2025-12-26,Inbound Call,Telangana,Rep D,6,Converted,Won,1,20,259650,261668.0,2025-12,15-30 days
+SL11457,2025-12-26,Inbound Call,Telangana,Rep D,5,Qualified,Open,4,27,255580,0.0,2025-12,15-30 days
+SL11228,2025-12-26,Partner,West Bengal,Rep E,3,Lost,Closed - Lost,2,45,138144,0.0,2025-12,31+ days
+SL11203,2025-12-26,Inbound Call,Telangana,Rep E,2,Converted,Won,1,16,104514,101475.0,2025-12,15-30 days
+SL11393,2025-12-26,Inbound Call,Maharashtra,Rep D,5,Lost,Closed - Lost,3,11,247305,0.0,2025-12,8-14 days
+SL10772,2025-12-27,Field Campaign,Maharashtra,Rep A,6,Contacted,Open,6,45,333078,0.0,2025-12,31+ days
+SL10347,2025-12-28,Referral,Telangana,Rep B,3,Lost,Closed - Lost,1,23,172671,0.0,2025-12,15-30 days
+SL11088,2025-12-28,Website,West Bengal,Rep C,3,Contacted,Open,4,5,133689,0.0,2025-12,0-7 days
+SL11082,2025-12-28,Partner,Telangana,Rep A,4,Contacted,Open,3,5,178956,0.0,2025-12,0-7 days
+SL10265,2025-12-28,Website,Telangana,Rep C,5,Qualified,Open,3,39,275115,0.0,2025-12,31+ days
+SL10145,2025-12-29,Inbound Call,Karnataka,Rep A,3,Lost,Closed - Lost,2,7,149877,0.0,2025-12,0-7 days
+SL10356,2025-12-29,Inbound Call,Telangana,Rep E,8,Contacted,Open,2,27,436936,0.0,2025-12,15-30 days
+SL10691,2025-12-30,Referral,West Bengal,Rep B,5,Qualified,Open,2,43,270905,0.0,2025-12,31+ days
+SL10511,2025-12-30,Referral,Karnataka,Rep C,3,Contacted,Open,3,41,163500,0.0,2025-12,31+ days
+SL11117,2025-12-30,Partner,Karnataka,Rep D,5,Contacted,Open,6,17,240750,0.0,2025-12,15-30 days
+SL11056,2025-12-30,Inbound Call,Telangana,Rep E,6,New,Open,3,30,262320,0.0,2025-12,15-30 days
+SL10810,2025-12-30,Inbound Call,Telangana,Rep C,3,Qualified,Open,3,23,148197,0.0,2025-12,15-30 days
+SL11422,2025-12-30,Referral,Karnataka,Rep C,2,Converted,Won,1,17,85722,81003.0,2025-12,15-30 days
+SL10161,2025-12-30,Inbound Call,Karnataka,Rep D,5,New,Open,1,13,259170,0.0,2025-12,8-14 days
+SL10401,2025-12-31,Referral,West Bengal,Rep A,5,Converted,Won,1,43,211290,198212.0,2025-12,31+ days
+SL11336,2025-12-31,Referral,Maharashtra,Rep A,3,Lost,Closed - Lost,1,34,170835,0.0,2025-12,31+ days
+SL10820,2025-12-31,Field Campaign,Andhra Pradesh,Rep B,3,Lost,Closed - Lost,2,19,128130,0.0,2025-12,15-30 days
+SL11169,2025-12-31,Field Campaign,Telangana,Rep A,5,Contacted,Open,1,45,218965,0.0,2025-12,31+ days
+SL11346,2025-12-31,Website,West Bengal,Rep D,8,New,Open,7,24,367344,0.0,2025-12,15-30 days
